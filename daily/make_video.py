@@ -86,6 +86,8 @@ def main():
     ap.add_argument("--upload", action="store_true")
     ap.add_argument("--no-render", action="store_true")
     ap.add_argument("--no-stills", action="store_true")
+    ap.add_argument("--scale", type=float, default=1.0,
+                    help="escala de render: 1.0=1080, 1.3333333333333333=2K, 2=4K (el meme se ajusta a ~900 px físicos)")
     args = ap.parse_args()
 
     slug = args.slug
@@ -98,6 +100,8 @@ def main():
     with open(spec_path) as f:
         spec = json.load(f)
     spec["slug"] = slug
+    scale = args.scale
+    spec["memeWidth"] = round(900 / scale)  # el meme mide ~900 px FÍSICOS (900/escala)
 
     # ---- 1. Narración ----
     narr_rel = spec.get("narration") or f"assets/daily/{slug}/narracion.mp3"
@@ -135,9 +139,10 @@ def main():
             d = ffprobe_duration(src)
             m["loopFrames"] = max(1, round(d * 30))
             print(f"meme {m['src']}: {d:.2f}s -> loopFrames={m['loopFrames']}")
-        if not m.get("height"):
-            w, h = ffprobe_dims(src)
-            m["height"] = round(900 * h / w)
+        # Altura según el ancho del meme a esta escala (siempre se recalcula:
+        # un spec hecho a 1080 no sirve tal cual a 2K).
+        w, h = ffprobe_dims(src)
+        m["height"] = round(spec["memeWidth"] * h / w)
         if m["to"] - m["from"] < m["loopFrames"]:
             print(f"AVISO: ventana del meme {m['src']} ({m['to'] - m['from']} f) menor que "
                   f"su duración ({m['loopFrames']} f): se cortará al final de la ventana")
@@ -235,7 +240,7 @@ def main():
                  f"--frame={fr}", "--image-format=jpeg", "--quality=80"], cwd=PROJECT)
     if not args.no_render:
         run(["npx", "remotion", "render", "DailyVideo", out_mp4,
-             "--codec=h264", "--crf=18"], cwd=PROJECT)
+             "--codec=h264", "--crf=18", f"--scale={scale}"], cwd=PROJECT)
         # ---- 7. Verificación ----
         r = subprocess.run(
             ["ffprobe", "-v", "error", "-show_entries",
@@ -243,14 +248,15 @@ def main():
              "-of", "default=nw=1", out_mp4], capture_output=True, text=True)
         print(r.stdout)
         m = dict(re.findall(r"(\w+)=(\S+)", r.stdout))
-        if m.get("width") != "1080" or m.get("height") != "1920":
-            fail(f"video no es 1080x1920: {m.get('width')}x{m.get('height')}")
+        exp_w, exp_h = round(1080 * scale), round(1920 * scale)
+        if m.get("width") != str(exp_w) or m.get("height") != str(exp_h):
+            fail(f"video no es {exp_w}x{exp_h}: {m.get('width')}x{m.get('height')}")
         if "h264" not in r.stdout or "aac" not in r.stdout:
             fail("video no es h264 + AAC")
         got = float(m.get("duration", 0))
         if abs(got - total / 30) > 1.5:
             fail(f"duración {got:.1f}s no coincide con totalFrames {total} ({total / 30:.1f}s)")
-        print(f"VERIFICADO: {out_mp4} 1080x1920 h264+AAC {got:.1f}s")
+        print(f"VERIFICADO: {out_mp4} {exp_w}x{exp_h} h264+AAC {got:.1f}s")
 
     # ---- 8. Subida a Drive ----
     drive_id = None

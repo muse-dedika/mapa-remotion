@@ -30,6 +30,8 @@ def fail(msg):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--slug", required=True)
+    ap.add_argument("--scale", type=float, default=1.0,
+                    help="escala de render: 1.0=1080, 1.3333333333333333=2K, 2=4K (el meme se ajusta a ~900 px físicos)")
     args = ap.parse_args()
     slug = args.slug
 
@@ -46,10 +48,14 @@ def main():
         spec["hookText"]["top"] = 70
         spec["hookText"]["size"] = 72
 
-    # Memes: recentrar en vertical (1080 de alto), 900 px de ancho
+    # Memes: ancho ~900 px FÍSICOS (900/escala); la altura se reescala desde
+    # el ancho con el que se calculó en el spec vertical, y se recentra.
+    meme_w = round(900 / args.scale)
+    src_w = spec.get("memeWidth", 900)
+    spec["memeWidth"] = meme_w
     for m in spec.get("memes", []):
-        h = m["height"]
-        m["top"] = max(40, round((1080 - h) / 2))
+        m["height"] = round(m["height"] * meme_w / src_w)
+        m["top"] = max(40, round((1080 - m["height"]) / 2))
     spec["memes"] = sorted(spec.get("memes", []), key=lambda m: m["from"])
 
     # ---- Validar que no se solapen dos ayudas visuales ni dos memes ----

@@ -62,6 +62,8 @@ rsync -a --delete \
   --exclude='public/assets/dialogo-chihuahua-50.mp3' \
   --exclude='public/assets/narracion-chihuahua-20.mp3' \
   --exclude='public/assets/narracion-guerra-nl-cdmx.mp3' \
+  --exclude='.github' --exclude='daily/github_render.sh' \
+  --exclude='.gitignore' --exclude='out-downloads' \
   "$PROJECT/" "$REPO/"
 rm -rf "$REPO/public/assets/daily/"*
 mkdir -p "$REPO/public/assets/daily/$SLUG"
@@ -70,7 +72,13 @@ git add -A
 # Los assets del día están en .gitignore (para que main quede limpio):
 # se agregan a la fuerza solo en la rama temporal.
 git add -f "public/assets/daily/$SLUG"
-git commit -m "render $SLUG $COMP scale $SCALE" || echo "Sin cambios para commitear."
+if git diff --cached --quiet; then
+  echo "Sin cambios para commitear; se usa el último commit."
+else
+  # La identidad git está en la config del repo; si el commit falla,
+  # el script debe PARAR aquí (set -e), no seguir sin los assets.
+  git commit -m "render $SLUG $COMP scale $SCALE"
+fi
 git push origin "$BRANCH" --force
 
 # --- 2. Disparar el workflow en esa rama y esperar ---

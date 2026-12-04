@@ -67,6 +67,7 @@ export type DailySpec = {
   rings?: RingSpec[];
   aids: AidSpec[];
   memes: MemeSpec[];
+  memeWidth?: number; // ancho del meme en unidades de composición: ~900 px FÍSICOS (900/escala: 1080 -> 900, 2K -> 675, 4K -> 450). Lo pone el builder.
   poses: PoseSpec[];
   pops?: number[];
 };
@@ -135,6 +136,7 @@ export const DailyVideo: React.FC<{spec?: DailySpec}> = ({spec}) => {
   const s = spec ?? DAILY_SPEC;
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
+  const MW = s.memeWidth ?? 900; // ancho del meme: ~900 px físicos (900/escala)
 
   // --- Resolver la cámara de cada parada ---
   const cams: Cam[] = useMemo(() => {
@@ -481,13 +483,13 @@ export const DailyVideo: React.FC<{spec?: DailySpec}> = ({spec}) => {
       {s.memes.map((m, i) => {
         if (!inWindow(m)) return null;
         return (
-          <div key={i} style={{position: 'absolute', left: 90, top: m.top, width: 900, transform: `scale(${popScale(m.from)})`, transformOrigin: '450px 350px', opacity: fadeOut(m)}}>
+          <div key={i} style={{position: 'absolute', left: (W - MW) / 2, top: m.top, width: MW, transform: `scale(${popScale(m.from)})`, transformOrigin: `${MW / 2}px 350px`, opacity: fadeOut(m)}}>
             <Sequence from={m.from} durationInFrames={m.to - m.from}>
               <Loop durationInFrames={m.loopFrames}>
                 <OffthreadVideo
                   src={staticFile(m.src)}
                   muted
-                  style={{width: 900, height: m.height, objectFit: 'cover', borderRadius: 20, border: '3px solid rgba(255,201,77,0.8)', boxShadow: '0 8px 40px rgba(0,0,0,0.6)'}}
+                  style={{width: MW, height: m.height, objectFit: 'cover', borderRadius: 20, border: '3px solid rgba(255,201,77,0.8)', boxShadow: '0 8px 40px rgba(0,0,0,0.6)'}}
                 />
               </Loop>
             </Sequence>

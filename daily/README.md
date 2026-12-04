@@ -31,11 +31,18 @@ NO bélicos.
   guino, pulgar, saludo`), **680 px abajo a la izquierda** (20,1220).
   El lado derecho queda tapado en las redes: nada importante a la derecha.
 - Mapa Remotion: **globo QUIETO al enfocar** (sin deriva). Solo sonido
-  **pop** al entrar cada imagen o video. Renders a **1080** (CRF 18).
-- Memes: **900 px de ancho, centrados, 3 s**, borde dorado, encima de Mapi.
+  **pop** al entrar cada imagen o video. Renders a **2K** (escala
+  1.3333333333333333 = 1440x2560, CRF 18; 1080 como respaldo).
+- Memes: **~900 px FÍSICOS de ancho, centrados** (en el spec,
+  `memeWidth = 900/escala`: 1080 → 900, 2K → 675, 4K → 450; lo ponen
+  `make_video.py --scale` y `build_horizontal.py --scale`), borde
+  dorado, encima de Mapi. Ventana 3 s (GIFs) o 5-10 s (memes de video).
+  Fuentes: GIFs de Giphy, memes de video de Vlipsy (`bin/vlipsy.py`)
+  o clips de YouTube (yt-dlp). Las fuentes son de ~480 px: a más ancho
+  en pantalla, más suave se ve el meme.
   **REGLA CRÍTICA:** el `Loop` de Remotion debe durar exactamente lo que
-  dura el clip real en fotogramas (medido con ffprobe), no la ventana
-  de 3 s. Si no, el meme se reproduce una vez y se congela en su último
+  dura el clip real en fotogramas (medido con ffprobe), no la ventana.
+  Si no, el meme se reproduce una vez y se congela en su último
   fotograma ~2 s. `make_video.py` lo mide y rellena solo, pero si escribes
   el spec a mano, mide cada meme con ffprobe antes.
 - Fotos: Wikimedia Commons (gratuitas, CC BY/BY-SA — dar crédito al
@@ -46,6 +53,10 @@ NO bélicos.
 - Clips de video: yt-dlp directo con `--impersonate chrome`
   (720p/1080p, verificado 2026-12-03, sin bloqueo). Respaldo:
   `~/workspace/bin/yt-720.py` (Invidious) o Giphy.
+  **Regla de calidad (usuaria, 2026-12-03): si un clip horizontal
+  se va a usar en vertical (recortado para llenar 1080x1920), bajarlo
+  en MEJOR CALIDAD (4K o 2K) para que no pierda tanto al estirar; en
+  el horizontal se ve bien igual.**
 - Checklist por video (regla de la usuaria): texto/datos en pantalla,
   voz, sonidos pop, Mapi con poses, imágenes reales y al menos un clip
   de video real cuando el tema lo pida.
@@ -108,8 +119,10 @@ NO bélicos.
 - Estado de las corridas: `~/workspace/goals/wise-narrator-and-girl-voice-dialogues/hidden_files/daily-state.json`.
 - Voz: `~/workspace/custom-connectors/custom.fish-audio/bin/fish_audio.py`.
 - Memes: `~/workspace/custom-connectors/custom.giphy/bin/giphy.py`
-  (search / download mp4). Vlipsy: descarga directa sin clave
-  `https://media.vlipsy.com/vlips/{id}/480p.mp4` (buscar en vlipsy.com).
+  (search / download mp4). Vlipsy (memes de video):
+  `~/workspace/custom-connectors/custom.vlipsy/bin/vlipsy.py`
+  (search / trending / get / download; clave pública de prueba).
+  Descarga directa sin clave: `https://media.vlipsy.com/vlips/{id}/480p.mp4`.
 - Reglas de memes: `~/workspace/your_files/uso-de-memes-y-clips.md`.
 
 ## Corrida diaria (paso a paso)
@@ -188,8 +201,9 @@ La narración corre a ~2.4 palabras por segundo.
 python3 daily/make_video.py --slug <slug> --guion ~/workspace/voices/<slug>/guion.txt --upload
 ```
 El builder genera la narración, valida el spec, hace stills de
-verificación, renderiza a 1080 y sube la vertical a la carpeta Vertical
-de Drive. Luego renderiza la horizontal con la composición
+verificación, renderiza a 2K (escala 1.3333333333333333, estándar diario;
+si el render 2K falla, reintenta a 1080 con `--scale 1.0`) y sube la
+vertical a la carpeta Vertical de Drive. Luego renderiza la horizontal con la composición
 JaliscoHorizontal (spec `daily/specs/<slug>-horizontal.json`) y la
 sube a la carpeta Horizontal de Drive. **Mira los stills**
 (`out/<slug>-still-*.jpg`) antes de dar el video por bueno: el mapa
@@ -210,6 +224,33 @@ duración debe estar en el rango del tema (corto 20-50 s, largo
   temas, archivos mp4, ids de Drive y cualquier fallo.
 - Reporta a la usuaria en español: el video (nombre + duración),
   vertical y horizontal en Drive, y cualquier fallo.
+
+## Render en GitHub Actions (cuando esté configurado)
+
+El render puede hacerse en GitHub Actions para no ocupar la máquina
+local y aprovechar sus 4 vCPU. Repo preparado en
+`~/workspace/mapa-remotion-github/` (11 MB: código + poses de Mapi,
+banderas y sfx; sin node_modules, sin out/, sin assets viejos).
+Workflow `.github/workflows/render.yml` (workflow_dispatch, inputs:
+composition DailyVideo/JaliscoHorizontal, scale 1=1080 /
+1.3333333333333333=2K / 2=4K, out_name, artifact_name; pasos: checkout,
+setup-node 22 con cache, npm ci, remotion browser ensure, render
+h264 CRF 18, ffprobe, upload-artifact 1 día). Script
+`daily/github_render.sh <slug> <composition> <scale> <out_name>`:
+sincroniza el código y los assets del día, borra los assets viejos
+del repo (para no inflarlo), commit, push, dispara el workflow, espera
+con `gh run watch`, baja el artifact y lo verifica con ffprobe.
+Estándar diario: **2K** (scale 1.3333333333333333, usuaria 2026-12-03).
+Repo **PÚBLICO** (usuaria, 2026-12-03): los minutos de Actions son
+gratis e ilimitados en repo público. Para que los assets del día
+(narración, fotos, clips) NO queden públicos, van en una rama temporal
+`render-<slug>-<comp>` que `github_render.sh` borra al terminar, junto
+con el artifact del mp4; en el repo público solo queda el código. Los
+assets solo son visibles durante el render (~1-2 h). PENDIENTE: la
+usuaria debe iniciar sesión en GitHub (`gh auth login`) y crear el repo
+(nombre propuesto: `mapa-remotion`); hasta entonces el render es local
+(2K, con respaldo a 1080 si falla). Ventana del video diario: 2 am a
+8 am (6 h).
 
 ## Si algo falla
 
@@ -233,6 +274,6 @@ duración debe estar en el rango del tema (corto 20-50 s, largo
   agente lo cambia y reconstruye.
 - Estados fuera de México: no hay geometría de estados de otros
   países; para esos temas usa el país + anillo en la ciudad.
-- Vlipsy: no hay clave propia (se pide por correo a api@vlipsy.com);
-  la búsqueda usa vlipsy.com o la clave pública de prueba de su
-  documentación. La descarga directa no necesita clave.
+- Vlipsy: hay helper con la clave pública de prueba de su documentación
+  (`custom.vlipsy/bin/vlipsy.py`); la clave propia es opcional y se pide
+  por correo a api@vlipsy.com. La descarga directa no necesita clave.

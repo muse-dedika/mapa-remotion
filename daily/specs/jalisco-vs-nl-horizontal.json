@@ -1,0 +1,590 @@
+{
+  "aids": [
+    {
+      "from": 350,
+      "kind": "chip",
+      "sub": "Jalisco vs Nuevo León... de mentiras",
+      "title": "¡SE DECLARA LA GUERRA!",
+      "to": 450,
+      "top": 200
+    },
+    {
+      "from": 560,
+      "kind": "chip",
+      "sub": "Nuevo León + Coahuila + Tamaulipas",
+      "title": "LOS REGIOS",
+      "to": 650,
+      "top": 200
+    },
+    {
+      "from": 850,
+      "kind": "chip",
+      "sub": "Jalisco + Nayarit + Colima",
+      "title": "LOS TAPATÍOS",
+      "to": 940,
+      "top": 200
+    },
+    {
+      "from": 1080,
+      "kind": "card-bars",
+      "rows": [
+        {
+          "color": "#ffc94d",
+          "label": "Jalisco — 8.3 millones",
+          "pct": 100
+        },
+        {
+          "color": "#ff5a5a",
+          "label": "Nuevo León — 5.8 millones",
+          "pct": 70
+        }
+      ],
+      "title": "Población: ¿quién tiene más gente?",
+      "to": 1260
+    },
+    {
+      "chip": {
+        "sub": "Su capacidad económica sería una gran ventaja",
+        "title": "Monterrey: el centro industrial"
+      },
+      "from": 1700,
+      "kind": "photo-full",
+      "src": "assets/daily/jalisco-vs-nl/monterrey-crop.jpg",
+      "to": 1880
+    },
+    {
+      "chip": {
+        "sub": "La industria que se convirtió en parque",
+        "title": "Parque Fundidora, Monterrey"
+      },
+      "from": 2010,
+      "kind": "photo-box",
+      "src": "assets/daily/jalisco-vs-nl/fundidora.jpg",
+      "to": 2190,
+      "top": 260
+    },
+    {
+      "chip": {
+        "sub": "Uno de los centros tecnológicos del país",
+        "title": "Guadalajara: tecnología y comercio"
+      },
+      "from": 2280,
+      "kind": "photo-full",
+      "src": "assets/daily/jalisco-vs-nl/guadalajara.jpg",
+      "to": 2460
+    },
+    {
+      "from": 2490,
+      "kind": "chip",
+      "title": "¡LLEGAN LOS REFUERZOS!",
+      "to": 2577,
+      "top": 200
+    },
+    {
+      "chip": {
+        "sub": "Un golpe y te manda a dormir",
+        "title": "El Canelo Álvarez"
+      },
+      "from": 2600,
+      "kind": "photo-full",
+      "src": "assets/daily/jalisco-vs-nl/canelo.jpg",
+      "to": 2700
+    },
+    {
+      "chip": {
+        "sub": "Una derecha y a la lona",
+        "title": "Canelo vs Khan: el KO"
+      },
+      "from": 2700,
+      "kind": "video-box",
+      "src": "assets/daily/jalisco-vs-nl/clip-canelo.mp4",
+      "to": 2940,
+      "top": 660
+    },
+    {
+      "kind": "video-box",
+      "from": 2960,
+      "to": 3050,
+      "src": "assets/daily/jalisco-vs-nl/clip-adrian.mp4",
+      "chip": {
+        "title": "Adrián Marcelo",
+        "sub": "Te destruye con un comentario"
+      }
+    },
+    {
+      "kind": "video-box",
+      "from": 3150,
+      "to": 3240,
+      "src": "assets/daily/jalisco-vs-nl/clip-samuel.mp4",
+      "chip": {
+        "title": "Samuel García",
+        "sub": "Nuevo anuncio de inversión"
+      }
+    },
+    {
+      "chip": {
+        "sub": "La economía de ambos está conectada con todo el país",
+        "title": "Una guerra que afectaría a todo México"
+      },
+      "from": 3380,
+      "kind": "video-box",
+      "src": "assets/daily/jalisco-vs-nl/clip-aereo.mp4",
+      "to": 3560,
+      "top": 660
+    },
+    {
+      "from": 3700,
+      "kind": "chip",
+      "sub": "Otros estados se enteran de lo que pasa",
+      "title": "Se complica la guerra",
+      "to": 3833,
+      "top": 200
+    },
+    {
+      "from": 3900,
+      "kind": "card-bars",
+      "rows": [
+        {
+          "color": "#ffc94d",
+          "label": "Jalisco — población y economía diversificada",
+          "pct": 100
+        },
+        {
+          "color": "#ff5a5a",
+          "label": "Nuevo León — industria y posición estratégica",
+          "pct": 95
+        }
+      ],
+      "title": "¿Quién podría ganar?",
+      "to": 4080
+    },
+    {
+      "from": 4100,
+      "kind": "chip",
+      "title": "Ninguno la tendría fácil",
+      "to": 4235,
+      "top": 200
+    },
+    {
+      "from": 4470,
+      "kind": "chip",
+      "sub": "Cuéntame en los comentarios",
+      "title": "¿Tú de qué lado estás?",
+      "to": 4652,
+      "top": 200
+    }
+  ],
+  "camera": [
+    {
+      "frame": 0,
+      "target": {
+        "kind": "globe"
+      }
+    },
+    {
+      "frame": 105,
+      "target": {
+        "kind": "country",
+        "name": "Mexico"
+      }
+    },
+    {
+      "frame": 180,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 225,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 360,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 450,
+      "target": {
+        "kind": "state",
+        "name": "Nuevo León"
+      }
+    },
+    {
+      "frame": 540,
+      "target": {
+        "kind": "state",
+        "name": "Nuevo León"
+      }
+    },
+    {
+      "frame": 740,
+      "target": {
+        "kind": "state",
+        "name": "Jalisco"
+      }
+    },
+    {
+      "frame": 840,
+      "target": {
+        "kind": "state",
+        "name": "Jalisco"
+      }
+    },
+    {
+      "frame": 1020,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 1080,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 1380,
+      "target": {
+        "kind": "state",
+        "name": "Jalisco"
+      }
+    },
+    {
+      "frame": 1470,
+      "target": {
+        "kind": "state",
+        "name": "Jalisco"
+      }
+    },
+    {
+      "frame": 1620,
+      "target": {
+        "kind": "state",
+        "name": "Nuevo León"
+      }
+    },
+    {
+      "frame": 1700,
+      "target": {
+        "kind": "state",
+        "name": "Nuevo León"
+      }
+    },
+    {
+      "frame": 2200,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 2280,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 2580,
+      "target": {
+        "kind": "state",
+        "name": "Jalisco"
+      }
+    },
+    {
+      "frame": 2660,
+      "target": {
+        "kind": "state",
+        "name": "Jalisco"
+      }
+    },
+    {
+      "frame": 2800,
+      "target": {
+        "kind": "state",
+        "name": "Nuevo León"
+      }
+    },
+    {
+      "frame": 2880,
+      "target": {
+        "kind": "state",
+        "name": "Nuevo León"
+      }
+    },
+    {
+      "frame": 3030,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 3110,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 3260,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.4
+      }
+    },
+    {
+      "frame": 3350,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.4
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "mx",
+      "from": 87,
+      "name": "Mexico"
+    }
+  ],
+  "highlights": [
+    {
+      "color": "#ffc94d",
+      "from": 225,
+      "kind": "state",
+      "name": "Jalisco"
+    },
+    {
+      "color": "#ff5a5a",
+      "from": 225,
+      "kind": "state",
+      "name": "Nuevo León"
+    },
+    {
+      "color": "#ff8a8a",
+      "from": 540,
+      "kind": "state",
+      "name": "Coahuila"
+    },
+    {
+      "color": "#ff8a8a",
+      "from": 540,
+      "kind": "state",
+      "name": "Tamaulipas"
+    },
+    {
+      "color": "#ffd97a",
+      "from": 840,
+      "kind": "state",
+      "name": "Nayarit"
+    },
+    {
+      "color": "#ffd97a",
+      "from": 840,
+      "kind": "state",
+      "name": "Colima"
+    }
+  ],
+  "hookText": {
+    "from": 45,
+    "size": 72,
+    "text": "¿JALISCO VS NUEVO LEÓN?",
+    "to": 240,
+    "top": 70
+  },
+  "memes": [
+    {
+      "from": 250,
+      "height": 900,
+      "loopFrames": 78,
+      "src": "assets/daily/jalisco-vs-nl/meme-drama.mp4",
+      "to": 340,
+      "top": 90
+    },
+    {
+      "from": 460,
+      "to": 550,
+      "src": "assets/daily/jalisco-vs-nl/meme-reaccion.mp4",
+      "loopFrames": 64,
+      "top": 158,
+      "height": 765
+    },
+    {
+      "from": 660,
+      "height": 532,
+      "loopFrames": 160,
+      "src": "assets/daily/jalisco-vs-nl/meme-whatsapp.mp4",
+      "to": 750,
+      "top": 274
+    },
+    {
+      "from": 760,
+      "to": 850,
+      "src": "assets/daily/jalisco-vs-nl/meme-aliados.mp4",
+      "loopFrames": 54,
+      "top": 296,
+      "height": 488
+    },
+    {
+      "from": 950,
+      "height": 675,
+      "loopFrames": 87,
+      "src": "assets/daily/jalisco-vs-nl/meme-bronca.mp4",
+      "to": 1027,
+      "top": 202
+    },
+    {
+      "from": 1280,
+      "height": 405,
+      "loopFrames": 42,
+      "src": "assets/daily/jalisco-vs-nl/meme-multitud.mp4",
+      "to": 1370,
+      "top": 338
+    },
+    {
+      "from": 1400,
+      "to": 1490,
+      "src": "assets/daily/jalisco-vs-nl/meme-gente.mp4",
+      "loopFrames": 86,
+      "top": 287,
+      "height": 506
+    },
+    {
+      "from": 1490,
+      "height": 900,
+      "loopFrames": 74,
+      "src": "assets/daily/jalisco-vs-nl/meme-estrategia.mp4",
+      "to": 1580,
+      "top": 90
+    },
+    {
+      "from": 1600,
+      "to": 1690,
+      "src": "assets/daily/jalisco-vs-nl/meme-drama2.mp4",
+      "loopFrames": 102,
+      "top": 94,
+      "height": 892
+    },
+    {
+      "from": 1900,
+      "height": 506,
+      "loopFrames": 154,
+      "src": "assets/daily/jalisco-vs-nl/meme-presupuesto.mp4",
+      "to": 1990,
+      "top": 287
+    },
+    {
+      "from": 3050,
+      "height": 503,
+      "loopFrames": 77,
+      "src": "assets/daily/jalisco-vs-nl/meme-microfono.mp4",
+      "to": 3140,
+      "top": 288
+    },
+    {
+      "from": 3260,
+      "height": 506,
+      "loopFrames": 28,
+      "src": "assets/daily/jalisco-vs-nl/meme-inversion.mp4",
+      "to": 3350,
+      "top": 287
+    },
+    {
+      "from": 3590,
+      "height": 716,
+      "loopFrames": 36,
+      "src": "assets/daily/jalisco-vs-nl/meme-will-smith.mp4",
+      "to": 3680,
+      "top": 182
+    },
+    {
+      "from": 4250,
+      "height": 844,
+      "loopFrames": 48,
+      "src": "assets/daily/jalisco-vs-nl/meme-memes.mp4",
+      "to": 4340,
+      "top": 118
+    },
+    {
+      "from": 4360,
+      "height": 495,
+      "loopFrames": 36,
+      "src": "assets/daily/jalisco-vs-nl/meme-aplausos.mp4",
+      "to": 4450,
+      "top": 292
+    }
+  ],
+  "narration": "assets/daily/jalisco-vs-nl/narracion.mp3",
+  "poses": [
+    {
+      "from": 0,
+      "pose": "sorprendida",
+      "to": 518
+    },
+    {
+      "from": 518,
+      "pose": "senalando",
+      "to": 1027
+    },
+    {
+      "from": 1027,
+      "pose": "asombrada",
+      "to": 1616
+    },
+    {
+      "from": 1616,
+      "pose": "riendo",
+      "to": 2239
+    },
+    {
+      "from": 2239,
+      "pose": "senalando",
+      "to": 2577
+    },
+    {
+      "from": 2577,
+      "pose": "guino",
+      "to": 3127
+    },
+    {
+      "from": 3127,
+      "pose": "riendo",
+      "to": 3833
+    },
+    {
+      "from": 3833,
+      "pose": "senalando",
+      "to": 4235
+    },
+    {
+      "from": 4235,
+      "pose": "pulgar",
+      "to": 4652
+    }
+  ],
+  "slug": "jalisco-vs-nl-horizontal",
+  "statesFrom": 180,
+  "title": "Guerra hipotética: Jalisco vs Nuevo León (horizontal, guion de la usuaria)",
+  "totalFrames": 4652
+}

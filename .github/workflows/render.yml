@@ -1,0 +1,63 @@
+name: Render video (Remotion)
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Composición a renderizar (DailyVideo = vertical, JaliscoHorizontal = horizontal)"
+        required: true
+        default: "DailyVideo"
+        type: choice
+        options:
+          - DailyVideo
+          - JaliscoHorizontal
+      scale:
+        description: "Escala de render (1 = 1080, 1.3333333333333333 = 2K, 2 = 4K)"
+        required: true
+        default: "1"
+        type: string
+      out_name:
+        description: "Nombre del mp4 de salida (dentro de out/)"
+        required: true
+        default: "video.mp4"
+        type: string
+      artifact_name:
+        description: "Nombre del artifact con el mp4"
+        required: true
+        default: "video"
+        type: string
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Navegador de Remotion
+        run: npx remotion browser ensure
+
+      - name: Render
+        run: npx remotion render ${{ inputs.composition }} out/${{ inputs.out_name }} --codec=h264 --crf=18 --scale=${{ inputs.scale }}
+
+      - name: Verificar con ffprobe
+        run: |
+          ffprobe -v error -show_entries stream=width,height,codec_name -show_entries format=duration -of default=nw=1 out/${{ inputs.out_name }}
+
+      - name: Subir artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.artifact_name }}
+          path: out/${{ inputs.out_name }}
+          retention-days: 1
+          if-no-files-found: error

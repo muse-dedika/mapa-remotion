@@ -1,0 +1,26 @@
+{
+  "name": "mapa-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio",
+    "render": "remotion render GloboPaises out/mapa.mp4",
+    "flags": "node scripts/descargar-banderas.mjs",
+    "paises": "node -e \"console.log(require('world-atlas/countries-50m.json').objects.countries.geometries.map(g=>g.properties.name).sort().join('\\n'))\""
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "d3-geo": "^3.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.547",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "^3.1.0",
+    "@types/react": "^19.3.1",
+    "@types/topojson-client": "^3.1.0",
+    "typescript": "^5.0.0"
+  }
+}

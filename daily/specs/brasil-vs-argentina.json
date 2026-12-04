@@ -1,0 +1,353 @@
+{
+  "aids": [
+    {
+      "chip": {
+        "sub": "Pero sería una guerra de fútbol",
+        "title": "Brasil le declara la guerra a Argentina"
+      },
+      "from": 60,
+      "kind": "photo-full",
+      "src": "assets/daily/brasil-vs-argentina/rio.jpg",
+      "to": 300
+    },
+    {
+      "barPct": 100,
+      "big": "210 MILLONES",
+      "from": 520,
+      "kind": "card-big",
+      "label": "de personas en Brasil",
+      "sub": "Tres Argentinas juntas, 8.5 millones de km²",
+      "to": 700
+    },
+    {
+      "chip": {
+        "sub": "El Rey regresa a la cancha",
+        "title": "El arma secreta: Pelé"
+      },
+      "from": 720,
+      "kind": "photo-full",
+      "src": "assets/daily/brasil-vs-argentina/pele.jpg",
+      "to": 950
+    },
+    {
+      "barPct": 100,
+      "big": "3 MUNDIALES",
+      "from": 1040,
+      "kind": "card-big",
+      "label": "El único con tres: 1958, 1962 y 1970",
+      "sub": "Más de mil goles en su carrera",
+      "to": 1250
+    },
+    {
+      "chip": {
+        "sub": "El as bajo la manga de Argentina",
+        "title": "Diego Armando Maradona"
+      },
+      "from": 1430,
+      "kind": "photo-full",
+      "src": "assets/daily/brasil-vs-argentina/maradona.jpg",
+      "to": 1580
+    },
+    {
+      "chip": {
+        "sub": "Cuatro minutos antes, otro gol con la mano",
+        "title": "La Mano de Dios"
+      },
+      "from": 1600,
+      "kind": "photo-box",
+      "src": "assets/daily/brasil-vs-argentina/mano-dios.jpg",
+      "to": 1720,
+      "top": 260
+    },
+    {
+      "chip": {
+        "sub": "Se llevó a cinco ingleses",
+        "title": "El Gol del Siglo"
+      },
+      "from": 1740,
+      "kind": "video-box",
+      "src": "assets/daily/brasil-vs-argentina/gol-del-siglo-corto.mp4",
+      "to": 1849,
+      "top": 660
+    },
+    {
+      "chip": {
+        "sub": "Ocho Balones de Oro. Ocho.",
+        "title": "Lionel Messi"
+      },
+      "from": 1880,
+      "kind": "photo-full",
+      "src": "assets/daily/brasil-vs-argentina/messi.jpg",
+      "to": 2050
+    },
+    {
+      "chip": {
+        "sub": "La zurda más peligrosa del planeta",
+        "title": "Y en Qatar 2022 levantó la Copa"
+      },
+      "from": 2180,
+      "kind": "video-box",
+      "src": "assets/daily/brasil-vs-argentina/messi-copa-corto.mp4",
+      "to": 2381,
+      "top": 660
+    },
+    {
+      "barPct": 85,
+      "big": "EL PRÍNCIPE",
+      "from": 2420,
+      "kind": "card-big",
+      "label": "Neymar y el jogo bonito",
+      "sub": "Regates, túneles, sombreritos",
+      "to": 2600
+    },
+    {
+      "from": 2620,
+      "kind": "chip",
+      "sub": "Le soplas tantito y ya está rodando tres vueltas",
+      "title": "Su superpoder secreto: se tira al piso",
+      "to": 2894,
+      "top": 200
+    },
+    {
+      "from": 2930,
+      "kind": "card-bars",
+      "rows": [
+        {
+          "color": "#ffc94d",
+          "label": "Brasil: 5 Mundiales",
+          "pct": 100
+        },
+        {
+          "color": "#7ec8f7",
+          "label": "Argentina: 3 Mundiales",
+          "pct": 60
+        }
+      ],
+      "title": "¿Quién tiene más estrellas?",
+      "to": 3150
+    },
+    {
+      "from": 3280,
+      "kind": "chip",
+      "sub": "Brasil lleva más de 20 años esperando",
+      "title": "Las de Argentina son más recientes",
+      "to": 3424,
+      "top": 200
+    },
+    {
+      "chip": {
+        "sub": "Samba de un lado, tango del otro",
+        "title": "Se acabarían abrazando en el Maracaná"
+      },
+      "from": 3450,
+      "kind": "photo-full",
+      "src": "assets/daily/brasil-vs-argentina/buenos-aires.jpg",
+      "to": 3680
+    },
+    {
+      "from": 3700,
+      "kind": "chip",
+      "sub": "Y el asado, en medio",
+      "title": "Pelé y Maradona seguirían discutiendo quién fue mejor",
+      "to": 3921,
+      "top": 200
+    },
+    {
+      "from": 3950,
+      "kind": "chip",
+      "sub": "Va a ser el mejor partido de la historia",
+      "title": "Agarra palomitas",
+      "to": 4100,
+      "top": 200
+    },
+    {
+      "from": 4120,
+      "kind": "chip",
+      "sub": "¿El Rey Pelé con sus mil goles, o el Diego con su Gol del Siglo?",
+      "title": "¿Quién gana?",
+      "to": 4303,
+      "top": 200
+    }
+  ],
+  "camera": [
+    {
+      "frame": 0,
+      "target": {
+        "kind": "globe"
+      }
+    },
+    {
+      "frame": 105,
+      "target": {
+        "kind": "country",
+        "name": "Brazil"
+      }
+    },
+    {
+      "frame": 180,
+      "target": {
+        "kind": "country",
+        "name": "Brazil",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 225,
+      "target": {
+        "kind": "country",
+        "name": "Brazil",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 1400,
+      "target": {
+        "kind": "country",
+        "name": "Argentina"
+      }
+    },
+    {
+      "frame": 1480,
+      "target": {
+        "kind": "country",
+        "name": "Argentina",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 1550,
+      "target": {
+        "kind": "country",
+        "name": "Argentina",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 2390,
+      "target": {
+        "kind": "country",
+        "name": "Brazil"
+      }
+    },
+    {
+      "frame": 2470,
+      "target": {
+        "kind": "country",
+        "name": "Brazil",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 2540,
+      "target": {
+        "kind": "country",
+        "name": "Brazil",
+        "zoom": 1.8
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "br",
+      "from": 180,
+      "name": "Brazil"
+    },
+    {
+      "code": "ar",
+      "from": 1480,
+      "name": "Argentina"
+    }
+  ],
+  "hookText": {
+    "from": 45,
+    "size": 44,
+    "text": "¿BRASIL LE DECLARA LA GUERRA A ARGENTINA?",
+    "to": 240,
+    "top": 60
+  },
+  "memes": [
+    {
+      "from": 300,
+      "height": 900,
+      "loopFrames": 84,
+      "src": "assets/daily/brasil-vs-argentina/meme-sorprendido.mp4",
+      "to": 390,
+      "top": 300
+    },
+    {
+      "from": 1270,
+      "height": 1119,
+      "loopFrames": 192,
+      "src": "assets/daily/brasil-vs-argentina/meme-gol.mp4",
+      "to": 1360,
+      "top": 81
+    },
+    {
+      "from": 2070,
+      "height": 900,
+      "loopFrames": 70,
+      "src": "assets/daily/brasil-vs-argentina/meme-messi.mp4",
+      "to": 2160,
+      "top": 300
+    },
+    {
+      "from": 3170,
+      "height": 900,
+      "loopFrames": 56,
+      "src": "assets/daily/brasil-vs-argentina/meme-pelea.mp4",
+      "to": 3260,
+      "top": 300
+    }
+  ],
+  "narration": "assets/daily/brasil-vs-argentina/narracion.mp3",
+  "poses": [
+    {
+      "from": 0,
+      "pose": "sorprendida",
+      "to": 493
+    },
+    {
+      "from": 493,
+      "pose": "senalando",
+      "to": 1017
+    },
+    {
+      "from": 1017,
+      "pose": "riendo",
+      "to": 1408
+    },
+    {
+      "from": 1408,
+      "pose": "asombrada",
+      "to": 1859
+    },
+    {
+      "from": 1859,
+      "pose": "guino",
+      "to": 2392
+    },
+    {
+      "from": 2392,
+      "pose": "riendo",
+      "to": 2904
+    },
+    {
+      "from": 2904,
+      "pose": "senalando",
+      "to": 3434
+    },
+    {
+      "from": 3434,
+      "pose": "asombrada",
+      "to": 3932
+    },
+    {
+      "from": 3932,
+      "pose": "pulgar",
+      "to": 4334
+    }
+  ],
+  "slug": "brasil-vs-argentina",
+  "title": "¿Qué pasaría si Brasil le declara la guerra a Argentina?",
+  "totalFrames": 4334
+}

@@ -1,0 +1,377 @@
+{
+  "aids": [
+    {
+      "chip": {
+        "sub": "Nadie la ha borrado",
+        "title": "La huella que lleva 55 años intacta"
+      },
+      "from": 60,
+      "kind": "photo-full",
+      "src": "assets/daily/apolo-11/huella.jpg",
+      "to": 300
+    },
+    {
+      "chip": {
+        "sub": "Más alto que la Estatua de la Libertad",
+        "title": "Saturno V: 111 metros"
+      },
+      "from": 420,
+      "kind": "photo-full",
+      "src": "assets/daily/apolo-11/saturno-v.jpg",
+      "to": 600
+    },
+    {
+      "chip": {
+        "sub": "16 de julio de 1969, Cabo Cañaveral",
+        "title": "El despegue"
+      },
+      "from": 620,
+      "kind": "video-box",
+      "src": "assets/daily/apolo-11/clip-despegue-corto.mp4",
+      "to": 860,
+      "top": 660
+    },
+    {
+      "chip": {
+        "sub": "Tres hombres, un cohete gigante",
+        "title": "Armstrong, Aldrin y Collins"
+      },
+      "from": 960,
+      "kind": "photo-full",
+      "src": "assets/daily/apolo-11/tripulacion.jpg",
+      "to": 1180
+    },
+    {
+      "barPct": 100,
+      "big": "384,400 km",
+      "from": 1300,
+      "kind": "card-big",
+      "label": "de la Tierra a la Luna",
+      "sub": "Casi diez vueltas a la Tierra",
+      "to": 1404
+    },
+    {
+      "chip": {
+        "sub": "Armstrong y Aldrin se separan del Columbia",
+        "title": "El módulo lunar Eagle"
+      },
+      "from": 1430,
+      "kind": "photo-full",
+      "src": "assets/daily/apolo-11/eagle.jpg",
+      "to": 1650
+    },
+    {
+      "from": 1780,
+      "kind": "chip",
+      "sub": "Sin contacto, en el lado oscuro de la Luna",
+      "title": "Collins, el tipo más solo del mundo",
+      "to": 1907,
+      "top": 200
+    },
+    {
+      "barPct": 90,
+      "big": "¡ALARMA 1202!",
+      "from": 1930,
+      "kind": "card-big",
+      "label": "La computadora no sabía qué significaba",
+      "sub": "El piloto automático los llevaba a un campo de rocas",
+      "to": 2100
+    },
+    {
+      "from": 2120,
+      "kind": "chip",
+      "sub": "Con el combustible casi en cero",
+      "title": "Armstrong toma el control manual",
+      "to": 2372,
+      "top": 200
+    },
+    {
+      "barPct": 15,
+      "big": "30 SEGUNDOS",
+      "from": 2400,
+      "kind": "card-big",
+      "label": "de combustible, anunció Houston",
+      "sub": "Armstrong posó el Eagle con la calma de quien estaciona en el súper",
+      "to": 2580
+    },
+    {
+      "from": 2600,
+      "kind": "chip",
+      "sub": "El Eagle ha alunizado",
+      "title": "Houston, aquí Base Tranquilidad",
+      "to": 2855,
+      "top": 200
+    },
+    {
+      "chip": {
+        "sub": "Un pequeño paso para el hombre...",
+        "title": "El primer paso"
+      },
+      "from": 2880,
+      "kind": "video-box",
+      "src": "assets/daily/apolo-11/clip-moonwalk-corto.mp4",
+      "to": 3120,
+      "top": 660
+    },
+    {
+      "chip": {
+        "sub": "19 minutos después de Armstrong",
+        "title": "Buzz Aldrin en la superficie"
+      },
+      "from": 3140,
+      "kind": "photo-full",
+      "src": "assets/daily/apolo-11/aldrin.jpg",
+      "to": 3321
+    },
+    {
+      "chip": {
+        "sub": "En la Luna no hay viento ni lluvia que la borre",
+        "title": "La huella sigue ahí"
+      },
+      "from": 3350,
+      "kind": "photo-full",
+      "src": "assets/daily/apolo-11/huella.jpg",
+      "to": 3550
+    },
+    {
+      "from": 3790,
+      "kind": "chip",
+      "sub": "Y una llamada con el presidente Nixon... desde la Luna",
+      "title": "21 kilos y medio de rocas",
+      "to": 3855,
+      "top": 200
+    },
+    {
+      "from": 3990,
+      "kind": "chip",
+      "sub": "Ocho días, tres horas y 18 minutos después",
+      "title": "Tres hombres fueron a la Luna y volvieron",
+      "to": 4100,
+      "top": 200
+    },
+    {
+      "from": 4120,
+      "kind": "chip",
+      "sub": "Cuéntame en los comentarios",
+      "title": "¿Tú te hubieras subido a ese cohete?",
+      "to": 4370,
+      "top": 200
+    }
+  ],
+  "camera": [
+    {
+      "frame": 0,
+      "target": {
+        "kind": "globe"
+      }
+    },
+    {
+      "frame": 105,
+      "target": {
+        "kind": "country",
+        "name": "United States of America"
+      }
+    },
+    {
+      "frame": 180,
+      "target": {
+        "kind": "country",
+        "name": "United States of America",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 225,
+      "target": {
+        "kind": "country",
+        "name": "United States of America",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 400,
+      "target": {
+        "country": "United States of America",
+        "kind": "point",
+        "lat": 28.4,
+        "lon": -80.6,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 480,
+      "target": {
+        "country": "United States of America",
+        "kind": "point",
+        "lat": 28.4,
+        "lon": -80.6,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 700,
+      "target": {
+        "kind": "country",
+        "name": "United States of America",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 780,
+      "target": {
+        "kind": "country",
+        "name": "United States of America",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 2900,
+      "target": {
+        "kind": "country",
+        "name": "United States of America",
+        "zoom": 2.2
+      }
+    },
+    {
+      "frame": 2980,
+      "target": {
+        "kind": "country",
+        "name": "United States of America",
+        "zoom": 2.2
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "color": "#ffc94d",
+      "from": 180,
+      "kind": "country",
+      "name": "United States of America"
+    }
+  ],
+  "hookText": {
+    "from": 45,
+    "size": 56,
+    "text": "¿DÓNDE ATERRIZÓ EL APOLO 11?",
+    "to": 240,
+    "top": 110
+  },
+  "memes": [
+    {
+      "from": 300,
+      "height": 664,
+      "loopFrames": 139,
+      "src": "assets/daily/apolo-11/memes/meme-astronauta-luna.mp4",
+      "to": 390,
+      "top": 536
+    },
+    {
+      "from": 860,
+      "height": 900,
+      "loopFrames": 170,
+      "src": "assets/daily/apolo-11/memes/meme-cohete-despegue.mp4",
+      "to": 950,
+      "top": 300
+    },
+    {
+      "from": 1200,
+      "height": 675,
+      "loopFrames": 211,
+      "src": "assets/daily/apolo-11/memes/meme-apolo-11-archivos.mp4",
+      "to": 1290,
+      "top": 525
+    },
+    {
+      "from": 1670,
+      "height": 506,
+      "loopFrames": 152,
+      "src": "assets/daily/apolo-11/memes/meme-alunizaje-nasa.mp4",
+      "to": 1760,
+      "top": 694
+    },
+    {
+      "from": 3570,
+      "height": 675,
+      "loopFrames": 38,
+      "src": "assets/daily/apolo-11/memes/meme-bandera.mp4",
+      "to": 3660,
+      "top": 525
+    },
+    {
+      "from": 3680,
+      "height": 900,
+      "loopFrames": 34,
+      "src": "assets/daily/apolo-11/memes/meme-astronauta-bailando.mp4",
+      "to": 3770,
+      "top": 300
+    },
+    {
+      "from": 3880,
+      "height": 506,
+      "loopFrames": 108,
+      "src": "assets/daily/apolo-11/memes/meme-baile-espacial.mp4",
+      "to": 3970,
+      "top": 694
+    }
+  ],
+  "narration": "assets/daily/apolo-11/narracion.mp3",
+  "poses": [
+    {
+      "from": 0,
+      "pose": "sorprendida",
+      "to": 398
+    },
+    {
+      "from": 398,
+      "pose": "senalando",
+      "to": 894
+    },
+    {
+      "from": 894,
+      "pose": "asombrada",
+      "to": 1415
+    },
+    {
+      "from": 1415,
+      "pose": "senalando",
+      "to": 1917
+    },
+    {
+      "from": 1917,
+      "pose": "asombrada",
+      "to": 2382
+    },
+    {
+      "from": 2382,
+      "pose": "riendo",
+      "to": 2865
+    },
+    {
+      "from": 2865,
+      "pose": "guino",
+      "to": 3332
+    },
+    {
+      "from": 3332,
+      "pose": "senalando",
+      "to": 3866
+    },
+    {
+      "from": 3866,
+      "pose": "pulgar",
+      "to": 4401
+    }
+  ],
+  "rings": [
+    {
+      "color": "#ffc94d",
+      "from": 400,
+      "lat": 28.4,
+      "lon": -80.6,
+      "to": 900
+    }
+  ],
+  "slug": "apolo-11",
+  "title": "¿Dónde aterrizó el Apolo 11?",
+  "totalFrames": 4401
+}

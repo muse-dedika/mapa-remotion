@@ -47,6 +47,9 @@ jobs:
       - name: Navegador de Remotion
         run: npx remotion browser ensure
 
+      - name: Instalar ffmpeg (ffprobe para verificar)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
       - name: Render
         run: npx remotion render ${{ inputs.composition }} out/${{ inputs.out_name }} --codec=h264 --crf=18 --scale=${{ inputs.scale }}
 

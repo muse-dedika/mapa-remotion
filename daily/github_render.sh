@@ -68,6 +68,9 @@ rsync -a --delete \
 rm -rf "$REPO/public/assets/daily/"*
 mkdir -p "$REPO/public/assets/daily/$SLUG"
 cp -a "$PROJECT/public/assets/daily/$SLUG/." "$REPO/public/assets/daily/$SLUG/"
+# tmp/ guarda los raws de yt-dlp (a veces >100 MB): GitHub rechaza el push
+# con "pre-receive hook declined". El render solo necesita clips/memes/fotos.
+rm -rf "$REPO/public/assets/daily/$SLUG/tmp"
 git add -A
 # Los assets del día están en .gitignore (para que main quede limpio):
 # se agregan a la fuerza solo en la rama temporal.

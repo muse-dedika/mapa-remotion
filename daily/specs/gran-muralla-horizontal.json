@@ -1,0 +1,405 @@
+{
+  "aids": [
+    {
+      "chip": {
+        "sub": "una pared de más de 2,000 años",
+        "title": "La Gran Muralla China"
+      },
+      "from": 330,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-01-muralla-serpentea.mp4",
+      "to": 441
+    },
+    {
+      "chip": {
+        "sub": "aquí la muralla toca el mar",
+        "title": "Shanhaiguan"
+      },
+      "from": 441,
+      "kind": "photo-full",
+      "src": "assets/daily/gran-muralla/shanhaiguan.jpg",
+      "to": 591
+    },
+    {
+      "chip": {
+        "sub": "las olas le dan los buenos días",
+        "title": "El mar de Bohai"
+      },
+      "from": 591,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-13-mar-montanas.mp4",
+      "to": 741
+    },
+    {
+      "chip": {
+        "sub": "el otro extremo de la muralla",
+        "title": "El desierto de Gobi"
+      },
+      "from": 741,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-04-dunas-gobi.mp4",
+      "to": 891
+    },
+    {
+      "chip": {
+        "sub": "arena y tu cara de sorpresa",
+        "title": "El desierto de Gobi"
+      },
+      "from": 891,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-05-camellos-desierto.mp4",
+      "to": 994
+    },
+    {
+      "barPct": 100,
+      "big": "21,196 km",
+      "from": 1004,
+      "kind": "card-big",
+      "label": "la estructura más larga jamás construida",
+      "sub": "por el ser humano",
+      "to": 1124
+    },
+    {
+      "chip": {
+        "sub": "y todavía sobra para presumir",
+        "title": "Más de media vuelta a la Tierra"
+      },
+      "from": 1124,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-11-aerea-montanas.mp4",
+      "to": 1244
+    },
+    {
+      "chip": {
+        "sub": "desde las montañas del norte",
+        "title": "21,196 kilómetros de muralla"
+      },
+      "from": 1334,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-02-muralla-verde.mp4",
+      "to": 1424
+    },
+    {
+      "chip": {
+        "sub": "tierra apisonada de la dinastía Han",
+        "title": "La muralla más vieja"
+      },
+      "from": 1435,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-26-muralla-han-desierto.mp4",
+      "to": 1585
+    },
+    {
+      "chip": {
+        "sub": "siglos XIV al XVII, la de las fotos",
+        "title": "La muralla Ming"
+      },
+      "from": 1585,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-21-juyong-puerta.mp4",
+      "to": 1735
+    },
+    {
+      "chip": {
+        "sub": "la que sale en todas las fotos",
+        "title": "Piedra y ladrillo"
+      },
+      "from": 1735,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-15-escalones-ladrillo.mp4",
+      "to": 1885
+    },
+    {
+      "chip": {
+        "sub": "el mortero llevaba arroz",
+        "title": "Piedra, ladrillo y tierra"
+      },
+      "from": 1936,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-16-pasillo-muralla.mp4",
+      "to": 2056
+    },
+    {
+      "chip": {
+        "sub": "un tamal gigante bien pegado",
+        "title": "Arroz glutinoso en el mortero"
+      },
+      "from": 2146,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-17-escaleras-piedra.mp4",
+      "to": 2225
+    },
+    {
+      "chip": {
+        "sub": "UNESCO, 1987",
+        "title": "Patrimonio Mundial"
+      },
+      "from": 2236,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-24-dron-jinshanling.mp4",
+      "to": 2386
+    },
+    {
+      "chip": {
+        "sub": "elegida en 2007",
+        "title": "Una de las 7 Maravillas"
+      },
+      "from": 2386,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-23-atardecer-aereo.mp4",
+      "to": 2536
+    },
+    {
+      "barPct": 100,
+      "big": "1987",
+      "from": 2536,
+      "kind": "card-big",
+      "label": "Patrimonio Mundial de la UNESCO",
+      "sub": "y en 2007, Maravilla del Mundo",
+      "to": 2637
+    },
+    {
+      "chip": {
+        "sub": "a una hora de la capital",
+        "title": "Cerca de Pekín"
+      },
+      "from": 2648,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-20-ciudad-prohibida.mp4",
+      "to": 2778
+    },
+    {
+      "chip": {
+        "sub": "el tramo más visitado",
+        "title": "Badaling"
+      },
+      "from": 2778,
+      "kind": "photo-full",
+      "src": "assets/daily/gran-muralla/badaling.jpg",
+      "to": 2898
+    },
+    {
+      "chip": {
+        "sub": "historia, ingenio y terquedad",
+        "title": "21,196 km de audacia"
+      },
+      "from": 3093,
+      "kind": "video-full",
+      "src": "assets/daily/gran-muralla/clip-22-turistas-niebla.mp4",
+      "to": 3243
+    },
+    {
+      "chip": {
+        "sub": "¿por el mar o por el desierto?",
+        "title": "¿Por dónde empezarías?"
+      },
+      "from": 3243,
+      "kind": "photo-full",
+      "src": "assets/daily/gran-muralla/mutianyu.jpg",
+      "to": 3393
+    },
+    {
+      "from": 3529,
+      "kind": "chip",
+      "title": "¿POR EL MAR O POR EL DESIERTO?",
+      "to": 3636,
+      "top": 40
+    }
+  ],
+  "camera": [
+    {
+      "frame": 0,
+      "target": {
+        "kind": "globe"
+      }
+    },
+    {
+      "frame": 105,
+      "target": {
+        "dx": -0.3,
+        "dy": -0.08,
+        "kind": "country",
+        "name": "China"
+      }
+    },
+    {
+      "frame": 180,
+      "target": {
+        "country": "China",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 39.98,
+        "lon": 119.74,
+        "zoom": 2.0
+      }
+    },
+    {
+      "frame": 1000,
+      "target": {
+        "country": "China",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 39.78,
+        "lon": 98.22,
+        "zoom": 2.0
+      }
+    },
+    {
+      "frame": 1500,
+      "target": {
+        "country": "China",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 40.43,
+        "lon": 116.57,
+        "zoom": 2.4
+      }
+    },
+    {
+      "frame": 2500,
+      "target": {
+        "country": "China",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 40.43,
+        "lon": 116.57,
+        "zoom": 2.4
+      }
+    },
+    {
+      "frame": 3500,
+      "target": {
+        "country": "China",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 40.43,
+        "lon": 116.57,
+        "zoom": 2.4
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "color": "#ffc94d",
+      "from": 87,
+      "kind": "country",
+      "name": "China"
+    }
+  ],
+  "hookText": {
+    "from": 45,
+    "size": 72,
+    "text": "¿UNA PARED DE 21,196 KM?",
+    "to": 300,
+    "top": 70
+  },
+  "memeWidth": 675,
+  "memes": [
+    {
+      "from": 240,
+      "height": 585,
+      "loopFrames": 29,
+      "src": "assets/daily/gran-muralla/meme-01-vecino.mp4",
+      "to": 330,
+      "top": 248
+    },
+    {
+      "from": 1244,
+      "height": 788,
+      "loopFrames": 36,
+      "src": "assets/daily/gran-muralla/meme-02-mente.mp4",
+      "to": 1334,
+      "top": 146
+    },
+    {
+      "from": 2056,
+      "height": 428,
+      "loopFrames": 4,
+      "src": "assets/daily/gran-muralla/meme-03-tamal.mp4",
+      "to": 2146,
+      "top": 326
+    },
+    {
+      "from": 2898,
+      "height": 285,
+      "loopFrames": 254,
+      "src": "assets/daily/gran-muralla/meme-04-piernas.mp4",
+      "to": 3083,
+      "top": 398
+    },
+    {
+      "from": 3393,
+      "height": 621,
+      "loopFrames": 136,
+      "src": "assets/daily/gran-muralla/meme-05-tenis.mp4",
+      "to": 3529,
+      "top": 230
+    }
+  ],
+  "narration": "assets/daily/gran-muralla/narracion.mp3",
+  "poses": [
+    {
+      "from": 0,
+      "pose": "muralla-sombrero",
+      "scale": 1.0,
+      "to": 994,
+      "x": 20,
+      "y": 540
+    },
+    {
+      "from": 994,
+      "pose": "muralla-ladrillo",
+      "scale": 0.85,
+      "to": 2225,
+      "x": 100,
+      "y": 490
+    },
+    {
+      "from": 2225,
+      "pose": "muralla-cansada",
+      "scale": 0.9,
+      "to": 3083,
+      "x": 200,
+      "y": 580
+    },
+    {
+      "from": 3083,
+      "pose": "muralla-camara",
+      "scale": 1.05,
+      "to": 3636,
+      "x": 70,
+      "y": 520
+    }
+  ],
+  "rings": [
+    {
+      "color": "#ffc94d",
+      "from": 180,
+      "lat": 39.98,
+      "lon": 119.74,
+      "to": 500
+    },
+    {
+      "color": "#ffc94d",
+      "from": 1000,
+      "lat": 39.78,
+      "lon": 98.22,
+      "to": 1500
+    },
+    {
+      "color": "#ffc94d",
+      "from": 1500,
+      "lat": 40.43,
+      "lon": 116.57,
+      "to": 2500
+    }
+  ],
+  "slug": "gran-muralla-horizontal",
+  "title": "¿Dónde está la Gran Muralla China? 21,196 km de pared (horizontal)",
+  "totalFrames": 3636
+}

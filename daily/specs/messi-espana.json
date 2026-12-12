@@ -1,0 +1,453 @@
+{
+  "aids": [
+    {
+      "chip": {
+        "sub": "donde todo empezó",
+        "title": "Rosario, Argentina"
+      },
+      "from": 250,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-01-rosario-drone.mp4",
+      "to": 400
+    },
+    {
+      "chip": {
+        "sub": "nació Leo Messi",
+        "title": "24 de junio de 1987"
+      },
+      "from": 400,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-02-rosario-aereo.mp4",
+      "to": 550
+    },
+    {
+      "chip": {
+        "sub": "la ciudad de Leo",
+        "title": "Rosario, junto al Paraná"
+      },
+      "from": 550,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-16-rosario-aire.mp4",
+      "to": 700
+    },
+    {
+      "chip": {
+        "sub": "su primera casa",
+        "title": "Newell's Old Boys"
+      },
+      "from": 700,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-03-newells-estadio.mp4",
+      "to": 849
+    },
+    {
+      "barPct": 100,
+      "big": "900 USD AL MES",
+      "from": 849,
+      "kind": "card-big",
+      "label": "el tratamiento hormonal",
+      "sub": "que su familia no podía pagar",
+      "to": 969
+    },
+    {
+      "chip": {
+        "sub": "goles y más goles",
+        "title": "el talento seguía ahí"
+      },
+      "from": 969,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-05-messi-joven-goles.mp4",
+      "to": 1119
+    },
+    {
+      "chip": {
+        "sub": "pero su cuerpo no crecía",
+        "title": "El talento no paraba"
+      },
+      "from": 1119,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-17-ninos-calle.mp4",
+      "to": 1269
+    },
+    {
+      "chip": {
+        "sub": "rumbo a Barcelona",
+        "title": "a cruzar el océano"
+      },
+      "from": 1269,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-13-avion-nubes.mp4",
+      "to": 1419
+    },
+    {
+      "chip": {
+        "sub": "la prueba del año 2000",
+        "title": "el Camp Nou"
+      },
+      "from": 1419,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-08-camp-nou-drone.mp4",
+      "to": 1569
+    },
+    {
+      "chip": {
+        "sub": "otro continente, otra vida",
+        "title": "Barcelona"
+      },
+      "from": 1569,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-11-barcelona-sagrada.mp4",
+      "to": 1719
+    },
+    {
+      "chip": {
+        "sub": "sin saber si se quedaba",
+        "title": "una ciudad nueva"
+      },
+      "from": 1902,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-12-barcelona-ciudad.mp4",
+      "to": 2052
+    },
+    {
+      "chip": {
+        "sub": "la famosa cantera",
+        "title": "La Masia"
+      },
+      "from": 2052,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-10-la-masia.mp4",
+      "to": 2202
+    },
+    {
+      "chip": {
+        "sub": "donde hizo la prueba",
+        "title": "Las categorías inferiores"
+      },
+      "from": 2202,
+      "hsrc": "assets/daily/messi-espana/rexach.jpg",
+      "kind": "photo-full",
+      "src": "assets/daily/messi-espana/rexach-v.jpg",
+      "to": 2302
+    },
+    {
+      "chip": {
+        "sub": "el camino empezaba",
+        "title": "los campos de entrenamiento"
+      },
+      "from": 2302,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-14-balon-cesped.mp4",
+      "to": 2452
+    },
+    {
+      "chip": {
+        "sub": "ya en el Barça",
+        "title": "con 13 años"
+      },
+      "from": 2452,
+      "hsrc": "assets/daily/messi-espana/messi-joven-barca-h.jpg",
+      "kind": "photo-full",
+      "src": "assets/daily/messi-espana/messi-joven-barca-v.jpg",
+      "to": 2552
+    },
+    {
+      "chip": {
+        "sub": "con la pelota",
+        "title": "el talento habló"
+      },
+      "from": 2552,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-06-messi-primer-gol.mp4",
+      "to": 2652
+    },
+    {
+      "chip": {
+        "sub": "una oportunidad enorme",
+        "title": "el Camp Nou lo esperaba"
+      },
+      "from": 2652,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-09-camp-nou-drone2.mp4",
+      "to": 2752
+    },
+    {
+      "chip": {
+        "sub": "con los pies",
+        "title": "apostó por lo que hacía"
+      },
+      "from": 2851,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-07-messi-joven-regates.mp4",
+      "to": 2942
+    },
+    {
+      "chip": {
+        "title": "del juvenil al primer equipo"
+      },
+      "from": 3047,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-15-messi-clasico-joven.mp4",
+      "to": 3197
+    },
+    {
+      "chip": {
+        "sub": "lejos de todo lo que conocía",
+        "title": "adaptarse no fue sencillo"
+      },
+      "from": 3197,
+      "hsrc": "assets/daily/messi-espana/messi-argentina-joven-h.jpg",
+      "kind": "photo-full",
+      "src": "assets/daily/messi-espana/messi-argentina-joven-v.jpg",
+      "to": 3346
+    },
+    {
+      "chip": {
+        "sub": "ya era imparable",
+        "title": "El camino al primer equipo"
+      },
+      "from": 3346,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-20-messi-joven-2009.mp4",
+      "to": 3495
+    },
+    {
+      "chip": {
+        "sub": "una leyenda",
+        "title": "de Rosario al mundo"
+      },
+      "from": 3495,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-19-messi-celebracion.mp4",
+      "to": 3645
+    },
+    {
+      "barPct": 100,
+      "big": "672 GOLES",
+      "from": 3645,
+      "kind": "card-big",
+      "label": "en 778 partidos con el Barça",
+      "sub": "35 títulos · 4 Champions · 10 Ligas",
+      "to": 3765
+    },
+    {
+      "chip": {
+        "sub": "del fútbol mundial",
+        "title": "una de las mayores leyendas"
+      },
+      "from": 3765,
+      "hsrc": "assets/daily/messi-espana/messi-2011-h.jpg",
+      "kind": "photo-full",
+      "src": "assets/daily/messi-espana/messi-2011-v.jpg",
+      "to": 3865
+    },
+    {
+      "chip": {
+        "sub": "desde Argentina",
+        "title": "todo comenzó con un viaje"
+      },
+      "from": 3865,
+      "kind": "video-full",
+      "src": "assets/daily/messi-espana/clip-18-barcelona-sagrada2.mp4",
+      "to": 3965
+    },
+    {
+      "from": 4050,
+      "kind": "chip",
+      "title": "¿A LOS 13, TE ATREVÍAS?",
+      "to": 4187,
+      "top": 150
+    }
+  ],
+  "camera": [
+    {
+      "frame": 0,
+      "target": {
+        "kind": "globe"
+      }
+    },
+    {
+      "frame": 105,
+      "target": {
+        "dx": -0.3,
+        "dy": -0.08,
+        "kind": "country",
+        "name": "Argentina"
+      }
+    },
+    {
+      "frame": 180,
+      "target": {
+        "country": "Argentina",
+        "dx": -0.3,
+        "dy": 0,
+        "hdx": -0.06,
+        "kind": "point",
+        "lat": -32.95,
+        "lon": -60.65,
+        "zoom": 2.0
+      }
+    },
+    {
+      "frame": 1290,
+      "target": {
+        "country": "Spain",
+        "dx": -0.3,
+        "dy": 0,
+        "hdx": -0.06,
+        "kind": "point",
+        "lat": 41.39,
+        "lon": 2.17,
+        "zoom": 2.0
+      }
+    },
+    {
+      "frame": 2500,
+      "target": {
+        "country": "Spain",
+        "dx": -0.3,
+        "dy": 0,
+        "hdx": -0.06,
+        "kind": "point",
+        "lat": 41.39,
+        "lon": 2.17,
+        "zoom": 2.0
+      }
+    },
+    {
+      "frame": 3500,
+      "target": {
+        "country": "Spain",
+        "dx": -0.3,
+        "dy": 0,
+        "hdx": -0.06,
+        "kind": "point",
+        "lat": 41.39,
+        "lon": 2.17,
+        "zoom": 2.0
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "color": "#ffc94d",
+      "from": 87,
+      "kind": "country",
+      "name": "Argentina"
+    },
+    {
+      "color": "#ffc94d",
+      "from": 1286,
+      "kind": "country",
+      "name": "Spain"
+    }
+  ],
+  "hookText": {
+    "from": 45,
+    "size": 48,
+    "text": "¿13 AÑOS Y CRUZAR EL OCÉANO?",
+    "to": 300,
+    "top": 110
+  },
+  "memes": [
+    {
+      "from": 1791,
+      "src": "assets/daily/messi-espana/meme-01-vacaciones.mp4",
+      "to": 1902,
+      "top": 650,
+      "loopFrames": 111,
+      "height": 675
+    },
+    {
+      "from": 2752,
+      "src": "assets/daily/messi-espana/meme-02-demasiado-pequeno.mp4",
+      "to": 2851,
+      "top": 650,
+      "loopFrames": 99,
+      "height": 379
+    },
+    {
+      "from": 2942,
+      "src": "assets/daily/messi-espana/meme-03-inversion.mp4",
+      "to": 3047,
+      "top": 650,
+      "loopFrames": 105,
+      "height": 379
+    },
+    {
+      "from": 4040,
+      "src": "assets/daily/messi-espana/meme-04-valor-13-anos.mp4",
+      "to": 4178,
+      "top": 650,
+      "loopFrames": 138,
+      "height": 430
+    }
+  ],
+  "narration": "assets/daily/messi-espana/narracion.mp3",
+  "poses": [
+    {
+      "from": 0,
+      "hscale": 1.0,
+      "hx": 20,
+      "hy": 540,
+      "pose": "messi-balon",
+      "scale": 1.0,
+      "to": 969,
+      "x": 20,
+      "y": 1220
+    },
+    {
+      "from": 969,
+      "hscale": 0.85,
+      "hx": 100,
+      "hy": 490,
+      "pose": "messi-barca",
+      "scale": 0.85,
+      "to": 2452,
+      "x": 140,
+      "y": 1130
+    },
+    {
+      "from": 2452,
+      "hscale": 0.9,
+      "hx": 200,
+      "hy": 580,
+      "pose": "messi-servilleta",
+      "scale": 0.9,
+      "to": 3645,
+      "x": 260,
+      "y": 1290
+    },
+    {
+      "from": 3645,
+      "hscale": 1.05,
+      "hx": 70,
+      "hy": 520,
+      "pose": "messi-trofeo",
+      "scale": 1.05,
+      "to": 4187,
+      "x": 100,
+      "y": 1200
+    }
+  ],
+  "rings": [
+    {
+      "color": "#ffc94d",
+      "from": 180,
+      "lat": -32.95,
+      "lon": -60.65,
+      "to": 500
+    },
+    {
+      "color": "#ffc94d",
+      "from": 1290,
+      "lat": 41.39,
+      "lon": 2.17,
+      "to": 1700
+    }
+  ],
+  "slug": "messi-espana",
+  "title": "¿A qué edad llegó Messi a España? Con 13 años cruzó el océano",
+  "totalFrames": 4187,
+  "memeWidth": 675
+}

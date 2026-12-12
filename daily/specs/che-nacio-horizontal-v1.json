@@ -1,0 +1,656 @@
+{
+  "aids": [
+    {
+      "chip": {
+        "sub": "14 de junio de 1928",
+        "title": "Rosario, Argentina"
+      },
+      "from": 296,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-rosario.mp4",
+      "to": 446
+    },
+    {
+      "chip": {
+        "sub": "Rosario de noche",
+        "title": "El Monumento a la Bandera"
+      },
+      "from": 446,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-24-rosario-noche.mp4",
+      "to": 596
+    },
+    {
+      "chip": {
+        "sub": "aire de sierras para su asma",
+        "title": "Alta Gracia, Córdoba"
+      },
+      "from": 760,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-12-canon-verde.mp4",
+      "to": 900
+    },
+    {
+      "chip": {
+        "sub": "libros, deporte y mucha inquietud",
+        "title": "Ernesto, de niño"
+      },
+      "from": 900,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-14-andes-nieve.mp4",
+      "to": 1040
+    },
+    {
+      "chip": {
+        "sub": "a estudiar medicina",
+        "title": "Buenos Aires"
+      },
+      "from": 1160,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-16-buenos-aires.mp4",
+      "to": 1310
+    },
+    {
+      "chip": {
+        "sub": "con Alberto Granado",
+        "title": "1952: el viaje en moto"
+      },
+      "from": 1540,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-08-moto-pov.mp4",
+      "to": 1650
+    },
+    {
+      "chip": {
+        "sub": "recorriendo Sudamérica",
+        "title": "La Poderosa II"
+      },
+      "from": 1650,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-09-moto-carretera.mp4",
+      "to": 1760
+    },
+    {
+      "chip": {
+        "sub": "miles de kilómetros",
+        "title": "Sudamérica en moto"
+      },
+      "from": 1760,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-10-moto-primer-plano.mp4",
+      "to": 1840
+    },
+    {
+      "chip": {
+        "sub": "la pobreza que vio en el camino",
+        "title": "Machu Picchu, Perú"
+      },
+      "from": 1960,
+      "kind": "video-box",
+      "src": "assets/daily/che-nacio/clip-17-machu-picchu.mp4",
+      "to": 2080
+    },
+    {
+      "chip": {
+        "sub": "las desigualdades de América Latina",
+        "title": "El desierto andino"
+      },
+      "from": 2080,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-13-desierto.mp4",
+      "to": 2200
+    },
+    {
+      "chip": {
+        "sub": "siguió viajando",
+        "title": "Guatemala y México"
+      },
+      "from": 2320,
+      "kind": "video-box",
+      "src": "assets/daily/che-nacio/clip-11-selva-lluvia.mp4",
+      "to": 2450
+    },
+    {
+      "chip": {
+        "sub": "rumbo a la Sierra Maestra",
+        "title": "El Granma, 1956"
+      },
+      "from": 2660,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-sierra-maestra.mp4",
+      "to": 2810
+    },
+    {
+      "chip": {
+        "sub": "la lucha que transformó la isla",
+        "title": "Cuba, 1956"
+      },
+      "from": 2810,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-habana-convertible.mp4",
+      "to": 2900
+    },
+    {
+      "chip": {
+        "sub": "la lucha que transformó la isla",
+        "title": "La Habana"
+      },
+      "from": 2900,
+      "kind": "video-box",
+      "src": "assets/daily/che-nacio/clip-habana.mp4",
+      "to": 3050
+    },
+    {
+      "chip": {
+        "sub": "el Tren Blindado",
+        "title": "Santa Clara, diciembre de 1958"
+      },
+      "from": 3110,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-20-tren-bulldozer.mp4",
+      "to": 3220
+    },
+    {
+      "chip": {
+        "sub": "Santa Clara, Cuba",
+        "title": "El mausoleo del Che"
+      },
+      "from": 3220,
+      "kind": "photo-full",
+      "src": "assets/daily/che-nacio/habana.jpg",
+      "to": 3300
+    },
+    {
+      "chip": {
+        "sub": "Santa Clara, 1958",
+        "title": "La batalla que ganó la Revolución"
+      },
+      "from": 3360,
+      "kind": "video-box",
+      "src": "assets/daily/che-nacio/clip-21-tren-vagon.mp4",
+      "to": 3480
+    },
+    {
+      "chip": {
+        "sub": "el Che, ministro del nuevo gobierno",
+        "title": "La Habana, 1959"
+      },
+      "from": 3480,
+      "kind": "video-box",
+      "src": "assets/daily/che-nacio/clip-15-mercado-habana.mp4",
+      "to": 3600
+    },
+    {
+      "chip": {
+        "sub": "la guerrilla fracasó",
+        "title": "Bolivia, 1967"
+      },
+      "from": 3660,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-bolivia.mp4",
+      "to": 3810
+    },
+    {
+      "chip": {
+        "sub": "La Higuera, Bolivia",
+        "title": "La Ruta del Che"
+      },
+      "from": 3840,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-22-ruta-che.mp4",
+      "to": 3990
+    },
+    {
+      "chip": {
+        "sub": "tenía 39 años",
+        "title": "9 de octubre de 1967"
+      },
+      "from": 3990,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-23-che-memorial.mp4",
+      "to": 4140
+    },
+    {
+      "chip": {
+        "sub": "Alberto Korda, 1960",
+        "title": "Guerrillero Heroico"
+      },
+      "from": 4140,
+      "kind": "photo-full",
+      "src": "assets/daily/che-nacio/che-retrato.jpg",
+      "to": 4250
+    },
+    {
+      "chip": {
+        "sub": "donde nació el Che",
+        "title": "Rosario, Argentina"
+      },
+      "from": 4310,
+      "kind": "video-full",
+      "src": "assets/daily/che-nacio/clip-rosario.mp4",
+      "to": 4400
+    },
+    {
+      "chip": {
+        "sub": "símbolo mundial de la revolución",
+        "title": "Un muchacho de Rosario"
+      },
+      "from": 4400,
+      "kind": "photo-full",
+      "src": "assets/daily/che-nacio/rosario.jpg",
+      "to": 4490
+    },
+    {
+      "from": 4330,
+      "kind": "chip",
+      "sub": "Cuéntame en los comentarios",
+      "title": "¿Cómo crees que lo logró?",
+      "to": 4500,
+      "top": 200
+    }
+  ],
+  "camera": [
+    {
+      "frame": 0,
+      "target": {
+        "kind": "globe"
+      }
+    },
+    {
+      "frame": 105,
+      "target": {
+        "kind": "country",
+        "name": "Argentina"
+      }
+    },
+    {
+      "frame": 180,
+      "target": {
+        "country": "Argentina",
+        "kind": "point",
+        "lat": -32.95,
+        "lon": -60.65,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 700,
+      "target": {
+        "country": "Argentina",
+        "kind": "point",
+        "lat": -32.95,
+        "lon": -60.65,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 760,
+      "target": {
+        "country": "Argentina",
+        "kind": "point",
+        "lat": -31.65,
+        "lon": -64.43,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 1100,
+      "target": {
+        "country": "Argentina",
+        "kind": "point",
+        "lat": -31.65,
+        "lon": -64.43,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 1160,
+      "target": {
+        "country": "Argentina",
+        "kind": "point",
+        "lat": -34.6,
+        "lon": -58.38,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 1480,
+      "target": {
+        "country": "Argentina",
+        "kind": "point",
+        "lat": -34.6,
+        "lon": -58.38,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 1540,
+      "target": {
+        "country": "Peru",
+        "kind": "point",
+        "lat": -13.16,
+        "lon": -72.54,
+        "zoom": 2.2
+      }
+    },
+    {
+      "frame": 1900,
+      "target": {
+        "country": "Peru",
+        "kind": "point",
+        "lat": -13.16,
+        "lon": -72.54,
+        "zoom": 2.2
+      }
+    },
+    {
+      "frame": 1960,
+      "target": {
+        "country": "Guatemala",
+        "kind": "point",
+        "lat": 14.63,
+        "lon": -90.51,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 2260,
+      "target": {
+        "country": "Guatemala",
+        "kind": "point",
+        "lat": 14.63,
+        "lon": -90.51,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 2320,
+      "target": {
+        "country": "Mexico",
+        "kind": "point",
+        "lat": 19.43,
+        "lon": -99.13,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 2600,
+      "target": {
+        "country": "Mexico",
+        "kind": "point",
+        "lat": 19.43,
+        "lon": -99.13,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 2660,
+      "target": {
+        "kind": "country",
+        "name": "Cuba"
+      }
+    },
+    {
+      "frame": 2840,
+      "target": {
+        "kind": "country",
+        "name": "Cuba"
+      }
+    },
+    {
+      "frame": 2900,
+      "target": {
+        "country": "Cuba",
+        "kind": "point",
+        "lat": 20.0,
+        "lon": -76.9,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 3050,
+      "target": {
+        "country": "Cuba",
+        "kind": "point",
+        "lat": 20.0,
+        "lon": -76.9,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 3110,
+      "target": {
+        "country": "Cuba",
+        "kind": "point",
+        "lat": 22.42,
+        "lon": -79.97,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 3300,
+      "target": {
+        "country": "Cuba",
+        "kind": "point",
+        "lat": 22.42,
+        "lon": -79.97,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 3360,
+      "target": {
+        "country": "Cuba",
+        "kind": "point",
+        "lat": 23.11,
+        "lon": -82.36,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 3600,
+      "target": {
+        "country": "Cuba",
+        "kind": "point",
+        "lat": 23.11,
+        "lon": -82.36,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 3660,
+      "target": {
+        "kind": "country",
+        "name": "Bolivia"
+      }
+    },
+    {
+      "frame": 3780,
+      "target": {
+        "kind": "country",
+        "name": "Bolivia"
+      }
+    },
+    {
+      "frame": 3840,
+      "target": {
+        "country": "Bolivia",
+        "kind": "point",
+        "lat": -18.8,
+        "lon": -64.2,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 4250,
+      "target": {
+        "country": "Bolivia",
+        "kind": "point",
+        "lat": -18.8,
+        "lon": -64.2,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 4310,
+      "target": {
+        "kind": "country",
+        "name": "Argentina",
+        "zoom": 1.4
+      }
+    },
+    {
+      "frame": 4560,
+      "target": {
+        "kind": "country",
+        "name": "Argentina",
+        "zoom": 1.4
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "ar",
+      "from": 87,
+      "name": "Argentina"
+    },
+    {
+      "code": "cu",
+      "from": 2660,
+      "name": "Cuba"
+    }
+  ],
+  "highlights": [
+    {
+      "color": "#ffc94d",
+      "from": 3660,
+      "kind": "country",
+      "name": "Bolivia",
+      "to": 3840
+    }
+  ],
+  "hookText": {
+    "from": 45,
+    "size": 72,
+    "text": "¿NACIÓ EN ROSARIO Y ACABÓ EN CAMISETAS?",
+    "to": 240,
+    "top": 70
+  },
+  "memes": [
+    {
+      "from": 596,
+      "src": "assets/daily/che-nacio/meme-camiseta.mp4",
+      "to": 686,
+      "top": 350,
+      "loopFrames": 24,
+      "height": 380
+    },
+    {
+      "from": 1310,
+      "src": "assets/daily/che-nacio/meme-nerd.mp4",
+      "to": 1400,
+      "top": 352,
+      "loopFrames": 42,
+      "height": 376
+    },
+    {
+      "from": 1840,
+      "src": "assets/daily/che-nacio/meme-moto.mp4",
+      "to": 1900,
+      "top": 357,
+      "loopFrames": 10,
+      "height": 366
+    },
+    {
+      "from": 2450,
+      "src": "assets/daily/che-nacio/meme-destino.mp4",
+      "to": 2540,
+      "top": 302,
+      "loopFrames": 58,
+      "height": 476
+    },
+    {
+      "from": 4490,
+      "src": "assets/daily/che-nacio/meme-cierre.mp4",
+      "to": 4562,
+      "top": 202,
+      "loopFrames": 42,
+      "height": 675
+    }
+  ],
+  "narration": "assets/daily/che-nacio/narracion.mp3",
+  "poses": [
+    {
+      "from": 0,
+      "pose": "che-boina",
+      "to": 700
+    },
+    {
+      "from": 700,
+      "pose": "che-libro",
+      "to": 1160
+    },
+    {
+      "from": 1160,
+      "pose": "che-mapa",
+      "to": 1540
+    },
+    {
+      "from": 1540,
+      "pose": "che-uniforme",
+      "to": 2320
+    },
+    {
+      "from": 2320,
+      "pose": "che-boina",
+      "to": 2660
+    },
+    {
+      "from": 2660,
+      "pose": "che-uniforme",
+      "to": 3360
+    },
+    {
+      "from": 3360,
+      "pose": "che-boina",
+      "to": 3660
+    },
+    {
+      "from": 3660,
+      "pose": "che-uniforme",
+      "to": 4310
+    },
+    {
+      "from": 4310,
+      "pose": "che-boina",
+      "to": 4592
+    }
+  ],
+  "rings": [
+    {
+      "color": "#ffc94d",
+      "from": 180,
+      "lat": -32.95,
+      "lon": -60.65,
+      "to": 700
+    },
+    {
+      "color": "#ffc94d",
+      "from": 3110,
+      "lat": 22.42,
+      "lon": -79.97,
+      "to": 3300
+    },
+    {
+      "color": "#ffc94d",
+      "from": 3840,
+      "lat": -18.8,
+      "lon": -64.2,
+      "to": 4250
+    }
+  ],
+  "slug": "che-nacio-horizontal",
+  "title": "¿Dónde nació el Che Guevara? De Rosario al mundo (horizontal)",
+  "totalFrames": 4592,
+  "memeWidth": 675
+}

@@ -1,0 +1,482 @@
+{
+  "aids": [
+    {
+      "chip": {
+        "sub": "73 años desaparecido",
+        "title": "CASI 4 KM BAJO EL OCÉANO"
+      },
+      "from": 250,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-01-proa-titanic-puerto.mp4",
+      "to": 400
+    },
+    {
+      "chip": {
+        "sub": "el Titanic zarpa de Southampton",
+        "title": "10 DE ABRIL DE 1912"
+      },
+      "from": 407,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-04-multitud-despidiendo-barco.mp4",
+      "to": 557
+    },
+    {
+      "chip": {
+        "sub": "su viaje inaugural, rumbo a Nueva York",
+        "title": "SOUTHAMPTON, INGLATERRA"
+      },
+      "from": 557,
+      "kind": "photo-full",
+      "src": "assets/daily/titanic/titanic-southampton.jpg",
+      "to": 707
+    },
+    {
+      "chip": {
+        "sub": "con escalas en Cherburgo y Queenstown",
+        "title": "RUMBO A NUEVA YORK"
+      },
+      "from": 707,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-05-barco-en-el-mar-remolcador.mp4",
+      "to": 823
+    },
+    {
+      "chip": {
+        "sub": "de su época, 4 chimeneas humeando",
+        "title": "EL BARCO MÁS GRANDE"
+      },
+      "from": 823,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-02-barco-cuatro-chimeneas.mp4",
+      "to": 973
+    },
+    {
+      "barPct": 100,
+      "big": "269 METROS",
+      "from": 973,
+      "kind": "card-big",
+      "label": "de longitud",
+      "sub": "restaurantes y salones de lujo",
+      "to": 1093
+    },
+    {
+      "chip": {
+        "sub": "salones elegantes en cubierta",
+        "title": "LUJO DE HOTEL 5 ESTRELLAS"
+      },
+      "from": 1180,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-09-cubierta-con-botes.mp4",
+      "to": 1279
+    },
+    {
+      "chip": {
+        "sub": "y al destino le encanta escuchar eso",
+        "title": "LO LLAMABAN INSUMERGIBLE"
+      },
+      "from": 1279,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-03-botes-salvavidas-cubierta.mp4",
+      "to": 1400
+    },
+    {
+      "chip": {
+        "sub": "choca contra un iceberg",
+        "title": "14 DE ABRIL · 23:40"
+      },
+      "from": 1529,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-06-campo-de-hielo.mp4",
+      "to": 1679
+    },
+    {
+      "chip": {
+        "sub": "de Terranova, Canadá",
+        "title": "600 KM AL SURESTE"
+      },
+      "from": 1679,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-18-icebergs-oceano.mp4",
+      "to": 1829
+    },
+    {
+      "chip": {
+        "sub": "dañados por el impacto",
+        "title": "5 DE 16 COMPARTIMENTOS"
+      },
+      "from": 1829,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-22-iceberg-desprendimiento.mp4",
+      "to": 1936
+    },
+    {
+      "chip": {
+        "sub": "el diseño no aguantaba tanto",
+        "title": "EL AGUA COMENZABA A ENTRAR"
+      },
+      "from": 1936,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-20-tormenta-oceano.mp4",
+      "to": 2086
+    },
+    {
+      "chip": {
+        "sub": "apareció mientras se inundaba",
+        "title": "OTRA TRAGEDIA: LOS BOTES"
+      },
+      "from": 2086,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-21-olas-espuma.mp4",
+      "to": 2238
+    },
+    {
+      "chip": {
+        "sub": "en toda la cubierta",
+        "title": "SOLO 20 BOTES SALVAVIDAS"
+      },
+      "from": 2238,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-03-botes-salvavidas-cubierta.mp4",
+      "to": 2388
+    },
+    {
+      "barPct": 100,
+      "big": "1,178 LUGARES",
+      "from": 2388,
+      "kind": "card-big",
+      "label": "en los 20 botes",
+      "sub": "para 2,223 personas a bordo",
+      "to": 2508
+    },
+    {
+      "chip": {
+        "sub": "y ni la mitad tenía lugar en un bote",
+        "title": "EL ICEBERG"
+      },
+      "from": 2508,
+      "kind": "photo-full",
+      "src": "assets/daily/titanic/iceberg.jpg",
+      "to": 2654
+    },
+    {
+      "chip": {
+        "sub": "menos de 3 horas después del choque",
+        "title": "2:20 DE LA MADRUGADA"
+      },
+      "from": 2654,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-19-noche-estrellada.mp4",
+      "to": 2834
+    },
+    {
+      "chip": {
+        "sub": "también murió aquella noche",
+        "title": "EL CAPITÁN EDWARD SMITH"
+      },
+      "from": 3071,
+      "kind": "photo-full",
+      "src": "assets/daily/titanic/capitan-smith-h.jpg",
+      "to": 3201
+    },
+    {
+      "chip": {
+        "sub": "rescató a los supervivientes",
+        "title": "EL CARPATHIA"
+      },
+      "from": 3201,
+      "kind": "photo-full",
+      "src": "assets/daily/titanic/carpathia.jpg",
+      "to": 3351
+    },
+    {
+      "chip": {
+        "sub": "1,517 personas perdieron la vida",
+        "title": "706 SOBREVIVIERON"
+      },
+      "from": 3351,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-07-tripulacion-chalecos.mp4",
+      "to": 3447
+    },
+    {
+      "barPct": 100,
+      "big": "706 RESCATADOS",
+      "from": 3456,
+      "kind": "card-big",
+      "label": "por el Carpathia",
+      "sub": "1,517 perdieron la vida",
+      "to": 3576
+    },
+    {
+      "chip": {
+        "sub": "de profundidad, en el Atlántico Norte",
+        "title": "3,800 METROS"
+      },
+      "from": 3774,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-13-punta-proa-pecio.mp4",
+      "to": 3924
+    },
+    {
+      "chip": {
+        "sub": "las coordenadas del pecio",
+        "title": "41°43′ N · 49°56′ O"
+      },
+      "from": 3924,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-11-casco-pecio.mp4",
+      "to": 4074
+    },
+    {
+      "chip": {
+        "sub": "cerca de Terranova",
+        "title": "EN EL ATLÁNTICO NORTE"
+      },
+      "from": 4074,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-14-cubierta-proa-pecio.mp4",
+      "to": 4191
+    },
+    {
+      "chip": {
+        "sub": "nadie sabía dónde estaba",
+        "title": "73 AÑOS OCULTO"
+      },
+      "from": 4200,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-15-rusticles-pecio.mp4",
+      "to": 4350
+    },
+    {
+      "chip": {
+        "sub": "lo encontró el 1 de septiembre de 1985",
+        "title": "ROBERT BALLARD"
+      },
+      "from": 4350,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-16-expedicion-pecio.mp4",
+      "to": 4452
+    },
+    {
+      "chip": {
+        "sub": "el barco que parecía invencible",
+        "title": "HOY SIGUE EN EL FONDO"
+      },
+      "from": 4461,
+      "kind": "photo-full",
+      "src": "assets/daily/titanic/pecio.jpg",
+      "to": 4611
+    },
+    {
+      "chip": {
+        "sub": "su historia sigue fascinando",
+        "title": "DE DOCUMENTALES AL CINE"
+      },
+      "from": 4611,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-17-borde-pecio.mp4",
+      "to": 4731
+    },
+    {
+      "chip": {
+        "sub": "la última palabra",
+        "title": "EL OCÉANO TUVO"
+      },
+      "from": 4929,
+      "kind": "video-full",
+      "src": "assets/daily/titanic/clip-12-maquinaria-pecio.mp4",
+      "to": 5050
+    },
+    {
+      "from": 5050,
+      "kind": "chip",
+      "title": "¿TE HABRÍAS SUBIDO AL BOTE?",
+      "to": 5195,
+      "top": 40
+    }
+  ],
+  "camera": [
+    {
+      "frame": 0,
+      "target": {
+        "kind": "globe"
+      }
+    },
+    {
+      "frame": 105,
+      "target": {
+        "dx": -0.3,
+        "dy": 0,
+        "kind": "country",
+        "name": "United Kingdom"
+      }
+    },
+    {
+      "frame": 180,
+      "target": {
+        "country": "United Kingdom",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 50.9,
+        "lon": -1.4,
+        "zoom": 1.5
+      }
+    },
+    {
+      "frame": 240,
+      "target": {
+        "country": "Canada",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 41.73,
+        "lon": -49.95,
+        "zoom": 2.2
+      }
+    },
+    {
+      "frame": 1500,
+      "target": {
+        "country": "Canada",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 41.73,
+        "lon": -49.95,
+        "zoom": 2.2
+      }
+    },
+    {
+      "frame": 3774,
+      "target": {
+        "country": "Canada",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 41.73,
+        "lon": -49.95,
+        "zoom": 2.2
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "color": "#ffc94d",
+      "from": 87,
+      "kind": "country",
+      "name": "United Kingdom"
+    }
+  ],
+  "hookText": {
+    "from": 45,
+    "size": 72,
+    "text": "¿4 KILÓMETROS BAJO EL MAR?",
+    "to": 300,
+    "top": 70
+  },
+  "memeWidth": 675,
+  "memes": [
+    {
+      "from": 1093,
+      "src": "assets/daily/titanic/meme-02-jack-rose.mp4",
+      "to": 1180,
+      "top": 350,
+      "loopFrames": 82,
+      "height": 380
+    },
+    {
+      "from": 1400,
+      "src": "assets/daily/titanic/meme-01-insumergible.mp4",
+      "to": 1490,
+      "top": 381,
+      "loopFrames": 72,
+      "height": 318
+    },
+    {
+      "from": 2834,
+      "src": "assets/daily/titanic/meme-03-orquesta.mp4",
+      "to": 3044,
+      "top": 350,
+      "loopFrames": 210,
+      "height": 379
+    },
+    {
+      "from": 3576,
+      "src": "assets/daily/titanic/meme-05-frio.mp4",
+      "to": 3772,
+      "top": 350,
+      "loopFrames": 196,
+      "height": 379
+    },
+    {
+      "from": 4731,
+      "src": "assets/daily/titanic/meme-04-rey-del-mundo.mp4",
+      "to": 4911,
+      "top": 350,
+      "loopFrames": 180,
+      "height": 379
+    }
+  ],
+  "narration": "assets/daily/titanic/narracion.mp3",
+  "poses": [
+    {
+      "from": 0,
+      "pose": "titanic-capitan",
+      "scale": 1.0,
+      "to": 1279,
+      "x": 20,
+      "y": 540
+    },
+    {
+      "from": 1279,
+      "pose": "titanic-violin",
+      "scale": 0.85,
+      "to": 3071,
+      "x": 100,
+      "y": 490
+    },
+    {
+      "from": 3071,
+      "pose": "titanic-salvavidas",
+      "scale": 0.9,
+      "to": 4461,
+      "x": 200,
+      "y": 580
+    },
+    {
+      "from": 4461,
+      "pose": "titanic-frio",
+      "scale": 1.05,
+      "to": 5195,
+      "x": 70,
+      "y": 520
+    }
+  ],
+  "rings": [
+    {
+      "color": "#ffc94d",
+      "from": 180,
+      "lat": 50.9,
+      "lon": -1.4,
+      "to": 800
+    },
+    {
+      "color": "#ffc94d",
+      "from": 1500,
+      "lat": 41.73,
+      "lon": -49.95,
+      "to": 1900
+    },
+    {
+      "color": "#ffc94d",
+      "from": 3774,
+      "lat": 41.73,
+      "lon": -49.95,
+      "to": 4200
+    }
+  ],
+  "slug": "titanic-horizontal",
+  "title": "¿Dónde se hundió el Titanic? A casi 4 km bajo el Atlántico (horizontal)",
+  "totalFrames": 5195
+}

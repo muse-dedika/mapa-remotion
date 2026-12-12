@@ -1,0 +1,497 @@
+{
+  "aids": [
+    {
+      "from": 120,
+      "to": 270,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-02-luna-primer-plano.mp4",
+      "chip": {
+        "title": "384,400 KILÓMETROS",
+        "sub": "una simple roca flotando"
+      }
+    },
+    {
+      "from": 270,
+      "to": 420,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-13-olas-orilla-playa.mp4",
+      "chip": {
+        "title": "MÁS INFLUENCIA DE LO QUE CREES",
+        "sub": "sobre tu vida, todos los días"
+      }
+    },
+    {
+      "from": 510,
+      "to": 648,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-16-olas-rocas.mp4",
+      "chip": {
+        "title": "SI DESAPARECIERA...",
+        "sub": "esto es lo que pasaría"
+      }
+    },
+    {
+      "from": 648,
+      "to": 798,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-14-olas-playa.mp4",
+      "chip": {
+        "title": "LAS MAREAS",
+        "sub": "suben y bajan con la Luna"
+      }
+    },
+    {
+      "from": 798,
+      "to": 918,
+      "kind": "card-big",
+      "big": "70%",
+      "label": "de las mareas",
+      "barPct": 100,
+      "sub": "las mueve la gravedad de la Luna"
+    },
+    {
+      "from": 918,
+      "to": 1068,
+      "kind": "photo-full",
+      "src": "assets/daily/que-pasaria-sin-luna/mareas.jpg",
+      "chip": {
+        "title": "MAREAS MÁS DÉBILES",
+        "sub": "el Sol solo no alcanza"
+      }
+    },
+    {
+      "from": 1068,
+      "to": 1218,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-15-olas-espuma.mp4",
+      "chip": {
+        "title": "ECOSISTEMAS EN RIESGO",
+        "sub": "se alimentan con las mareas"
+      }
+    },
+    {
+      "from": 1218,
+      "to": 1293,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-03b-luna-roja-corto.mp4",
+      "chip": {
+        "title": "SE PIERDE LA MEZCLA",
+        "sub": "circulación de nutrientes"
+      }
+    },
+    {
+      "from": 1293,
+      "to": 1353,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-01b-luna-llena-corto.mp4",
+      "chip": {
+        "title": "SIN MAREAS, SIN MEZCLA",
+        "sub": "la circulación de nutrientes se altera"
+      }
+    },
+    {
+      "from": 1368,
+      "to": 1518,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-06-tierra-noche-satelite.mp4",
+      "chip": {
+        "title": "ESTABILIZADOR DE LA TIERRA",
+        "sub": "el eje no se mueve solo"
+      }
+    },
+    {
+      "from": 1518,
+      "to": 1638,
+      "kind": "card-big",
+      "big": "23.5°",
+      "label": "inclinación actual del eje",
+      "barPct": 100,
+      "sub": "con variaciones pequeñas"
+    },
+    {
+      "from": 1638,
+      "to": 1788,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-07-tierra-girando.mp4",
+      "chip": {
+        "title": "SIN LUNA: CAOS",
+        "sub": "el eje oscilaría sin control"
+      }
+    },
+    {
+      "from": 1788,
+      "to": 1908,
+      "kind": "card-big",
+      "big": "0° A 85°",
+      "label": "oscilación caótica del eje",
+      "barPct": 100,
+      "sub": "sin la influencia lunar"
+    },
+    {
+      "from": 1908,
+      "to": 2058,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-19-tormenta-oceano.mp4",
+      "chip": {
+        "title": "ESTACIONES EXTREMAS",
+        "sub": "clima impredecible"
+      }
+    },
+    {
+      "from": 2058,
+      "to": 2208,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-20-huracan-satelite.mp4",
+      "chip": {
+        "title": "TRANSFORMACIONES BRUTALES",
+        "sub": "unas regiones, otras no"
+      }
+    },
+    {
+      "from": 2418,
+      "to": 2568,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-21-olas-tormenta-faro.mp4",
+      "chip": {
+        "title": "Y TODAVÍA HAY MÁS",
+        "sub": "miles de millones de años"
+      }
+    },
+    {
+      "from": 2568,
+      "to": 2718,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-11-noche-lago-estrellas.mp4",
+      "chip": {
+        "title": "DÍAS DE 6 HORAS",
+        "sub": "cuando la Tierra era joven"
+      }
+    },
+    {
+      "from": 2718,
+      "to": 2838,
+      "kind": "card-big",
+      "big": "DE 6 A 24 HORAS",
+      "label": "la Luna frenó la rotación",
+      "barPct": 100,
+      "sub": "frenado de marea, miles de millones de años"
+    },
+    {
+      "from": 2838,
+      "to": 2988,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-08-estrellas-espacio.mp4",
+      "chip": {
+        "title": "EL FRENADO SE DETENDRÍA",
+        "sub": "sin Luna, no hay freno"
+      }
+    },
+    {
+      "from": 2988,
+      "to": 3138,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-05-eclipse-luna-nublada.mp4",
+      "chip": {
+        "title": "ADIÓS A LOS ECLIPSES",
+        "sub": "tal como los conocemos"
+      }
+    },
+    {
+      "from": 3138,
+      "to": 3288,
+      "kind": "photo-full",
+      "src": "assets/daily/que-pasaria-sin-luna/eclipse.jpg",
+      "chip": {
+        "title": "ECLIPSE LUNAR",
+        "sub": "un espectáculo perdido"
+      }
+    },
+    {
+      "from": 3288,
+      "to": 3438,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-12-cielo-estrellado-vertical.mp4",
+      "chip": {
+        "title": "NOCHES MUCHO MÁS OSCURAS",
+        "sub": "sin luz lunar"
+      }
+    },
+    {
+      "from": 3438,
+      "to": 3588,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-23-buho-ululando.mp4",
+      "chip": {
+        "title": "ANIMALES PERDIDOS",
+        "sub": "se orientan con la Luna"
+      }
+    },
+    {
+      "from": 3588,
+      "to": 3738,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-24-tortuga-marina.mp4",
+      "chip": {
+        "title": "MIGRAR Y REPRODUCIRSE",
+        "sub": "con la luz de la Luna"
+      }
+    },
+    {
+      "from": 3738,
+      "to": 3888,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-25-lobo-crepusculo.mp4",
+      "chip": {
+        "title": "UN MUNDO DIFERENTE",
+        "sub": "tendrían que adaptarse"
+      }
+    },
+    {
+      "from": 3972,
+      "to": 4047,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-04-nubes-sobre-luna.mp4",
+      "chip": {
+        "title": "NACIÓ HACE 4,500 M. DE AÑOS",
+        "sub": "de un choque cósmico"
+      }
+    },
+    {
+      "from": 4047,
+      "to": 4122,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-09-cielo-estrellado.mp4",
+      "chip": {
+        "title": "DE UN CHOQUE CÓSMICO",
+        "sub": "surgió nuestro satélite"
+      }
+    },
+    {
+      "from": 4122,
+      "to": 4242,
+      "kind": "card-big",
+      "big": "THEIA",
+      "label": "chocó contra la joven Tierra",
+      "barPct": 100,
+      "sub": "y nació nuestro satélite"
+    },
+    {
+      "from": 4242,
+      "to": 4392,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-10-via-lactea.mp4",
+      "chip": {
+        "title": "SE ALEJA 3.8 CM AL AÑO",
+        "sub": "cada año, un poco más lejos"
+      }
+    },
+    {
+      "from": 4392,
+      "to": 4542,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-18-amanecer-oceano.mp4",
+      "chip": {
+        "title": "PERO TRANQUILO",
+        "sub": "no va a desaparecer mañana"
+      }
+    },
+    {
+      "from": 4542,
+      "to": 4692,
+      "kind": "photo-full",
+      "src": "assets/daily/que-pasaria-sin-luna/luna-llena.jpg",
+      "chip": {
+        "title": "LÁMPARA NATURAL",
+        "sub": "para tus noches románticas"
+      }
+    },
+    {
+      "from": 4761,
+      "to": 4830,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-17-playa-atardecer.mp4",
+      "chip": {
+        "title": "MIRA LA LUNA ESTA NOCHE",
+        "sub": "mantiene el equilibrio"
+      }
+    },
+    {
+      "from": 4830,
+      "to": 4899,
+      "kind": "video-full",
+      "src": "assets/daily/que-pasaria-sin-luna/clip-22-atardecer-mar.mp4",
+      "chip": {
+        "title": "EL EQUILIBRIO DEL PLANETA",
+        "sub": "gracias a la Luna"
+      }
+    },
+    {
+      "from": 4950,
+      "to": 5109,
+      "kind": "chip",
+      "title": "¿QUÉ EXTRAÑARÍAS PRIMERO?",
+      "sub": "su luz, las mareas o la estabilidad",
+      "top": 150
+    }
+  ],
+  "camera": [
+    {
+      "frame": 0,
+      "target": {
+        "kind": "globe"
+      }
+    },
+    {
+      "frame": 105,
+      "target": {
+        "country": "Mexico",
+        "dx": 0.25,
+        "dy": -0.05,
+        "hdx": -0.06,
+        "kind": "point",
+        "lat": 10,
+        "lon": -130,
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 240,
+      "target": {
+        "country": "Mexico",
+        "dx": 0.25,
+        "dy": -0.05,
+        "hdx": -0.06,
+        "kind": "point",
+        "lat": 10,
+        "lon": -130,
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 1500,
+      "target": {
+        "country": "Mexico",
+        "dx": 0.25,
+        "dy": -0.05,
+        "hdx": -0.06,
+        "kind": "point",
+        "lat": 10,
+        "lon": -130,
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 3774,
+      "target": {
+        "country": "Mexico",
+        "dx": 0.25,
+        "dy": -0.05,
+        "hdx": -0.06,
+        "kind": "point",
+        "lat": 10,
+        "lon": -130,
+        "zoom": 1.8
+      }
+    }
+  ],
+  "hookText": {
+    "from": 45,
+    "size": 46,
+    "text": "¿Y SI LA LUNA DESAPARECIERA?",
+    "to": 300,
+    "top": 110
+  },
+  "memeWidth": 675,
+  "memes": [
+    {
+      "from": 420,
+      "src": "assets/daily/que-pasaria-sin-luna/meme-01-roca-flotando.mp4",
+      "to": 510,
+      "top": 650,
+      "loopFrames": 90,
+      "height": 380
+    },
+    {
+      "from": 2208,
+      "src": "assets/daily/que-pasaria-sin-luna/meme-02-clima-vecino.mp4",
+      "to": 2418,
+      "top": 650,
+      "loopFrames": 210,
+      "height": 379
+    },
+    {
+      "from": 3888,
+      "src": "assets/daily/que-pasaria-sin-luna/meme-03-magia.mp4",
+      "to": 3972,
+      "top": 650,
+      "loopFrames": 84,
+      "height": 380
+    },
+    {
+      "from": 4692,
+      "src": "assets/daily/que-pasaria-sin-luna/meme-04-luna-romantica.mp4",
+      "to": 4761,
+      "top": 650,
+      "loopFrames": 69,
+      "height": 687
+    },
+    {
+      "from": 4899,
+      "src": "assets/daily/que-pasaria-sin-luna/meme-05-que-extranarias.mp4",
+      "to": 5109,
+      "top": 650,
+      "loopFrames": 210,
+      "height": 379
+    }
+  ],
+  "narration": "assets/daily/que-pasaria-sin-luna/narracion.mp3",
+  "poses": [
+    {
+      "from": 0,
+      "hscale": 1.0,
+      "hx": 20,
+      "hy": 540,
+      "pose": "luna-astronauta",
+      "scale": 1.0,
+      "to": 1500,
+      "x": 20,
+      "y": 1220
+    },
+    {
+      "from": 1500,
+      "hscale": 0.85,
+      "hx": 100,
+      "hy": 490,
+      "pose": "luna-telescopio",
+      "scale": 0.85,
+      "to": 3100,
+      "x": 140,
+      "y": 1130
+    },
+    {
+      "from": 3100,
+      "hscale": 0.9,
+      "hx": 200,
+      "hy": 580,
+      "pose": "luna-mirando",
+      "scale": 0.9,
+      "to": 4400,
+      "x": 260,
+      "y": 1290
+    },
+    {
+      "from": 4400,
+      "hscale": 1.05,
+      "hx": 70,
+      "hy": 520,
+      "pose": "luna-eclipse",
+      "scale": 1.05,
+      "to": 5109,
+      "x": 100,
+      "y": 1200
+    }
+  ],
+  "slug": "que-pasaria-sin-luna",
+  "title": "¿Qué pasaría si la Luna desapareciera? La guardiana de las mareas y del clima",
+  "totalFrames": 5109
+}

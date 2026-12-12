@@ -51,8 +51,15 @@ NO bélicos.
   desde este entorno (403). Fotos verticales casi a pantalla completa
   (1080x1522 en (0,199)); apaisadas en marco ancho.
 - Clips de video: yt-dlp directo con `--impersonate chrome`
-  (720p/1080p, verificado 2026-12-03, sin bloqueo). Respaldo:
-  `~/workspace/bin/yt-720.py` (Invidious) o Giphy.
+  (720p/1080p). **USAR SIEMPRE LA RUTA COMPLETA
+  `~/workspace/bin/yt-dlp`** (wrapper persistente, sobrevive a reinicios
+  de la VM; el `yt-dlp` de /usr/local/bin se borra al reiniciar y el
+  comando pelado da "command not found"). **OJO: el bloqueo de YouTube
+  va y viene** ("Sign in to confirm you're not a bot" incluso con
+  --impersonate chrome; funcionó 2026-12-03 y la noche del 04, bloqueado
+  la mañana del 04): si el directo da ese error, NO reintentarlo
+  varias veces — pasar DE INMEDIATO al respaldo `~/workspace/bin/yt-720.py`
+  (Invidious, verificado funcionando 2026-12-04) o Giphy.
   **Regla de calidad (usuaria, 2026-12-03): si un clip horizontal
   se va a usar en vertical (recortado para llenar 1080x1920), bajarlo
   en MEJOR CALIDAD (4K o 2K) para que no pierda tanto al estirar; en
@@ -79,6 +86,67 @@ NO bélicos.
   ayuda); el flujo NUNCA se queda quieto — siempre pasa algo: el mapa
   se mueve, aparece una imagen, un meme, un video... Un video al día,
   sin prisa: tómate tu tiempo.
+- **RITMO / DENSIDAD VISUAL (usuaria, 2026-12-04): el video va CARGADO
+  de información, clips y detalles: un cambio visual cada 5-6 SEGUNDOS
+  como máximo (clips, fotos, memes, tarjetas de datos, chips,
+  movimientos de mapa). Un video de ~155 s lleva unos 26-30 momentos
+  visuales. Cada lugar o bloque (~30 s de narración) lleva 5-6
+  visuales seguidos, por ejemplo: foto → clip real → otra foto o
+  segundo clip → meme → tarjeta de datos → movimiento de mapa. Las
+  fotos que podrían ser videos deben ser videos (un clip real por
+  lugar como mínimo). Nada de tramos largos con solo el globo y la
+  narración.**
+- **MEMES EN CADA BROMA (usuaria, 2026-12-04): un meme CADA VEZ que el
+  guion hace una broma o dice algo chistoso — no un número fijo. GIFs
+  de Giphy y/o memes de video de Vlipsy, lo que mejor vaya con el
+  chiste, en el momento exacto de la broma. Usar todo lo disponible:
+  GIFs, video-memes, fotos, clips reales, mapa, chips, tarjetas.**
+- **POSES TEMÁTICAS DE MAPI (usuaria, 2026-12-04): NO reutilizar solo
+  las 7 poses existentes — crear poses NUEVAS de Mapi con vestuario y
+  accesorios del tema de cada video. Ejemplos: si el tema es Frida
+  Kahlo, Mapi con traje de la época; si se habla de pintura, Mapi con
+  una paleta de colores en la mano. La pose debe ir con lo narrado Y
+  con el tema.**
+- **CLIPS CASI CONTINUOS (usuaria, 2026-12-04): el video va LLENO de
+  clips de video reales, casi uno tras otro. Los clips solo
+  desaparecen cuando se mueve el mapa (viajes entre lugares). Los
+  textos en pantalla (chips) pueden ir ENCIMA de los videos sin
+  problema. MÍNIMO DE CLIPS (usuaria, 2026-12-04): mínimo **8 a 10
+  clips por minuto de video**, de unos **5 s cada uno**, dejando
+  espacios para el movimiento del mapa, los memes y demás. Para un
+  video de ~150 s, eso son **20 a 25 clips**. El video debe ser
+  mayormente video en movimiento, no fotos.**
+- **MAPi CAMBIA DE POSICIÓN, NO SOLO DE ROPA (usuaria, 2026-12-04):
+  las poses temáticas deben variar también en POSICIÓN y TAMAÑO en
+  pantalla (arriba/abajo, más grande/más chica, a la izquierda/al
+  centro), no solo el vestuario. En el Che v1 Mapi siempre estaba en
+  el mismo lugar (20,1220, 680 px) y se notaba. El spec debe llevar
+  x/y/escala por pose y variarlos en cada cambio de pose.**
+- **EL PERSONAJE DEL QUE SE HABLA SALE TODO EL VIDEO (usuaria,
+  2026-12-04): en biografías y "¿dónde nació...?" de una persona, el
+  personaje debe aparecer MUCHAS veces — fotos y, si existen, videos
+  de archivo de esa persona — no solo una imagen. Los videos de
+  archivo del personaje valen más que el relleno genérico (paisajes,
+  motos, desiertos). En el Che v1 solo salió el retrato de Korda una
+  vez y el resto fue relleno. Fuentes de archivo: Archive.org
+  (dominio público), Wikimedia Commons (fotos y videos), YouTube.**
+- **ZONA LIMPIA DETRÁS DE MAPI (usuaria, 2026-12-04): el mapa no
+  debe poner ningún país pegado a Mapi como una mancha. En el Che v1
+  los países vecinos en verde (Uruguay, Chile...) salían como una
+  mancha verde junto a su cabeza durante todo el video. Al encuadrar
+  cada zoom, el área detrás de Mapi (abajo a la izquierda) debe ser
+  océano limpio; verificarlo en los stills de cada cambio de cámara
+  y de pose, y ajustar el encuadre (desplazar el punto de enfoque)
+  hasta que no haya ningún país pegado a ella.**
+- **BANDERAS EN ALTA RESOLUCIÓN (usuaria, 2026-12-04): las banderas
+  se ven borrosas al hacer zoom porque se estiran. Se descargan en
+  w2560 (scripts/descargar-banderas.mjs, actualizado 2026-12-04;
+  antes w640). Si una bandera se sigue viendo suave al máximo zoom,
+  bajar el zoom de ese momento en vez de estirarla más.**
+- **SIN TEXTOS ENCIMADOS (defecto del Che v1): en el cierre se
+  encimaron dos textos ("¿Cómo crees que lo logró?" sobre "Un
+  muchacho de Rosario..."). Un solo texto a la vez; verificar el
+  outro en los stills.**
 - **Guiones: MANUAL MAESTRO en `daily/MANUAL-GUIONES.md`** (estilo de
   creación de guiones de la usuaria, 2026-11-30): LEERLO antes de
   escribir cualquier guion. Entretenimiento informativo, humor
@@ -125,6 +193,50 @@ NO bélicos.
   Descarga directa sin clave: `https://media.vlipsy.com/vlips/{id}/480p.mp4`.
 - Reglas de memes: `~/workspace/your_files/uso-de-memes-y-clips.md`.
 
+## Fuentes de video (usuaria, 2026-12-04)
+
+Ampliar fuentes: NO solo YouTube. YouTube SIGUE (yt-dlp directo con
+`--impersonate chrome`, respaldo Invidious). **Siempre verificar que
+el clip vaya con el tema** (ver el clip o al menos su
+miniatura/descripción antes de usarlo; si no corresponde, no va).
+- **Mixkit (mixkit.co)** — VERIFICADO 2026-12-04: descarga directa
+  con curl, sin cuenta ni clave. MP4 en
+  `assets.mixkit.co/videos/<id>/<id>-1080.mp4` (también 720p/360p).
+  Gratis, sin atribución. Buscar por tema en mixkit.co y copiar el
+  enlace del video.
+- **Coverr (coverr.co)** — VERIFICADO 2026-12-04: descarga directa
+  con curl, sin cuenta ni clave. MP4 en
+  `cdn.coverr.co/videos/<slug>/<res>.mp4` (360p/720p/1080p/4K).
+  Gratis, sin atribución.
+- **Wikimedia Commons** — videos .webm vía API
+  (`commons.wikimedia.org/w/api.php`). Licencias CC, crédito si se
+  publica. Anotar en FUENTES.md.
+- **Archive.org** — metraje de dominio público (ideal historia /
+  archivo). Búsqueda sin clave (advancedsearch API), descarga directa
+  `https://archive.org/download/<id>/<archivo>`.
+- **Pexels API (api.pexels.com)** — EMISIÓN DE CLAVES EN PAUSA
+  (verificado 2026-12-04: "New API key issuance is currently paused
+  and cannot be requested"). No se puede sacar clave nueva por ahora,
+  con ninguna cuenta. Cuenta creada con la cuenta de Google de Zamuel
+  Lito. Reintentarlo cuando Pexels reanude la emisión. Mientras tanto
+  Pexels solo sirve navegando (el navegador sí entra y descarga).
+- **Pixabay API (pixabay.com/api/videos/)** — CLAVE EN BÓVEDA SIN
+  VERIFICAR (custom.pixabay): rechazada 2 veces por la API (error 400
+  "Invalid or missing API key"). Pixabay bloquea el navegador de la
+  nube con Cloudflare en el callback de Google (varios intentos, no
+  temporal). Pixabay queda FUERA hasta nuevo aviso.
+- NO verificados por curl (cargan con JavaScript; el navegador sí los
+  abre, pero no sirven para descarga directa automatizada): Videvo,
+  Mazwai, Videezy (este último ni responde).
+- Regla de calidad: si un clip horizontal se usa en vertical, bajarlo
+  en MEJOR CALIDAD (4K o 2K).
+- **Verificación navegando (usuaria, 2026-12-04): cuando se preparan
+  los clips, buscarlos NAVEGANDO en la página, VER el video antes de
+  descargarlo y solo entonces bajarlo. La API (Pixabay/Pexels) es
+  para la corrida automática de las 2 am, que no tiene a nadie
+  navegando. Pixabay bloquea el navegador de la nube con Cloudflare;
+  para Pixabay la vía automática es la API.**
+
 ## Corrida diaria (paso a paso)
 
 ### 1. Elegir el tema
@@ -162,7 +274,7 @@ La narración corre a ~2.4 palabras por segundo.
   se arrastre).
 - 3-5 memes (Giphy): 1 por remate (gancho, dato fuerte, chiste,
   cierre). Descargar en mp4.
-- 1 clip de video real cuando el tema lo pida (yt-dlp `--impersonate chrome`, 720p/1080p; respaldo: yt-720.py).
+- 1 clip de video real cuando el tema lo pida (`~/workspace/bin/yt-dlp --impersonate chrome`, 720p/1080p; si YouTube bloquea con "Sign in to confirm you're not a bot", pasar de inmediato al respaldo: yt-720.py).
 - Anotar cada fuente en `FUENTES.md`.
 
 **d) Escribir el spec** en `daily/specs/<slug>.json` (ver
@@ -188,6 +300,15 @@ La narración corre a ~2.4 palabras por segundo.
   `card-bars` / `card-big` (datos), `video-full` / `video-box` /
   `photo-video` (corte rápido foto→video, `split` en fotogramas),
   `chip` (cierre). Cada ayuda lleva su chip con título y subtítulo.
+  **`hsrc` (opcional, en photo/video-full y -box):** fuente propia
+  para la horizontal — `build_horizontal.py` sustituye `src` por
+  `hsrc` en el spec horizontal. Sirve cuando una foto necesita un
+  recorte distinto en cada orientación (p. ej. una foto apaisada
+  cuyo recorte automático vertical deja fuera a la persona: se crea
+  un recorte vertical `*-v.jpg` para la vertical y se deja la
+  original en `hsrc` para la horizontal; o un recorte apaisado
+  `*-h.jpg` en `hsrc` cuando el centrado horizontal corta las
+  caras por arriba). La vertical ignora `hsrc`.
 - `memes`: `{from, to, src, top}`; el builder mide `loopFrames` y
   `height` con ffprobe. Ventana 3 s (90 f). `top` según la altura
   para que no tape a Mapi (Mapi empieza en y=1220) ni el chip.

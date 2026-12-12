@@ -28,11 +28,17 @@ import {DAILY_SPEC_HORIZONTAL} from './dailySpecHorizontal';
 // una ayuda visual a la vez, memes con Loop igual a la duración real
 // del clip (si no, el meme se congela).
 
+// dx/dy: desplazamiento opcional del centro del globo en pantalla, en
+// fracción de R0 (+dx = centro a la derecha, +dy = centro hacia abajo).
+// Sirve para que el área detrás de Mapi (abajo a la izquierda) quede en
+// océano limpio (regla ZONA LIMPIA, 2026-12-04). hdx/hdy: lo mismo pero
+// solo para esta composición horizontal (los traduce build_horizontal.py);
+// si no se ponen, vale dx/dy.
 export type CamTarget =
-  | {kind: 'globe'}
-  | {kind: 'country'; name: string; center?: [number, number]; fillW?: number; fillH?: number; zoom?: number}
-  | {kind: 'state'; name: string; center?: [number, number]; fillW?: number; fillH?: number}
-  | {kind: 'point'; lon: number; lat: number; country: string; zoom?: number};
+  | {kind: 'globe'; dx?: number; dy?: number; hdx?: number; hdy?: number}
+  | {kind: 'country'; name: string; center?: [number, number]; fillW?: number; fillH?: number; zoom?: number; dx?: number; dy?: number; hdx?: number; hdy?: number}
+  | {kind: 'state'; name: string; center?: [number, number]; fillW?: number; fillH?: number; dx?: number; dy?: number; hdx?: number; hdy?: number}
+  | {kind: 'point'; lon: number; lat: number; country: string; zoom?: number; dx?: number; dy?: number; hdx?: number; hdy?: number};
 
 export type CamStop = {frame: number; target: CamTarget};
 export type FlagSpec = {name: string; code: string; from: number};
@@ -49,7 +55,11 @@ export type AidSpec =
   | {kind: 'photo-video'; from: number; to: number; photo: string; video: string; split: number; chip: ChipSpec}
   | {kind: 'chip'; from: number; to: number; title: string; sub?: string; top: number};
 export type MemeSpec = {from: number; to: number; src: string; loopFrames: number; top: number; height: number};
-export type PoseSpec = {from: number; to: number; pose: string};
+// x/y/scale: posición y tamaño de ESTA pose (px de la composición;
+// por defecto x=20, y=540, escala=1 → 520 px). Varían en cada cambio de
+// pose (regla MAPI CAMBIA DE POSICIÓN, 2026-12-04). hx/hy/hscale: lo mismo
+// para esta composición horizontal (los traduce build_horizontal.py).
+export type PoseSpec = {from: number; to: number; pose: string; x?: number; y?: number; scale?: number; hx?: number; hy?: number; hscale?: number};
 
 export type DailySpec = {
   slug: string;
@@ -98,7 +108,7 @@ const byState = (n: string) => {
   return s;
 };
 
-type Cam = {lon: number; lat: number; R: number};
+type Cam = {lon: number; lat: number; R: number; ox: number; oy: number};
 const clamp = (v: number, a: number, b: number) => Math.min(b, Math.max(a, v));
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 const ease = Easing.inOut(Easing.cubic);
@@ -137,21 +147,24 @@ export const JaliscoHorizontal: React.FC<{spec?: DailySpec}> = ({spec}) => {
   // --- Resolver la cámara de cada parada ---
   const cams: Cam[] = useMemo(() => {
     const resolve = (t: CamTarget): Cam => {
-      if (t.kind === 'globe') return {lon: -150, lat: 12, R: R0};
+      // Desplazamiento del centro del globo (px): dx/dy en fracción de R0
+      const ox = (t.dx ?? 0) * R0;
+      const oy = (t.dy ?? 0) * R0;
+      if (t.kind === 'globe') return {lon: -150, lat: 12, R: R0, ox, oy};
       if (t.kind === 'country') {
         const o = byCountry(t.name);
         const c = t.center ?? o.centroid;
-        return {lon: c[0], lat: c[1], R: fitR(o.f, c, t.fillW ?? 0.55, t.fillH ?? 0.8) * (t.zoom ?? 1)};
+        return {lon: c[0], lat: c[1], R: fitR(o.f, c, t.fillW ?? 0.55, t.fillH ?? 0.8) * (t.zoom ?? 1), ox, oy};
       }
       if (t.kind === 'state') {
         const st = byState(t.name);
         const c = t.center ?? (geoCentroid(st) as [number, number]);
-        return {lon: c[0], lat: c[1], R: fitR(st, c, t.fillW ?? 0.5, t.fillH ?? 0.95, 1.3, 18)};
+        return {lon: c[0], lat: c[1], R: fitR(st, c, t.fillW ?? 0.5, t.fillH ?? 0.95, 1.3, 18), ox, oy};
       }
       // point: acercamiento moderado sobre un punto (p. ej. CDMX), con
       // anillo; el zoom multiplica el R del país que lo contiene
       const base = resolve({kind: 'country', name: t.country});
-      return {lon: t.lon, lat: t.lat, R: base.R * (t.zoom ?? 2.2)};
+      return {lon: t.lon, lat: t.lat, R: base.R * (t.zoom ?? 2.2), ox, oy};
     };
     return s.camera.map((st) => resolve(st.target));
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -170,12 +183,19 @@ export const JaliscoHorizontal: React.FC<{spec?: DailySpec}> = ({spec}) => {
       lon: lerp(from.lon, unwrap(to.lon, from.lon), t),
       lat: lerp(from.lat, to.lat, t),
       R: Math.max(R0 * 0.9, Math.exp(lerp(Math.log(from.R), Math.log(to.R), t) - Math.sin(Math.PI * t) * dip)),
+      ox: lerp(from.ox, to.ox, t),
+      oy: lerp(from.oy, to.oy, t),
     };
   };
   const cam = getCam(frame);
 
-  const projection = useMemo(() => geoOrthographic().clipAngle(90).translate([CX, CY]), []);
-  projection.scale(cam.R).rotate([-cam.lon, -cam.lat, 0]);
+  // Centro del globo en pantalla: CX/CY más el desplazamiento de la cámara
+  // (dx/dy). Todo lo geográfico sigue a la proyección; los círculos del
+  // océano/sombra/aro se mueven a mano.
+  const GCX = CX + cam.ox;
+  const GCY = CY + cam.oy;
+  const projection = useMemo(() => geoOrthographic().clipAngle(90), []);
+  projection.translate([GCX, GCY]).scale(cam.R).rotate([-cam.lon, -cam.lat, 0]);
   const path = geoPath(projection).digits(1);
   const gratD = path(GRAT) ?? '';
 
@@ -197,9 +217,13 @@ export const JaliscoHorizontal: React.FC<{spec?: DailySpec}> = ({spec}) => {
 
   const statesOpacity = s.statesFrom !== undefined ? Easing.out(Easing.cubic)(clamp((frame - s.statesFrom) / 30, 0, 1)) : 0;
 
-  // Poses de Mapi: la pose vigente según el fotograma
+  // Poses de Mapi: la pose vigente según el fotograma, con SU posición y
+  // tamaño propios (x/y/scale del spec; por defecto 20,540, 520 px)
   let pose = s.poses[0];
   for (const p of s.poses) if (frame >= p.from) pose = p;
+  const poseX = pose.x ?? POSE_X;
+  const poseY = pose.y ?? POSE_Y;
+  const poseW = POSE_W * (pose.scale ?? 1);
 
   // Pops: los del spec, o automáticos (0 + cada entrada de ayuda/meme + cada llegada de cámara)
   const pops = s.pops ?? Array.from(new Set([0, ...s.aids.map((a) => a.from), ...s.memes.map((m) => m.from), ...s.camera.map((c) => c.frame)])).sort((a, b) => a - b);
@@ -223,9 +247,9 @@ export const JaliscoHorizontal: React.FC<{spec?: DailySpec}> = ({spec}) => {
     switch (a.kind) {
       case 'photo-full':
         return (
-          <div key={key} style={{position: 'absolute', left: 410, top: 0, width: 1100, height: 1080, transform: `scale(${popScale(a.from)})`, transformOrigin: '550px 540px', opacity: fo}}>
+          <div key={key} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transform: `scale(${popScale(a.from)})`, transformOrigin: '960px 540px', opacity: fo}}>
             <Img src={staticFile(a.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
-            <div style={{...CHIP, position: 'absolute', left: 60, top: 60, width: 980, textAlign: 'center'}}>
+            <div style={{...CHIP, position: 'absolute', left: 460, top: 60, width: 1000, textAlign: 'center'}}>
               <div style={{fontSize: 38, fontWeight: 800}}>{a.chip.title}</div>
               {a.chip.sub && <div style={{fontSize: 28, marginTop: 6, opacity: 0.9}}>{a.chip.sub}</div>}
             </div>
@@ -272,11 +296,11 @@ export const JaliscoHorizontal: React.FC<{spec?: DailySpec}> = ({spec}) => {
       }
       case 'video-full':
         return (
-          <div key={key} style={{position: 'absolute', left: 410, top: 0, width: 1100, height: 1080, transform: `scale(${popScale(a.from)})`, transformOrigin: '550px 540px', opacity: fo}}>
+          <div key={key} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transform: `scale(${popScale(a.from)})`, transformOrigin: '960px 540px', opacity: fo}}>
             <Sequence from={a.from} durationInFrames={a.to - a.from}>
               <OffthreadVideo src={staticFile(a.src)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
             </Sequence>
-            <div style={{...CHIP, position: 'absolute', left: 60, top: 60, width: 980, textAlign: 'center'}}>
+            <div style={{...CHIP, position: 'absolute', left: 460, top: 60, width: 1000, textAlign: 'center'}}>
               <div style={{fontSize: 38, fontWeight: 800}}>{a.chip.title}</div>
               {a.chip.sub && <div style={{fontSize: 28, marginTop: 6, opacity: 0.9}}>{a.chip.sub}</div>}
             </div>
@@ -359,8 +383,8 @@ export const JaliscoHorizontal: React.FC<{spec?: DailySpec}> = ({spec}) => {
           </radialGradient>
           <filter id="g-blur"><feGaussianBlur stdDeviation="18" /></filter>
         </defs>
-        <circle cx={CX} cy={CY} r={cam.R + 10} fill="none" stroke="#5fb6ff" strokeWidth={26} opacity={0.6} filter="url(#g-blur)" />
-        <circle cx={CX} cy={CY} r={cam.R} fill="url(#g-ocean)" />
+        <circle cx={GCX} cy={GCY} r={cam.R + 10} fill="none" stroke="#5fb6ff" strokeWidth={26} opacity={0.6} filter="url(#g-blur)" />
+        <circle cx={GCX} cy={GCY} r={cam.R} fill="url(#g-ocean)" />
         <path d={gratD} fill="none" stroke="rgba(170,220,255,0.3)" strokeWidth={1} />
         {draw.map(({o, d}) => (
           <path key={o.f.id ?? o.f.properties.name} d={d} fill={o.color} fillOpacity={0.78} stroke="rgba(255,255,255,0.85)" strokeWidth={1} strokeLinejoin="round" />
@@ -461,8 +485,8 @@ export const JaliscoHorizontal: React.FC<{spec?: DailySpec}> = ({spec}) => {
             </g>
           );
         })}
-        <circle cx={CX} cy={CY} r={cam.R} fill="url(#g-shade)" />
-        <circle cx={CX} cy={CY} r={cam.R} fill="none" stroke="url(#g-rim)" strokeWidth={4} />
+        <circle cx={GCX} cy={GCY} r={cam.R} fill="url(#g-shade)" />
+        <circle cx={GCX} cy={GCY} r={cam.R} fill="none" stroke="url(#g-rim)" strokeWidth={4} />
       </svg>
 
       {/* Gancho en texto grande arriba */}
@@ -509,7 +533,7 @@ export const JaliscoHorizontal: React.FC<{spec?: DailySpec}> = ({spec}) => {
           que le toca a lo que se está narrando */}
       <Img
         src={staticFile(`assets/mapi/${pose.pose}.png`)}
-        style={{position: 'absolute', left: POSE_X, top: POSE_Y, width: POSE_W, height: POSE_W, transform: `scale(${poseScale(pose.from)})`, transformOrigin: '260px 260px'}}
+        style={{position: 'absolute', left: poseX, top: poseY, width: poseW, height: poseW, transform: `scale(${poseScale(pose.from)})`, transformOrigin: `${poseW / 2}px ${poseW / 2}px`}}
       />
     </AbsoluteFill>
   );

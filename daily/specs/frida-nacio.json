@@ -1,0 +1,300 @@
+{
+  "aids": [
+    {
+      "chip": {
+        "sub": "Foto de su padre, Guillermo Kahlo",
+        "title": "Frida, en 1919"
+      },
+      "from": 350,
+      "kind": "photo-full",
+      "src": "assets/daily/frida-nacio/frida-joven.jpg",
+      "to": 600
+    },
+    {
+      "chip": {
+        "sub": "Coyoacán, Ciudad de México",
+        "title": "La Casa Azul, Londres 247"
+      },
+      "from": 760,
+      "kind": "video-box",
+      "src": "assets/daily/frida-nacio/clip-casa-azul.mp4",
+      "to": 1000
+    },
+    {
+      "big": "1910",
+      "from": 1020,
+      "kind": "card-big",
+      "label": "el año que Frida decía haber nacido",
+      "sub": "su acta dice 1907",
+      "to": 1200,
+      "barPct": 100
+    },
+    {
+      "chip": {
+        "sub": "Construida por su padre en 1904",
+        "title": "La Casa Azul"
+      },
+      "from": 1340,
+      "kind": "photo-full",
+      "src": "assets/daily/frida-nacio/casa-azul.jpg",
+      "to": 1520
+    },
+    {
+      "chip": {
+        "sub": "Tercera hija de Guillermo y Matilde",
+        "title": "Creció entre pinceles y cámaras"
+      },
+      "from": 1540,
+      "kind": "photo-box",
+      "src": "assets/daily/frida-nacio/casa-azul-panoramica.jpg",
+      "to": 1780
+    },
+    {
+      "big": "30+",
+      "from": 2100,
+      "kind": "card-big",
+      "label": "cirugías en su vida",
+      "sub": "El accidente fue en 1925",
+      "to": 2240,
+      "barPct": 100
+    },
+    {
+      "chip": {
+        "sub": "La mayoría, autorretratos",
+        "title": "143 obras"
+      },
+      "from": 2260,
+      "kind": "photo-full",
+      "src": "assets/daily/frida-nacio/frida.jpg",
+      "to": 2500
+    },
+    {
+      "big": "143",
+      "from": 2520,
+      "kind": "card-big",
+      "label": "obras pintó Frida",
+      "sub": "Pintaba para sobrevivir",
+      "to": 2740,
+      "barPct": 100
+    },
+    {
+      "big": "47",
+      "from": 2880,
+      "kind": "card-big",
+      "label": "años tenía al morir",
+      "sub": "13 de julio de 1954, en la Casa Azul",
+      "to": 3120,
+      "barPct": 100
+    },
+    {
+      "from": 3140,
+      "kind": "chip",
+      "sub": "Y te vas en ella",
+      "title": "Naces en una casa, la conviertes en arte",
+      "to": 3300,
+      "top": 200
+    },
+    {
+      "chip": {
+        "sub": "Abierto en 1958",
+        "title": "Hoy es el Museo Frida Kahlo"
+      },
+      "from": 3340,
+      "kind": "photo-full",
+      "src": "assets/daily/frida-nacio/frida.jpg",
+      "to": 3600
+    },
+    {
+      "from": 3760,
+      "kind": "chip",
+      "sub": "Ella juraba que fue en 1910",
+      "title": "Londres 247, Coyoacán — 1907",
+      "to": 3900,
+      "top": 200
+    },
+    {
+      "chip": {
+        "sub": "Así se hace leyenda",
+        "title": "Una casa azul y un pincel"
+      },
+      "from": 3920,
+      "kind": "photo-full",
+      "src": "assets/daily/frida-nacio/casa-azul.jpg",
+      "to": 4180
+    }
+  ],
+  "camera": [
+    {
+      "frame": 0,
+      "target": {
+        "kind": "globe"
+      }
+    },
+    {
+      "frame": 105,
+      "target": {
+        "kind": "country",
+        "name": "Mexico"
+      }
+    },
+    {
+      "frame": 180,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 225,
+      "target": {
+        "country": "Mexico",
+        "kind": "point",
+        "lat": 19.35,
+        "lon": -99.16,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 3900,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.4
+      }
+    },
+    {
+      "frame": 4401,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.4
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "mx",
+      "from": 87,
+      "name": "Mexico"
+    }
+  ],
+  "hookText": {
+    "from": 45,
+    "size": 56,
+    "text": "¿NACIÓ EN UNA CASA QUE HOY ES MUSEO?",
+    "to": 240,
+    "top": 110
+  },
+  "memes": [
+    {
+      "from": 261,
+      "src": "assets/daily/frida-nacio/meme-credencial.mp4",
+      "to": 350,
+      "top": 650,
+      "loopFrames": 252,
+      "height": 716
+    },
+    {
+      "from": 651,
+      "src": "assets/daily/frida-nacio/meme-camara.mp4",
+      "to": 741,
+      "top": 650,
+      "loopFrames": 184,
+      "height": 1024
+    },
+    {
+      "from": 1220,
+      "src": "assets/daily/frida-nacio/meme-llamas.mp4",
+      "to": 1310,
+      "top": 650,
+      "loopFrames": 151,
+      "height": 870
+    },
+    {
+      "from": 2001,
+      "src": "assets/daily/frida-nacio/meme-bobross.mp4",
+      "to": 2091,
+      "top": 650,
+      "loopFrames": 48,
+      "height": 690
+    },
+    {
+      "from": 2760,
+      "src": "assets/daily/frida-nacio/meme-ceja.mp4",
+      "to": 2850,
+      "top": 650,
+      "loopFrames": 185,
+      "height": 750
+    },
+    {
+      "from": 4200,
+      "src": "assets/daily/frida-nacio/meme-cierre.mp4",
+      "to": 4395,
+      "top": 650,
+      "loopFrames": 194,
+      "height": 506
+    }
+  ],
+  "narration": "assets/daily/frida-nacio/narracion.mp3",
+  "poses": [
+    {
+      "from": 0,
+      "pose": "sorprendida",
+      "to": 470
+    },
+    {
+      "from": 470,
+      "pose": "senalando",
+      "to": 1010
+    },
+    {
+      "from": 1010,
+      "pose": "guino",
+      "to": 1530
+    },
+    {
+      "from": 1530,
+      "pose": "asombrada",
+      "to": 1960
+    },
+    {
+      "from": 1960,
+      "pose": "riendo",
+      "to": 2251
+    },
+    {
+      "from": 2251,
+      "pose": "senalando",
+      "to": 2863
+    },
+    {
+      "from": 2863,
+      "pose": "asombrada",
+      "to": 3315
+    },
+    {
+      "from": 3315,
+      "pose": "senalando",
+      "to": 3735
+    },
+    {
+      "from": 3735,
+      "pose": "pulgar",
+      "to": 4431
+    }
+  ],
+  "rings": [
+    {
+      "color": "#ffc94d",
+      "from": 225,
+      "lat": 19.35,
+      "lon": -99.16,
+      "to": 1200
+    }
+  ],
+  "slug": "frida-nacio",
+  "title": "¿Dónde nació Frida Kahlo? La Casa Azul de Coyoacán",
+  "totalFrames": 4432,
+  "memeWidth": 900
+}

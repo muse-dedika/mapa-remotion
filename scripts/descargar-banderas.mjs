@@ -1,4 +1,5 @@
-// Descarga banderas PNG (ancho 640) desde flagcdn a public/flags/<codigo>.png
+// Descarga banderas PNG (ancho 2560, alta resolución para que no se vean
+// borrosas al hacer zoom) desde flagcdn a public/flags/<codigo>.png
 // Uso:  node scripts/descargar-banderas.mjs mx gt co ve
 //       node scripts/descargar-banderas.mjs          (sin argumentos: baja todas las de PAISES)
 // El código es el ISO 3166-1 alpha-2 en minúsculas (mx, gt, co, us, es, jp...).
@@ -21,7 +22,7 @@ for (const code of [...new Set(codes)]) {
     console.log(`= ${code} ya existe`);
     continue;
   }
-  const res = await fetch(`https://flagcdn.com/w640/${code}.png`);
+  const res = await fetch(`https://flagcdn.com/w2560/${code}.png`);
   if (!res.ok) {
     console.log(`x ${code} ERROR ${res.status} (revisa el código)`);
     continue;

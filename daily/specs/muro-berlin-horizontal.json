@@ -1,0 +1,531 @@
+{
+  "aids": [
+    {
+      "chip": {
+        "sub": "una ciudad partida en dos",
+        "title": "Berlín, 1961"
+      },
+      "from": 300,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-01-muro-1961.mp4",
+      "to": 450
+    },
+    {
+      "chip": {
+        "sub": "la operación Rosa",
+        "title": "13 de agosto de 1961"
+      },
+      "from": 510,
+      "kind": "photo-full",
+      "src": "assets/daily/muro-berlin/muro-construccion-1961.jpg",
+      "to": 660
+    },
+    {
+      "chip": {
+        "sub": "la salida se cerró de golpe",
+        "title": "Checkpoint Charlie"
+      },
+      "from": 660,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-02-checkpoint.mp4",
+      "to": 810
+    },
+    {
+      "chip": {
+        "sub": "era pánico",
+        "title": "No era un capricho"
+      },
+      "from": 964,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-13-brandeburgo-dia.mp4",
+      "to": 1039
+    },
+    {
+      "barPct": 90,
+      "big": "2.7 millones",
+      "from": 1039,
+      "kind": "card-big",
+      "label": "personas ya habían huido por Berlín",
+      "sub": "y por eso levantaron el muro",
+      "to": 1139
+    },
+    {
+      "chip": {
+        "sub": "rodeando Berlín Oeste",
+        "title": "Un monstruo de 155 km"
+      },
+      "from": 1139,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-15-berlin-avenida-trafico.mp4",
+      "to": 1214
+    },
+    {
+      "chip": {
+        "sub": "más de 300 torres de vigilancia",
+        "title": "3.6 metros de alto"
+      },
+      "from": 1214,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-21-columna-victoria.mp4",
+      "to": 1289
+    },
+    {
+      "chip": {
+        "sub": "tierra de nadie entre dos muros",
+        "title": "La franja de la muerte"
+      },
+      "from": 1289,
+      "kind": "photo-full",
+      "src": "assets/daily/muro-berlin/muro-hoy.jpg",
+      "to": 1439
+    },
+    {
+      "chip": {
+        "sub": "con eso en medio de tu vida",
+        "title": "Imagínate vivir 28 años"
+      },
+      "from": 1439,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-17-spree-rio.mp4",
+      "to": 1547
+    },
+    {
+      "chip": {
+        "sub": "con eso en medio de tu vida",
+        "title": "28 años divididos"
+      },
+      "from": 1558,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-18-alexanderplatz-torre.mp4",
+      "to": 1633
+    },
+    {
+      "chip": {
+        "sub": "de un lado y del otro",
+        "title": "Familias separadas"
+      },
+      "from": 1633,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-19-alexanderplatz-noche.mp4",
+      "to": 1708
+    },
+    {
+      "chip": {
+        "sub": "el miedo de cada día",
+        "title": "Cruzar podía costarte la vida"
+      },
+      "from": 1708,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-20-catedral-berlin.mp4",
+      "to": 1783
+    },
+    {
+      "chip": {
+        "sub": "intentando cruzarlo",
+        "title": "140 personas murieron"
+      },
+      "from": 1783,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-22-muro-graffiti.mp4",
+      "to": 1858
+    },
+    {
+      "from": 1858,
+      "kind": "card-bars",
+      "rows": [
+        {
+          "color": "#ffc94d",
+          "label": "Cruzaron con éxito: unas 5,000",
+          "pct": 100
+        },
+        {
+          "color": "#ff5a5a",
+          "label": "Murieron en el intento: al menos 140",
+          "pct": 30
+        }
+      ],
+      "title": "Los que cruzaron el muro",
+      "to": 1988
+    },
+    {
+      "chip": {
+        "sub": "octubre de 1961",
+        "title": "Checkpoint Charlie"
+      },
+      "from": 1998,
+      "kind": "photo-full",
+      "src": "assets/daily/muro-berlin/checkpoint-charlie.jpg",
+      "to": 2148
+    },
+    {
+      "chip": {
+        "sub": "16 horas conteniendo la respiración",
+        "title": "Tanques cara a cara"
+      },
+      "from": 2148,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-03-tanques.mp4",
+      "to": 2298
+    },
+    {
+      "chip": {
+        "sub": "«Mr. Gorbachev, tear down this wall»",
+        "title": "1987: Reagan en Brandeburgo"
+      },
+      "from": 2377,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-04-reagan.mp4",
+      "to": 2452
+    },
+    {
+      "chip": {
+        "sub": "frente a la Puerta de Brandeburgo",
+        "title": "La frase que se volvió historia"
+      },
+      "from": 2452,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-11-brandeburgo.mp4",
+      "to": 2527
+    },
+    {
+      "chip": {
+        "sub": "llegó con un error",
+        "title": "El final no llegó con un discurso"
+      },
+      "from": 2527,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-14-brandeburgo-noche.mp4",
+      "to": 2602
+    },
+    {
+      "chip": {
+        "sub": "el símbolo de la ciudad dividida",
+        "title": "Puerta de Brandeburgo"
+      },
+      "from": 2602,
+      "kind": "photo-full",
+      "src": "assets/daily/muro-berlin/brandeburgo.jpg",
+      "to": 2677
+    },
+    {
+      "chip": {
+        "sub": "Schabowski anuncia la apertura",
+        "title": "9 de noviembre de 1989"
+      },
+      "from": 2785,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-08-schabowski.mp4",
+      "to": 2860
+    },
+    {
+      "chip": {
+        "sub": "los guardias, sin instrucciones",
+        "title": "Miles corrieron a la frontera"
+      },
+      "from": 2860,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-09-bornholmer.mp4",
+      "to": 2935
+    },
+    {
+      "chip": {
+        "sub": "miles de berlineses",
+        "title": "La gente subió al muro"
+      },
+      "from": 2935,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-05-caida.mp4",
+      "to": 3085
+    },
+    {
+      "chip": {
+        "sub": "el primer paso en ceder",
+        "title": "Bornholmer Straße"
+      },
+      "from": 3085,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-06-multitud.mp4",
+      "to": 3235
+    },
+    {
+      "chip": {
+        "sub": "cada golpe, un grito de libertad",
+        "title": "Martillos y cinceles"
+      },
+      "from": 3375,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-07-martillo.mp4",
+      "to": 3450
+    },
+    {
+      "chip": {
+        "sub": "un grito de libertad",
+        "title": "Cada golpe"
+      },
+      "from": 3450,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-23-martillo-rompe.mp4",
+      "to": 3525
+    },
+    {
+      "chip": {
+        "sub": "la reunificación de Alemania",
+        "title": "3 de octubre de 1990"
+      },
+      "from": 3675,
+      "kind": "video-full",
+      "src": "assets/daily/muro-berlin/clip-12-reunificacion.mp4",
+      "to": 3825
+    },
+    {
+      "chip": {
+        "sub": "1.3 km de muro que quedan",
+        "title": "East Side Gallery"
+      },
+      "from": 3825,
+      "kind": "photo-full",
+      "src": "assets/daily/muro-berlin/east-side-gallery.jpg",
+      "to": 3970
+    },
+    {
+      "from": 3980,
+      "kind": "chip",
+      "title": "¿Qué muro invisible te gustaría derribar hoy?",
+      "to": 4078,
+      "top": 40
+    }
+  ],
+  "camera": [
+    {
+      "frame": 0,
+      "target": {
+        "kind": "globe"
+      }
+    },
+    {
+      "frame": 105,
+      "target": {
+        "dx": -0.3,
+        "dy": -0.08,
+        "kind": "country",
+        "name": "Germany"
+      }
+    },
+    {
+      "frame": 180,
+      "target": {
+        "country": "Germany",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 52.52,
+        "lon": 13.405,
+        "zoom": 2.2
+      }
+    },
+    {
+      "frame": 500,
+      "target": {
+        "country": "Germany",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 52.52,
+        "lon": 13.405,
+        "zoom": 2.2
+      }
+    },
+    {
+      "frame": 1500,
+      "target": {
+        "country": "Germany",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 52.52,
+        "lon": 13.405,
+        "zoom": 2.2
+      }
+    },
+    {
+      "frame": 2500,
+      "target": {
+        "country": "Germany",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 52.52,
+        "lon": 13.405,
+        "zoom": 2.2
+      }
+    },
+    {
+      "frame": 3500,
+      "target": {
+        "country": "Germany",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 52.52,
+        "lon": 13.405,
+        "zoom": 2.2
+      }
+    },
+    {
+      "frame": 4050,
+      "target": {
+        "country": "Germany",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 52.52,
+        "lon": 13.405,
+        "zoom": 2.2
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "de",
+      "from": 87,
+      "name": "Germany"
+    }
+  ],
+  "hookText": {
+    "from": 45,
+    "size": 72,
+    "text": "¿TU CIUDAD PARTIDA EN DOS DE LA NOCHE A LA MAÑANA?",
+    "to": 300,
+    "top": 70
+  },
+  "memes": [
+    {
+      "from": 910,
+      "height": 675,
+      "loopFrames": 54,
+      "src": "assets/daily/muro-berlin/meme-04-muro-ladrillo.mp4",
+      "to": 964,
+      "top": 202
+    },
+    {
+      "from": 2298,
+      "height": 476,
+      "loopFrames": 58,
+      "src": "assets/daily/muro-berlin/meme-07-mind-blown.mp4",
+      "to": 2366,
+      "top": 302
+    },
+    {
+      "from": 2677,
+      "height": 866,
+      "loopFrames": 45,
+      "src": "assets/daily/muro-berlin/meme-08-oops.mp4",
+      "to": 2774,
+      "top": 107
+    },
+    {
+      "from": 3235,
+      "height": 379,
+      "loopFrames": 134,
+      "src": "assets/daily/muro-berlin/meme-05-celebracion.mp4",
+      "to": 3369,
+      "top": 350
+    },
+    {
+      "from": 3525,
+      "height": 379,
+      "loopFrames": 210,
+      "src": "assets/daily/muro-berlin/meme-03-bart-martillo.mp4",
+      "to": 3675,
+      "top": 350
+    }
+  ],
+  "narration": "assets/daily/muro-berlin/narracion.mp3",
+  "poses": [
+    {
+      "from": 0,
+      "pose": "muro-mirando",
+      "scale": 1.0,
+      "to": 510,
+      "x": 20,
+      "y": 540
+    },
+    {
+      "from": 510,
+      "pose": "muro-libro",
+      "scale": 0.85,
+      "to": 910,
+      "x": 100,
+      "y": 490
+    },
+    {
+      "from": 910,
+      "pose": "muro-martillo",
+      "scale": 0.9,
+      "to": 1558,
+      "x": 200,
+      "y": 580
+    },
+    {
+      "from": 1558,
+      "pose": "muro-mirando",
+      "scale": 1.1,
+      "to": 1998,
+      "x": 0,
+      "y": 500
+    },
+    {
+      "from": 1998,
+      "pose": "muro-libro",
+      "scale": 0.85,
+      "to": 2377,
+      "x": 160,
+      "y": 530
+    },
+    {
+      "from": 2377,
+      "pose": "muro-martillo",
+      "scale": 0.95,
+      "to": 2785,
+      "x": 30,
+      "y": 590
+    },
+    {
+      "from": 2785,
+      "pose": "muro-fiesta",
+      "scale": 1.0,
+      "to": 3375,
+      "x": 130,
+      "y": 480
+    },
+    {
+      "from": 3375,
+      "pose": "muro-martillo",
+      "scale": 0.8,
+      "to": 3970,
+      "x": 200,
+      "y": 560
+    },
+    {
+      "from": 3970,
+      "pose": "muro-fiesta",
+      "scale": 1.05,
+      "to": 4109,
+      "x": 70,
+      "y": 520
+    }
+  ],
+  "rings": [
+    {
+      "color": "#ffc94d",
+      "from": 180,
+      "lat": 52.52,
+      "lon": 13.405,
+      "to": 500
+    }
+  ],
+  "slug": "muro-berlin-horizontal",
+  "title": "¿Dónde cayó el Muro de Berlín? De la noche a la mañana, partida en dos (horizontal)",
+  "totalFrames": 4109,
+  "memeWidth": 675
+}

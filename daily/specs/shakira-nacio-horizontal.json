@@ -1,0 +1,461 @@
+{
+  "aids": [
+    {
+      "chip": {
+        "sub": "donde todo empezó",
+        "title": "Barranquilla, Colombia"
+      },
+      "from": 250,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-01-barranquilla-malecon.mp4",
+      "to": 400
+    },
+    {
+      "chip": {
+        "sub": "su tierra natal",
+        "title": "el Caribe colombiano"
+      },
+      "from": 400,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-02-caribe-aereo.mp4",
+      "to": 550
+    },
+    {
+      "chip": {
+        "sub": "2 de febrero de 1977",
+        "title": "Shakira Isabel Mebarak Ripoll"
+      },
+      "from": 550,
+      "kind": "photo-full",
+      "src": "assets/daily/shakira-nacio/shakira-joven-h.jpg",
+      "to": 700
+    },
+    {
+      "chip": {
+        "sub": "escribió su primer poema",
+        "title": "a los 4 años"
+      },
+      "from": 700,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-03-nina-escribe.mp4",
+      "to": 850
+    },
+    {
+      "chip": {
+        "sub": "el significado de su nombre",
+        "title": "«agradecida» en árabe"
+      },
+      "from": 850,
+      "kind": "photo-full",
+      "src": "assets/daily/shakira-nacio/caribe.jpg",
+      "to": 1000
+    },
+    {
+      "chip": {
+        "sub": "traía algo diferente",
+        "title": "desde pequeña"
+      },
+      "from": 1000,
+      "kind": "photo-full",
+      "src": "assets/daily/shakira-nacio/shakira-concierto.jpg",
+      "to": 1150
+    },
+    {
+      "chip": {
+        "sub": "la rechazaron",
+        "title": "quiso entrar al coro"
+      },
+      "from": 1150,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-04-colegio.mp4",
+      "to": 1300
+    },
+    {
+      "chip": {
+        "sub": "que no servía para cantar",
+        "title": "el profesor le dijo"
+      },
+      "from": 1300,
+      "kind": "photo-full",
+      "src": "assets/daily/shakira-nacio/shakira-paris-h.jpg",
+      "to": 1450
+    },
+    {
+      "chip": {
+        "sub": "siguió cantando",
+        "title": "pero ella no se rindió"
+      },
+      "from": 1450,
+      "kind": "photo-full",
+      "src": "assets/daily/shakira-nacio/shakira-actual-h.jpg",
+      "to": 1586
+    },
+    {
+      "chip": {
+        "sub": "viajó a Bogotá",
+        "title": "a los 13 años"
+      },
+      "from": 1886,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-05-bogota-aerea.mp4",
+      "to": 2036
+    },
+    {
+      "chip": {
+        "sub": "Magia, su primer álbum (1991)",
+        "title": "Sony Music Colombia"
+      },
+      "from": 2100,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-06-estudio.mp4",
+      "to": 2250
+    },
+    {
+      "chip": {
+        "sub": "«Estoy aquí»",
+        "title": "Pies descalzos, 1995"
+      },
+      "from": 2250,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-07-estoy-aqui-joven.mp4",
+      "to": 2400
+    },
+    {
+      "chip": {
+        "sub": "conquistó Latinoamérica",
+        "title": "el despegue"
+      },
+      "from": 2400,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-08-estudio-cantante.mp4",
+      "to": 2550
+    },
+    {
+      "chip": {
+        "sub": "a los 18 años, por los niños",
+        "title": "Fundación Pies Descalzos"
+      },
+      "from": 2550,
+      "kind": "photo-full",
+      "src": "assets/daily/shakira-nacio/barranquilla.jpg",
+      "to": 2700
+    },
+    {
+      "chip": {
+        "sub": "al mundo entero",
+        "title": "de Barranquilla"
+      },
+      "from": 2700,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-24-tropical.mp4",
+      "to": 2850
+    },
+    {
+      "chip": {
+        "sub": "una mezcla única",
+        "title": "pop, rock, latino y árabe"
+      },
+      "from": 2850,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-09-baile-arabe.mp4",
+      "to": 3000
+    },
+    {
+      "chip": {
+        "sub": "su marca registrada",
+        "title": "las caderas no mienten"
+      },
+      "from": 3000,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-10-caderas-live.mp4",
+      "to": 3150
+    },
+    {
+      "chip": {
+        "sub": "digan lo contrario",
+        "title": "aunque tus pasos en la fiesta"
+      },
+      "from": 3150,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-12-fiesta-calle.mp4",
+      "to": 3300
+    },
+    {
+      "chip": {
+        "sub": "su música en el fútbol",
+        "title": "cuatro mundiales"
+      },
+      "from": 3450,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-13-waka-penalti.mp4",
+      "to": 3570
+    },
+    {
+      "chip": {
+        "sub": "cantando para el planeta",
+        "title": "los estadios del mundo"
+      },
+      "from": 3570,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-16-estadio-aereo.mp4",
+      "to": 3690
+    },
+    {
+      "chip": {
+        "sub": "«Waka Waka»",
+        "title": "Sudáfrica 2010"
+      },
+      "from": 3690,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-14-waka-shakira.mp4",
+      "to": 3810
+    },
+    {
+      "chip": {
+        "sub": "de los más recordados",
+        "title": "un himno futbolero"
+      },
+      "from": 3810,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-15-waka-celebracion.mp4",
+      "to": 3930
+    },
+    {
+      "barPct": 100,
+      "big": "125 MILLONES DE DISCOS",
+      "from": 3930,
+      "kind": "card-big",
+      "label": "su música ha vendido",
+      "sub": "4 Grammy · 15 Latin Grammy",
+      "to": 4050
+    },
+    {
+      "chip": {
+        "sub": "15 Latin Grammy",
+        "title": "4 premios Grammy"
+      },
+      "from": 4050,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-17-grammy.mp4",
+      "to": 4170
+    },
+    {
+      "chip": {
+        "sub": "habla varios idiomas",
+        "title": "escenarios de todo el mundo"
+      },
+      "from": 4170,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-18-superbowl.mp4",
+      "to": 4290
+    },
+    {
+      "chip": {
+        "sub": "bailando para el planeta",
+        "title": "el Super Bowl 2020"
+      },
+      "from": 4290,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-19-superbowl2.mp4",
+      "to": 4410
+    },
+    {
+      "chip": {
+        "sub": "a hacer cantar al planeta",
+        "title": "del coro rechazado"
+      },
+      "from": 4560,
+      "kind": "video-full",
+      "src": "assets/daily/shakira-nacio/clip-20-copa-america.mp4",
+      "to": 4680
+    },
+    {
+      "from": 4640,
+      "kind": "chip",
+      "title": "¿Y SI DEJABA DE CANTAR?",
+      "to": 4768,
+      "top": 40
+    }
+  ],
+  "camera": [
+    {
+      "frame": 0,
+      "target": {
+        "kind": "globe"
+      }
+    },
+    {
+      "frame": 105,
+      "target": {
+        "dx": -0.3,
+        "dy": -0.08,
+        "kind": "country",
+        "name": "Colombia"
+      }
+    },
+    {
+      "frame": 180,
+      "target": {
+        "country": "Colombia",
+        "dx": 0.15,
+        "dy": 0.05,
+        "kind": "point",
+        "lat": 10.96,
+        "lon": -74.8,
+        "zoom": 2.0
+      }
+    },
+    {
+      "frame": 2050,
+      "target": {
+        "country": "Colombia",
+        "dx": -0.06,
+        "dy": 0,
+        "kind": "point",
+        "lat": 4.71,
+        "lon": -74.07,
+        "zoom": 2.0
+      }
+    },
+    {
+      "frame": 2800,
+      "target": {
+        "dx": -0.3,
+        "dy": -0.08,
+        "kind": "country",
+        "name": "Colombia"
+      }
+    },
+    {
+      "frame": 4400,
+      "target": {
+        "country": "Colombia",
+        "dx": 0.15,
+        "dy": 0.05,
+        "kind": "point",
+        "lat": 10.96,
+        "lon": -74.8,
+        "zoom": 2.0
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "co",
+      "from": 87,
+      "name": "Colombia"
+    }
+  ],
+  "highlights": [
+    {
+      "color": "#ffc94d",
+      "from": 87,
+      "kind": "country",
+      "name": "Colombia"
+    }
+  ],
+  "hookText": {
+    "from": 45,
+    "size": 72,
+    "text": "¿DÓNDE NACIÓ SHAKIRA?",
+    "to": 300,
+    "top": 70
+  },
+  "memes": [
+    {
+      "from": 1586,
+      "src": "assets/daily/shakira-nacio/meme-01-coro.mp4",
+      "to": 1736,
+      "top": 299,
+      "loopFrames": 145,
+      "height": 482
+    },
+    {
+      "from": 1736,
+      "src": "assets/daily/shakira-nacio/meme-02-telefono.mp4",
+      "to": 1886,
+      "top": 298,
+      "loopFrames": 75,
+      "height": 483
+    },
+    {
+      "from": 3300,
+      "src": "assets/daily/shakira-nacio/meme-03-caderas.mp4",
+      "to": 3450,
+      "top": 350,
+      "loopFrames": 91,
+      "height": 379
+    },
+    {
+      "from": 4410,
+      "src": "assets/daily/shakira-nacio/meme-04-pique.mp4",
+      "to": 4560,
+      "top": 350,
+      "loopFrames": 180,
+      "height": 380
+    },
+    {
+      "from": 4680,
+      "src": "assets/daily/shakira-nacio/meme-05-cierre.mp4",
+      "to": 4768,
+      "top": 250,
+      "loopFrames": 72,
+      "height": 397
+    }
+  ],
+  "narration": "assets/daily/shakira-nacio/narracion.mp3",
+  "poses": [
+    {
+      "from": 0,
+      "pose": "shakira-microfono",
+      "scale": 1.0,
+      "to": 1586,
+      "x": 20,
+      "y": 540
+    },
+    {
+      "from": 1586,
+      "pose": "shakira-carnaval",
+      "scale": 0.85,
+      "to": 2800,
+      "x": 100,
+      "y": 490
+    },
+    {
+      "from": 2800,
+      "pose": "shakira-caderas",
+      "scale": 0.9,
+      "to": 3930,
+      "x": 200,
+      "y": 580
+    },
+    {
+      "from": 3930,
+      "pose": "shakira-trofeo",
+      "scale": 1.05,
+      "to": 4768,
+      "x": 70,
+      "y": 520
+    }
+  ],
+  "rings": [
+    {
+      "color": "#ffc94d",
+      "from": 180,
+      "lat": 10.96,
+      "lon": -74.8,
+      "to": 500
+    },
+    {
+      "color": "#ffc94d",
+      "from": 2050,
+      "lat": 4.71,
+      "lon": -74.07,
+      "to": 2400
+    }
+  ],
+  "slug": "shakira-nacio-horizontal",
+  "title": "¿Dónde nació Shakira? La niña del coro que hizo cantar al planeta (horizontal)",
+  "totalFrames": 4768,
+  "memeWidth": 675
+}

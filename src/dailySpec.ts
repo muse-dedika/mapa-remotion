@@ -1,158 +1,20 @@
 // ARCHIVO GENERADO por daily/make_video.py — no editar a mano.
-// Spec del video 'batalla-puebla'.
+// Spec del video 'imprenta'.
 import type {DailySpec} from './DailyVideo';
 
 export const DAILY_SPEC: DailySpec = {
-  "aids": [
-    {
-      "from": 350,
-      "kind": "chip",
-      "sub": "Puebla, México",
-      "title": "5 DE MAYO DE 1862",
-      "to": 450,
-      "top": 200
-    },
-    {
-      "chip": {
-        "sub": "Aquí pasó todo",
-        "title": "Puebla desde el aire"
-      },
-      "from": 560,
-      "kind": "video-box",
-      "src": "assets/daily/batalla-puebla/clip-puebla-corto.mp4",
-      "to": 800,
-      "top": 660
-    },
-    {
-      "chip": {
-        "sub": "El general que no los dejó pasar",
-        "title": "Ignacio Zaragoza"
-      },
-      "from": 950,
-      "kind": "photo-full",
-      "src": "assets/daily/batalla-puebla/zaragoza.jpg",
-      "to": 1200
-    },
-    {
-      "from": 1230,
-      "kind": "card-bars",
-      "rows": [
-        {
-          "color": "#ff5a5a",
-          "label": "Francia — 6.000 soldados",
-          "pct": 100
-        },
-        {
-          "color": "#ffc94d",
-          "label": "México — 4.000 hombres",
-          "pct": 67
-        }
-      ],
-      "title": "¿Quién tenía más gente?",
-      "to": 1450
-    },
-    {
-      "chip": {
-        "sub": "Cuesta arriba, contra las defensas",
-        "title": "Los fuertes de Loreto y Guadalupe"
-      },
-      "from": 1600,
-      "kind": "photo-full",
-      "src": "assets/daily/batalla-puebla/fuertes-siglo-xix.jpg",
-      "to": 1850
-    },
-    {
-      "chip": {
-        "sub": "Cuesta arriba y para atrás",
-        "title": "Tres ataques, tres rechazos"
-      },
-      "from": 1950,
-      "kind": "photo-full",
-      "src": "assets/daily/batalla-puebla/franceses.jpg",
-      "to": 2200
-    },
-    {
-      "from": 2420,
-      "kind": "card-bars",
-      "rows": [
-        {
-          "color": "#ff5a5a",
-          "label": "Francia — casi 500 bajas",
-          "pct": 100
-        },
-        {
-          "color": "#ffc94d",
-          "label": "México — 83 hombres",
-          "pct": 17
-        }
-      ],
-      "title": "Las bajas: Francia 500, México 83",
-      "to": 2620
-    },
-    {
-      "chip": {
-        "sub": "«Las armas nacionales se han cubierto de gloria»",
-        "title": "Benito Juárez"
-      },
-      "from": 2750,
-      "kind": "photo-full",
-      "src": "assets/daily/batalla-puebla/juarez.jpg",
-      "to": 3000
-    },
-    {
-      "from": 3120,
-      "kind": "chip",
-      "sub": "De tifus, a los 33 años",
-      "title": "Zaragoza murió 4 meses después",
-      "to": 3220,
-      "top": 200
-    },
-    {
-      "barPct": 100,
-      "big": "35.000",
-      "from": 3300,
-      "kind": "card-big",
-      "label": "soldados: Francia regresó con todo",
-      "sub": "62 días de sitio en Puebla",
-      "to": 3550
-    },
-    {
-      "chip": {
-        "sub": "El emperador impuesto por Francia",
-        "title": "Maximiliano de Habsburgo"
-      },
-      "from": 3650,
-      "kind": "photo-full",
-      "src": "assets/daily/batalla-puebla/maximiliano.jpg",
-      "to": 3850
-    },
-    {
-      "from": 4050,
-      "kind": "chip",
-      "sub": "El imperio de Maximiliano llegó a su fin",
-      "title": "1867: los franceses se fueron",
-      "to": 4200,
-      "top": 200
-    },
-    {
-      "chip": {
-        "sub": "La ciudad que le ganó al ejército más temido",
-        "title": "Puebla hoy"
-      },
-      "from": 4250,
-      "kind": "photo-full",
-      "src": "assets/daily/batalla-puebla/puebla.jpg",
-      "to": 4450
-    },
-    {
-      "from": 4500,
-      "kind": "chip",
-      "sub": "Cuéntame en los comentarios",
-      "title": "¿Zaragoza lo habría imaginado?",
-      "to": 4733,
-      "top": 200
-    }
-  ],
+  "slug": "imprenta",
+  "title": "¿Dónde se inventó la imprenta moderna? Gutenberg y la Biblia de 42 líneas",
+  "narration": "assets/daily/imprenta/narracion.mp3",
+  "totalFrames": 4978,
+  "memeWidth": 675,
+  "hookText": {
+    "from": 45,
+    "to": 300,
+    "text": "¿ESPERAR AÑOS POR UN LIBRO?",
+    "size": 48,
+    "top": 110
+  },
   "camera": [
     {
       "frame": 0,
@@ -164,262 +26,398 @@ export const DAILY_SPEC: DailySpec = {
       "frame": 105,
       "target": {
         "kind": "country",
-        "name": "Mexico"
+        "name": "Germany",
+        "dx": -0.3,
+        "dy": -0.08
       }
     },
     {
       "frame": 180,
       "target": {
-        "kind": "country",
-        "name": "Mexico",
-        "zoom": 1.8
-      }
-    },
-    {
-      "frame": 225,
-      "target": {
-        "kind": "country",
-        "name": "Mexico",
-        "zoom": 1.8
-      }
-    },
-    {
-      "frame": 470,
-      "target": {
-        "kind": "state",
-        "name": "Puebla"
-      }
-    },
-    {
-      "frame": 560,
-      "target": {
-        "kind": "state",
-        "name": "Puebla"
-      }
-    },
-    {
-      "frame": 1522,
-      "target": {
-        "country": "Mexico",
         "kind": "point",
-        "lat": 19.04,
-        "lon": -98.2,
-        "zoom": 2.5
+        "country": "Germany",
+        "lat": 50.0,
+        "lon": 8.27,
+        "zoom": 2.2,
+        "dx": -0.3,
+        "dy": 0.0,
+        "hdx": -0.06,
+        "hdy": 0.0
       }
     },
     {
-      "frame": 1600,
-      "target": {
-        "country": "Mexico",
-        "kind": "point",
-        "lat": 19.04,
-        "lon": -98.2,
-        "zoom": 2.5
-      }
-    },
-    {
-      "frame": 1900,
-      "target": {
-        "kind": "state",
-        "name": "Puebla"
-      }
-    },
-    {
-      "frame": 2400,
+      "frame": 4600,
       "target": {
         "kind": "country",
-        "name": "Mexico",
-        "zoom": 1.8
-      }
-    },
-    {
-      "frame": 2680,
-      "target": {
-        "kind": "country",
-        "name": "Mexico",
-        "zoom": 1.8
-      }
-    },
-    {
-      "frame": 3240,
-      "target": {
-        "kind": "country",
-        "name": "Mexico",
-        "zoom": 1.8
-      }
-    },
-    {
-      "frame": 3600,
-      "target": {
-        "country": "Mexico",
-        "kind": "point",
-        "lat": 19.43,
-        "lon": -99.13,
-        "zoom": 2.5
-      }
-    },
-    {
-      "frame": 3680,
-      "target": {
-        "country": "Mexico",
-        "kind": "point",
-        "lat": 19.43,
-        "lon": -99.13,
-        "zoom": 2.5
-      }
-    },
-    {
-      "frame": 3900,
-      "target": {
-        "kind": "country",
-        "name": "Mexico",
-        "zoom": 1.4
-      }
-    },
-    {
-      "frame": 4483,
-      "target": {
-        "kind": "country",
-        "name": "Mexico",
-        "zoom": 1.4
+        "name": "Germany",
+        "zoom": 1.4,
+        "dx": -0.3,
+        "dy": -0.08
       }
     }
   ],
   "flags": [
     {
-      "code": "mx",
+      "code": "de",
       "from": 87,
-      "name": "Mexico"
-    }
-  ],
-  "highlights": [
-    {
-      "color": "#ffc94d",
-      "from": 225,
-      "kind": "state",
-      "name": "Puebla"
-    }
-  ],
-  "hookText": {
-    "from": 45,
-    "size": 56,
-    "text": "¿4.000 HOMBRES CONTRA EL EJÉRCITO MÁS TEMIDO?",
-    "to": 240,
-    "top": 110
-  },
-  "memes": [
-    {
-      "from": 250,
-      "height": 635,
-      "loopFrames": 58,
-      "src": "assets/daily/batalla-puebla/meme-sorpresa.mp4",
-      "to": 340,
-      "top": 600
-    },
-    {
-      "from": 800,
-      "height": 506,
-      "loopFrames": 56,
-      "src": "assets/daily/batalla-puebla/meme-queso.mp4",
-      "to": 890,
-      "top": 680
-    },
-    {
-      "from": 2220,
-      "height": 499,
-      "loopFrames": 72,
-      "src": "assets/daily/batalla-puebla/meme-ataques.mp4",
-      "to": 2310,
-      "top": 680
-    },
-    {
-      "from": 3020,
-      "height": 900,
-      "loopFrames": 154,
-      "src": "assets/daily/batalla-puebla/meme-gloria.mp4",
-      "to": 3110,
-      "top": 300
-    },
-    {
-      "from": 3900,
-      "height": 506,
-      "loopFrames": 56,
-      "src": "assets/daily/batalla-puebla/meme-giro.mp4",
-      "to": 3990,
-      "top": 680
-    }
-  ],
-  "narration": "assets/daily/batalla-puebla/narracion.mp3",
-  "poses": [
-    {
-      "from": 0,
-      "pose": "sorprendida",
-      "to": 470
-    },
-    {
-      "from": 470,
-      "pose": "senalando",
-      "to": 890
-    },
-    {
-      "from": 890,
-      "pose": "asombrada",
-      "to": 1522
-    },
-    {
-      "from": 1522,
-      "pose": "senalando",
-      "to": 1885
-    },
-    {
-      "from": 1885,
-      "pose": "riendo",
-      "to": 2389
-    },
-    {
-      "from": 2389,
-      "pose": "asombrada",
-      "to": 2680
-    },
-    {
-      "from": 2680,
-      "pose": "senalando",
-      "to": 3240
-    },
-    {
-      "from": 3240,
-      "pose": "guino",
-      "to": 3862
-    },
-    {
-      "from": 3862,
-      "pose": "senalando",
-      "to": 4483
-    },
-    {
-      "from": 4483,
-      "pose": "pulgar",
-      "to": 4763
+      "name": "Germany"
     }
   ],
   "rings": [
     {
       "color": "#ffc94d",
-      "from": 1522,
-      "lat": 19.04,
-      "lon": -98.2,
-      "to": 1900
-    },
-    {
-      "color": "#ffc94d",
-      "from": 3600,
-      "lat": 19.43,
-      "lon": -99.13,
-      "to": 3900
+      "from": 180,
+      "to": 700,
+      "lat": 50.0,
+      "lon": 8.27
     }
   ],
-  "slug": "batalla-puebla",
-  "statesFrom": 180,
-  "title": "La batalla de Puebla: 5 de mayo de 1862",
-  "totalFrames": 4763
+  "aids": [
+    {
+      "kind": "video-full",
+      "from": 250,
+      "to": 400,
+      "src": "assets/daily/imprenta/clip-02-monje-manuscrito.mp4",
+      "chip": {
+        "title": "un libro tardaba meses",
+        "sub": "o incluso años, una sola copia"
+      }
+    },
+    {
+      "kind": "photo-full",
+      "from": 550,
+      "to": 700,
+      "src": "assets/daily/imprenta/foto-gutenberg.jpg",
+      "chip": {
+        "title": "Johannes Gutenberg",
+        "sub": "Maguncia, nacido hacia 1400"
+      },
+      "hsrc": "assets/daily/imprenta/foto-gutenberg-h.jpg"
+    },
+    {
+      "kind": "video-full",
+      "from": 700,
+      "to": 850,
+      "src": "assets/daily/imprenta/clip-04-maguncia-aerea.mp4",
+      "chip": {
+        "title": "Maguncia, Alemania",
+        "sub": "donde todo comenzó"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 850,
+      "to": 1000,
+      "src": "assets/daily/imprenta/clip-09-orfebre-metal.mp4",
+      "chip": {
+        "title": "era orfebre",
+        "sub": "metales, moldes y herramientas"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 1000,
+      "to": 1150,
+      "src": "assets/daily/imprenta/clip-03-biblioteca-antigua.mp4",
+      "chip": {
+        "title": "antes de la imprenta",
+        "sub": "cada libro era un tesoro"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 1150,
+      "to": 1300,
+      "src": "assets/daily/imprenta/clip-22-paginas-pasando.mp4",
+      "chip": {
+        "title": "copiado a mano",
+        "sub": "letra por letra"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 1450,
+      "to": 1600,
+      "src": "assets/daily/imprenta/clip-21-tipos-componiendo.mp4",
+      "chip": {
+        "title": "tipos móviles metálicos",
+        "sub": "reutilizables, una y otra vez"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 1600,
+      "to": 1750,
+      "src": "assets/daily/imprenta/clip-05-tipos-moviles.mp4",
+      "chip": {
+        "title": "la caja de tipos",
+        "sub": "cada letra en su lugar"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 1750,
+      "to": 1900,
+      "src": "assets/daily/imprenta/clip-01-prensa-gutenberg.mp4",
+      "chip": {
+        "title": "prensa de madera",
+        "sub": "y tinta grasa"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 1900,
+      "to": 2050,
+      "src": "assets/daily/imprenta/clip-06-tinta-rodillo.mp4",
+      "chip": {
+        "title": "hacia 1440-1450",
+        "sub": "imprimir sin reescribir"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 2050,
+      "to": 2200,
+      "src": "assets/daily/imprenta/clip-13-china-xilografia.mp4",
+      "chip": {
+        "title": "China, hacia 1040",
+        "sub": "Bi Sheng y sus tipos de cerámica"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 2200,
+      "to": 2350,
+      "src": "assets/daily/imprenta/clip-25-caligrafia-china.mp4",
+      "chip": {
+        "title": "la idea ya existía en Asia",
+        "sub": "siglos antes"
+      }
+    },
+    {
+      "kind": "photo-full",
+      "from": 2350,
+      "to": 2500,
+      "src": "assets/daily/imprenta/foto-jikji.jpg",
+      "chip": {
+        "title": "Corea, 1377: el Jikji",
+        "sub": "con tipos metálicos"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 2500,
+      "to": 2650,
+      "src": "assets/daily/imprenta/clip-14-corea-templo.mp4",
+      "chip": {
+        "title": "el más antiguo que se conserva",
+        "sub": "impreso con tipos de metal"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 2650,
+      "to": 2800,
+      "src": "assets/daily/imprenta/clip-20-prensa-gutenberg-2.mp4",
+      "chip": {
+        "title": "Gutenberg combinó todo",
+        "sub": "un sistema que transformaría Europa"
+      }
+    },
+    {
+      "kind": "photo-full",
+      "from": 2800,
+      "to": 2950,
+      "src": "assets/daily/imprenta/foto-biblia-42-lineas.jpg",
+      "chip": {
+        "title": "Biblia de 42 líneas",
+        "sub": "impresa hacia 1454-1455"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 2950,
+      "to": 3100,
+      "src": "assets/daily/imprenta/clip-26-biblia-paginas.mp4",
+      "chip": {
+        "title": "1,282 páginas",
+        "sub": "una hazaña para la época"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 3100,
+      "to": 3250,
+      "src": "assets/daily/imprenta/clip-19-libros-maquina.mp4",
+      "chip": {
+        "title": "unos 180 ejemplares",
+        "sub": "de una sola tirada"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 3400,
+      "to": 3550,
+      "src": "assets/daily/imprenta/clip-15-taller-letterpress.mp4",
+      "chip": {
+        "title": "Johann Fust puso el dinero",
+        "sub": "el socio financiador"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 3550,
+      "to": 3700,
+      "src": "assets/daily/imprenta/clip-08-biblia-antigua.mp4",
+      "chip": {
+        "title": "1455: Fust lo demandó",
+        "sub": "y ganó el juicio"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 3700,
+      "to": 3850,
+      "src": "assets/daily/imprenta/clip-07-papel-artesanal.mp4",
+      "chip": {
+        "title": "cedió parte de sus instrumentos",
+        "sub": "Fust siguió con Peter Schöffer"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 3850,
+      "to": 4000,
+      "src": "assets/daily/imprenta/clip-10-imprenta-industrial.mp4",
+      "chip": {
+        "title": "el invento no se detuvo",
+        "sub": "ya nadie podía pararlo"
+      }
+    },
+    {
+      "kind": "card-big",
+      "from": 4150,
+      "to": 4300,
+      "big": "200 IMPRENTAS",
+      "label": "documentadas en Europa",
+      "sub": "hacia el año 1500",
+      "barPct": 100
+    },
+    {
+      "kind": "photo-full",
+      "from": 4300,
+      "to": 4450,
+      "src": "assets/daily/imprenta/foto-lutero.jpg",
+      "chip": {
+        "title": "Martín Lutero",
+        "sub": "décadas después"
+      },
+      "hsrc": "assets/daily/imprenta/foto-lutero-h.jpg"
+    },
+    {
+      "kind": "video-full",
+      "from": 4600,
+      "to": 4750,
+      "src": "assets/daily/imprenta/clip-12-leyendo.mp4",
+      "chip": {
+        "title": "detrás de cada libro",
+        "sub": "una revolución nacida en Maguncia"
+      }
+    },
+    {
+      "kind": "chip",
+      "from": 4750,
+      "to": 4978,
+      "title": "¿Y SI NUNCA LO HUBIERA IMPRIMIDO?",
+      "top": 150
+    }
+  ],
+  "memes": [
+    {
+      "from": 400,
+      "to": 550,
+      "src": "assets/daily/imprenta/meme-01-espera.mp4",
+      "top": 650,
+      "loopFrames": 128,
+      "height": 675
+    },
+    {
+      "from": 1300,
+      "to": 1450,
+      "src": "assets/daily/imprenta/meme-02-otra-vez.mp4",
+      "top": 650,
+      "loopFrames": 30,
+      "height": 380
+    },
+    {
+      "from": 3250,
+      "to": 3400,
+      "src": "assets/daily/imprenta/meme-03-telenovela.mp4",
+      "top": 650,
+      "loopFrames": 72,
+      "height": 465
+    },
+    {
+      "from": 4000,
+      "to": 4150,
+      "src": "assets/daily/imprenta/meme-04-oficina.mp4",
+      "top": 650,
+      "loopFrames": 94,
+      "height": 562
+    },
+    {
+      "from": 4450,
+      "to": 4600,
+      "src": "assets/daily/imprenta/meme-05-viral.mp4",
+      "top": 650,
+      "loopFrames": 72,
+      "height": 397
+    }
+  ],
+  "poses": [
+    {
+      "pose": "imprenta-tipos",
+      "from": 0,
+      "to": 1450,
+      "x": 20,
+      "y": 1220,
+      "scale": 1.0,
+      "hx": 20,
+      "hy": 540,
+      "hscale": 1.0
+    },
+    {
+      "pose": "imprenta-prensa",
+      "from": 1450,
+      "to": 2800,
+      "x": 140,
+      "y": 1130,
+      "scale": 0.85,
+      "hx": 100,
+      "hy": 490,
+      "hscale": 0.85
+    },
+    {
+      "pose": "imprenta-biblia",
+      "from": 2800,
+      "to": 4000,
+      "x": 260,
+      "y": 1290,
+      "scale": 0.9,
+      "hx": 200,
+      "hy": 580,
+      "hscale": 0.9
+    },
+    {
+      "pose": "imprenta-tinta",
+      "from": 4000,
+      "to": 4978,
+      "x": 100,
+      "y": 1200,
+      "scale": 1.05,
+      "hx": 70,
+      "hy": 520,
+      "hscale": 1.05
+    }
+  ]
 };

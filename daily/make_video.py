@@ -39,7 +39,26 @@ FISH = os.path.expanduser("~/workspace/custom-connectors/custom.fish-audio/bin/f
 DANKEV_VOICE = "98c9d463762e4d71821ace6cd84c343a"
 DRIVE_TEMP = "15e-H8C52Ovw-QRLRLSmObWy7Wk7LKAiy"
 GWS = "/opt/hatch/bin/hatch_gws_cli"
-POSES = {"sorprendida", "senalando", "riendo", "asombrada", "guino", "pulgar", "saludo"}
+POSES = {"sorprendida", "senalando", "riendo", "asombrada", "guino", "pulgar", "saludo",
+         # poses temáticas del Che (2026-12-04; el componente las carga por
+         # nombre desde public/assets/mapi/<pose>.png)
+         "che-boina", "che-uniforme", "che-libro", "che-mapa",
+         # poses temáticas del Muro de Berlín (2026-12-05)
+         "muro-martillo", "muro-fiesta", "muro-mirando", "muro-libro",
+         # poses temáticas de la Gran Muralla (2026-12-06)
+         "muralla-sombrero", "muralla-ladrillo", "muralla-cansada", "muralla-camara",
+         # poses temáticas de Messi (2026-12-07)
+         "messi-balon", "messi-barca", "messi-servilleta", "messi-trofeo",
+         # poses temáticas del Titanic (2026-12-08)
+         "titanic-capitan", "titanic-violin", "titanic-salvavidas", "titanic-frio",
+         # poses temáticas de la Luna (2026-12-09)
+         "luna-astronauta", "luna-telescopio", "luna-mirando", "luna-eclipse",
+         # poses temáticas de Shakira (2026-12-10)
+         "shakira-microfono", "shakira-caderas", "shakira-carnaval", "shakira-trofeo",
+         # poses temáticas del Ajolote (2026-12-11)
+         "ajolote-branquias", "ajolote-buceo", "ajolote-cientifico", "ajolote-trajinera",
+         # poses temáticas de la Imprenta (2026-12-12)
+         "imprenta-tipos", "imprenta-prensa", "imprenta-biblia", "imprenta-tinta"}
 
 
 def fail(msg):

@@ -1,0 +1,507 @@
+{
+  "aids": [
+    {
+      "chip": {
+        "sub": "El espejo más grande del mundo",
+        "title": "Salar de Uyuni, Bolivia"
+      },
+      "from": 500,
+      "kind": "photo-full",
+      "src": "assets/daily/lugares-increibles/uyuni.jpg",
+      "to": 680
+    },
+    {
+      "chip": {
+        "sub": "Cuando llueve, el suelo se vuelve espejo",
+        "title": "El espejo de sal"
+      },
+      "from": 690,
+      "kind": "video-box",
+      "src": "assets/daily/lugares-increibles/clip-uyuni.mp4",
+      "to": 968
+    },
+    {
+      "barPct": 100,
+      "big": "10,582 km²",
+      "from": 978,
+      "kind": "card-big",
+      "label": "el salar más grande del mundo",
+      "sub": "Bolivia — un espejo de sal",
+      "to": 1130
+    },
+    {
+      "chip": {
+        "sub": "Chimeneas de roca y cuevas",
+        "title": "Capadocia, Turquía"
+      },
+      "from": 1440,
+      "kind": "photo-full",
+      "src": "assets/daily/lugares-increibles/capadocia.jpg",
+      "to": 1590
+    },
+    {
+      "chip": {
+        "sub": "Globos sobre el paisaje",
+        "title": "Capadocia al amanecer"
+      },
+      "from": 1600,
+      "kind": "video-box",
+      "src": "assets/daily/lugares-increibles/clip-capadocia.mp4",
+      "to": 1840
+    },
+    {
+      "chip": {
+        "sub": "Paredes de arenisca y luz",
+        "title": "Cañón del Antílope, Arizona"
+      },
+      "from": 2100,
+      "kind": "photo-full",
+      "src": "assets/daily/lugares-increibles/antilope.jpg",
+      "to": 2280
+    },
+    {
+      "chip": {
+        "sub": "Pasillos de arenisca retorcida",
+        "title": "El cañón de las ondas"
+      },
+      "from": 2290,
+      "kind": "video-box",
+      "src": "assets/daily/lugares-increibles/clip-antilope.mp4",
+      "to": 2530
+    },
+    {
+      "from": 2540,
+      "kind": "chip",
+      "title": "Esculpido por el agua y la erosión",
+      "to": 2680,
+      "top": 500
+    },
+    {
+      "chip": {
+        "sub": "Las montañas de Avatar",
+        "title": "Zhangjiajie, China"
+      },
+      "from": 2900,
+      "kind": "photo-full",
+      "src": "assets/daily/lugares-increibles/zhangjiajie.jpg",
+      "to": 3080
+    },
+    {
+      "chip": {
+        "sub": "Pilares de piedra entre la niebla",
+        "title": "Montañas flotantes"
+      },
+      "from": 3090,
+      "kind": "video-box",
+      "src": "assets/daily/lugares-increibles/clip-zhangjiajie.mp4",
+      "to": 3330
+    },
+    {
+      "from": 3340,
+      "kind": "chip",
+      "title": "Montañas flotantes sin efectos especiales",
+      "to": 3420,
+      "top": 500
+    },
+    {
+      "chip": {
+        "sub": "El árbol de sangre de dragón",
+        "title": "Socotra, Yemen"
+      },
+      "from": 3718,
+      "kind": "photo-full",
+      "src": "assets/daily/lugares-increibles/socotra.jpg",
+      "to": 3880
+    },
+    {
+      "chip": {
+        "sub": "Un árbol con copa de sombrilla gigante",
+        "title": "El árbol de sangre de dragón"
+      },
+      "from": 3890,
+      "kind": "video-box",
+      "src": "assets/daily/lugares-increibles/clip-socotra.mp4",
+      "to": 4164
+    },
+    {
+      "from": 4000,
+      "kind": "chip",
+      "title": "37% de sus plantas no existen en ningún otro lugar",
+      "to": 4243,
+      "top": 110
+    },
+    {
+      "from": 4280,
+      "kind": "chip",
+      "title": "¿Cuál visitarías primero?",
+      "to": 4646,
+      "top": 140
+    }
+  ],
+  "camera": [
+    {
+      "frame": 0,
+      "target": {
+        "kind": "globe"
+      }
+    },
+    {
+      "frame": 105,
+      "target": {
+        "kind": "country",
+        "name": "Bolivia"
+      }
+    },
+    {
+      "frame": 180,
+      "target": {
+        "kind": "country",
+        "name": "Bolivia",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 225,
+      "target": {
+        "kind": "country",
+        "name": "Bolivia",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 460,
+      "target": {
+        "country": "Bolivia",
+        "kind": "point",
+        "lat": -20.13,
+        "lon": -67.48,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 540,
+      "target": {
+        "country": "Bolivia",
+        "kind": "point",
+        "lat": -20.13,
+        "lon": -67.48,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 1270,
+      "target": {
+        "kind": "country",
+        "name": "Turkey"
+      }
+    },
+    {
+      "frame": 1350,
+      "target": {
+        "kind": "country",
+        "name": "Turkey",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 1430,
+      "target": {
+        "country": "Turkey",
+        "kind": "point",
+        "lat": 38.64,
+        "lon": 34.83,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 1510,
+      "target": {
+        "country": "Turkey",
+        "kind": "point",
+        "lat": 38.64,
+        "lon": 34.83,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 2030,
+      "target": {
+        "kind": "country",
+        "name": "United States of America"
+      }
+    },
+    {
+      "frame": 2110,
+      "target": {
+        "kind": "country",
+        "name": "United States of America",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 2190,
+      "target": {
+        "country": "United States of America",
+        "kind": "point",
+        "lat": 36.95,
+        "lon": -111.44,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 2270,
+      "target": {
+        "country": "United States of America",
+        "kind": "point",
+        "lat": 36.95,
+        "lon": -111.44,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 2800,
+      "target": {
+        "kind": "country",
+        "name": "China"
+      }
+    },
+    {
+      "frame": 2880,
+      "target": {
+        "kind": "country",
+        "name": "China",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 2960,
+      "target": {
+        "country": "China",
+        "kind": "point",
+        "lat": 29.32,
+        "lon": 110.43,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 3040,
+      "target": {
+        "country": "China",
+        "kind": "point",
+        "lat": 29.32,
+        "lon": 110.43,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 3560,
+      "target": {
+        "kind": "country",
+        "name": "Yemen"
+      }
+    },
+    {
+      "frame": 3640,
+      "target": {
+        "kind": "country",
+        "name": "Yemen",
+        "zoom": 1.8
+      }
+    },
+    {
+      "frame": 3720,
+      "target": {
+        "country": "Yemen",
+        "kind": "point",
+        "lat": 12.5,
+        "lon": 54.0,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 3800,
+      "target": {
+        "country": "Yemen",
+        "kind": "point",
+        "lat": 12.5,
+        "lon": 54.0,
+        "zoom": 2.5
+      }
+    },
+    {
+      "frame": 4250,
+      "target": {
+        "kind": "country",
+        "name": "Yemen",
+        "zoom": 1.4
+      }
+    },
+    {
+      "frame": 4330,
+      "target": {
+        "kind": "country",
+        "name": "Yemen",
+        "zoom": 1.4
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "bo",
+      "from": 90,
+      "name": "Bolivia"
+    },
+    {
+      "code": "tr",
+      "from": 1270,
+      "name": "Turkey"
+    },
+    {
+      "code": "us",
+      "from": 2030,
+      "name": "United States of America"
+    },
+    {
+      "code": "cn",
+      "from": 2800,
+      "name": "China"
+    },
+    {
+      "code": "ye",
+      "from": 3560,
+      "name": "Yemen"
+    }
+  ],
+  "hookText": {
+    "from": 45,
+    "size": 56,
+    "text": "¿CINCO LUGARES QUE PARECEN DE OTRO PLANETA?",
+    "to": 440,
+    "top": 110
+  },
+  "memes": [
+    {
+      "from": 250,
+      "src": "assets/daily/lugares-increibles/meme-sorpresa.mp4",
+      "to": 340,
+      "top": 520,
+      "loopFrames": 34,
+      "height": 675
+    },
+    {
+      "from": 1140,
+      "src": "assets/daily/lugares-increibles/meme-selfie.mp4",
+      "to": 1260,
+      "top": 520,
+      "loopFrames": 120,
+      "height": 675
+    },
+    {
+      "from": 1905,
+      "src": "assets/daily/lugares-increibles/meme-alien.mp4",
+      "to": 1995,
+      "top": 520,
+      "loopFrames": 62,
+      "height": 385
+    },
+    {
+      "from": 2680,
+      "src": "assets/daily/lugares-increibles/meme-boca.mp4",
+      "to": 2770,
+      "top": 520,
+      "loopFrames": 58,
+      "height": 476
+    },
+    {
+      "from": 3420,
+      "src": "assets/daily/lugares-increibles/meme-viaje.mp4",
+      "to": 3516,
+      "top": 520,
+      "loopFrames": 96,
+      "height": 377
+    },
+    {
+      "from": 3570,
+      "src": "assets/daily/lugares-increibles/meme-raro.mp4",
+      "to": 3708,
+      "top": 520,
+      "loopFrames": 138,
+      "height": 430
+    },
+    {
+      "from": 4490,
+      "src": "assets/daily/lugares-increibles/meme-cierre.mp4",
+      "to": 4619,
+      "top": 520,
+      "loopFrames": 129,
+      "height": 411
+    }
+  ],
+  "narration": "assets/daily/lugares-increibles/narracion.mp3",
+  "poses": [
+    {
+      "from": 0,
+      "pose": "sorprendida",
+      "to": 449
+    },
+    {
+      "from": 449,
+      "pose": "asombrada",
+      "to": 986
+    },
+    {
+      "from": 986,
+      "pose": "senalando",
+      "to": 1270
+    },
+    {
+      "from": 1270,
+      "pose": "senalando",
+      "to": 1726
+    },
+    {
+      "from": 1726,
+      "pose": "riendo",
+      "to": 2026
+    },
+    {
+      "from": 2026,
+      "pose": "asombrada",
+      "to": 2489
+    },
+    {
+      "from": 2489,
+      "pose": "senalando",
+      "to": 2796
+    },
+    {
+      "from": 2796,
+      "pose": "asombrada",
+      "to": 3214
+    },
+    {
+      "from": 3214,
+      "pose": "guino",
+      "to": 3556
+    },
+    {
+      "from": 3556,
+      "pose": "senalando",
+      "to": 3981
+    },
+    {
+      "from": 3981,
+      "pose": "asombrada",
+      "to": 4243
+    },
+    {
+      "from": 4243,
+      "pose": "pulgar",
+      "to": 4646
+    }
+  ],
+  "slug": "lugares-increibles",
+  "title": "Lugares increíbles — maravillas del mundo y lugares que parecen de otro planeta",
+  "totalFrames": 4646,
+  "memeWidth": 675
+}

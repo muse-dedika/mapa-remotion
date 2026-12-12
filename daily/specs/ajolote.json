@@ -1,0 +1,440 @@
+{
+  "slug": "ajolote",
+  "title": "¿Dónde vive el ajolote? El animal que se regenera pero casi desaparece",
+  "narration": "assets/daily/ajolote/narracion.mp3",
+  "totalFrames": 4942,
+  "memeWidth": 675,
+  "hookText": {
+    "from": 45,
+    "to": 300,
+    "text": "¿DÓNDE VIVE EL AJOLOTE?",
+    "size": 42,
+    "top": 110
+  },
+  "camera": [
+    {
+      "frame": 0,
+      "target": {
+        "kind": "globe"
+      }
+    },
+    {
+      "frame": 105,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "dx": -0.3,
+        "dy": -0.08
+      }
+    },
+    {
+      "frame": 180,
+      "target": {
+        "kind": "point",
+        "country": "Mexico",
+        "lat": 19.26,
+        "lon": -99.1,
+        "zoom": 2.0,
+        "dx": 0.35,
+        "dy": 0.1,
+        "hdx": -0.06,
+        "hdy": 0.0
+      }
+    },
+    {
+      "frame": 4600,
+      "target": {
+        "kind": "country",
+        "name": "Mexico",
+        "zoom": 1.4,
+        "dx": -0.3,
+        "dy": -0.08
+      }
+    }
+  ],
+  "flags": [
+    {
+      "code": "mx",
+      "from": 87,
+      "name": "Mexico"
+    }
+  ],
+  "highlights": [
+    {
+      "color": "#ffc94d",
+      "from": 87,
+      "kind": "country",
+      "name": "Mexico"
+    }
+  ],
+  "rings": [
+    {
+      "color": "#ffc94d",
+      "from": 180,
+      "to": 700,
+      "lat": 19.26,
+      "lon": -99.1
+    }
+  ],
+  "aids": [
+    {
+      "kind": "video-full",
+      "from": 250,
+      "to": 400,
+      "src": "assets/daily/ajolote/clip-01-gancho-branquias.mp4",
+      "chip": {
+        "title": "se llama ajolote",
+        "sub": "regenera patas y corazón"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 400,
+      "to": 550,
+      "src": "assets/daily/ajolote/clip-08-branquias-perfil.mp4",
+      "chip": {
+        "title": "su carita sonriente",
+        "sub": "menos adorable de lo que parece"
+      }
+    },
+    {
+      "kind": "photo-full",
+      "from": 550,
+      "to": 700,
+      "src": "assets/daily/ajolote/ajolote-rosa-v.jpg",
+      "hsrc": "assets/daily/ajolote/ajolote-rosa-h.jpg",
+      "chip": {
+        "title": "Ambystoma mexicanum",
+        "sub": "una salamandra mexicana"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 700,
+      "to": 850,
+      "src": "assets/daily/ajolote/clip-03-xochimilco-aereo.mp4",
+      "chip": {
+        "title": "solo en Xochimilco",
+        "sub": "al sur de la Ciudad de México"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 850,
+      "to": 1000,
+      "src": "assets/daily/ajolote/clip-05-canal-trajinera.mp4",
+      "chip": {
+        "title": "su único hogar natural",
+        "sub": "los canales de Xochimilco"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 1000,
+      "to": 1150,
+      "src": "assets/daily/ajolote/clip-02-cdmx-angel.mp4",
+      "chip": {
+        "title": "dirección permanente",
+        "sub": "en plena capital"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 1150,
+      "to": 1300,
+      "src": "assets/daily/ajolote/clip-04-trajineras-aereo.mp4",
+      "chip": {
+        "title": "Patrimonio Mundial UNESCO",
+        "sub": "desde 1987"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 1300,
+      "to": 1450,
+      "src": "assets/daily/ajolote/clip-06-chinampas.mp4",
+      "chip": {
+        "title": "las chinampas",
+        "sub": "agricultura sobre el agua"
+      }
+    },
+    {
+      "kind": "photo-full",
+      "from": 1450,
+      "to": 1600,
+      "src": "assets/daily/ajolote/trajineras-v.jpg",
+      "hsrc": "assets/daily/ajolote/trajineras-h.jpg",
+      "chip": {
+        "title": "siglos de historia",
+        "sub": "en los canales"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 1600,
+      "to": 1750,
+      "src": "assets/daily/ajolote/clip-07-ajolote-silvestre.mp4",
+      "chip": {
+        "title": "el verdadero misterio",
+        "sub": "está en su cuerpo"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 1750,
+      "to": 1900,
+      "src": "assets/daily/ajolote/clip-09-ajolote-oscuro.mp4",
+      "chip": {
+        "title": "adulto sin metamorfosis",
+        "sub": "branquias como plumas"
+      }
+    },
+    {
+      "kind": "photo-full",
+      "from": 1900,
+      "to": 2050,
+      "src": "assets/daily/ajolote/ajolote-oscuro-v.jpg",
+      "hsrc": "assets/daily/ajolote/ajolote-oscuro-h.jpg",
+      "chip": {
+        "title": "neotenia",
+        "sub": "aspecto de larva toda la vida"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 2200,
+      "to": 2350,
+      "src": "assets/daily/ajolote/clip-11-comiendo-lombriz.mp4",
+      "chip": {
+        "title": "su habilidad más impresionante",
+        "sub": "regenera patas y cola"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 2500,
+      "to": 2650,
+      "src": "assets/daily/ajolote/clip-12-regeneracion-lab.mp4",
+      "chip": {
+        "title": "huesos, músculos y nervios",
+        "sub": "sin dejar cicatrices"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 2650,
+      "to": 2800,
+      "src": "assets/daily/ajolote/clip-15-cientificos-lab.mp4",
+      "chip": {
+        "title": "repara corazón y médula",
+        "sub": "por eso lo estudian tanto"
+      }
+    },
+    {
+      "kind": "card-big",
+      "from": 2800,
+      "to": 2950,
+      "big": "32 MIL MILLONES",
+      "label": "pares de bases en su genoma",
+      "sub": "más de 10 veces el genoma humano",
+      "barPct": 100
+    },
+    {
+      "kind": "video-full",
+      "from": 2950,
+      "to": 3100,
+      "src": "assets/daily/ajolote/clip-14-laboratorio-genoma.mp4",
+      "chip": {
+        "title": "Nature, 2018",
+        "sub": "su genoma publicado"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 3100,
+      "to": 3250,
+      "src": "assets/daily/ajolote/clip-13-microscopio.mp4",
+      "chip": {
+        "title": "una biblioteca genética",
+        "sub": "en un animalito"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 3250,
+      "to": 3400,
+      "src": "assets/daily/ajolote/clip-17-rosa-vs-oscuro.mp4",
+      "chip": {
+        "title": "¿rosa o oscuro?",
+        "sub": "depende de dónde viva"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 3550,
+      "to": 3700,
+      "src": "assets/daily/ajolote/clip-18-oscuro-natural.mp4",
+      "chip": {
+        "title": "en libertad es oscuro",
+        "sub": "marrón o negro, camuflado"
+      }
+    },
+    {
+      "kind": "photo-full",
+      "from": 3700,
+      "to": 3850,
+      "src": "assets/daily/ajolote/huevos-ajolote-v.jpg",
+      "hsrc": "assets/daily/ajolote/huevos-ajolote-h.jpg",
+      "chip": {
+        "title": "3 a 4 años en libertad",
+        "sub": "hasta 10 bajo cuidado humano"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 3850,
+      "to": 4000,
+      "src": "assets/daily/ajolote/clip-19-tanque-acuario.mp4",
+      "chip": {
+        "title": "en acuarios de todo el mundo",
+        "sub": "pero en su hogar desaparece"
+      }
+    },
+    {
+      "kind": "photo-full",
+      "from": 4150,
+      "to": 4300,
+      "src": "assets/daily/ajolote/xochimilco-canal-v.jpg",
+      "hsrc": "assets/daily/ajolote/xochimilco-canal-h.jpg",
+      "chip": {
+        "title": "36 por kilómetro cuadrado",
+        "sub": "censo de 2014 en Xochimilco"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 4300,
+      "to": 4450,
+      "src": "assets/daily/ajolote/clip-20-contaminacion.mp4",
+      "chip": {
+        "title": "en peligro crítico",
+        "sub": "contaminación y crecimiento urbano"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 4450,
+      "to": 4600,
+      "src": "assets/daily/ajolote/clip-21-peces-invasores.mp4",
+      "chip": {
+        "title": "tilapia y carpa",
+        "sub": "peces invasores"
+      }
+    },
+    {
+      "kind": "video-full",
+      "from": 4600,
+      "to": 4750,
+      "src": "assets/daily/ajolote/clip-24-cierre-canal.mp4",
+      "chip": {
+        "title": "no puede regenerar su hogar",
+        "sub": "los canales que lo vieron nacer"
+      }
+    },
+    {
+      "kind": "chip",
+      "from": 4750,
+      "to": 4911,
+      "title": "¿Y SI DESAPARECE DE XOCHIMILCO?",
+      "top": 150
+    }
+  ],
+  "memes": [
+    {
+      "from": 2050,
+      "to": 2200,
+      "src": "assets/daily/ajolote/meme-01-nunca-crece.mp4",
+      "top": 650,
+      "loopFrames": 75,
+      "height": 442
+    },
+    {
+      "from": 2350,
+      "to": 2500,
+      "src": "assets/daily/ajolote/meme-02-wolverine.mp4",
+      "top": 650,
+      "loopFrames": 90,
+      "height": 380
+    },
+    {
+      "from": 3400,
+      "to": 3550,
+      "src": "assets/daily/ajolote/meme-03-expectativa.mp4",
+      "top": 650,
+      "loopFrames": 126,
+      "height": 379
+    },
+    {
+      "from": 4000,
+      "to": 4150,
+      "src": "assets/daily/ajolote/meme-04-famoso.mp4",
+      "top": 650,
+      "loopFrames": 102,
+      "height": 379
+    },
+    {
+      "from": 4750,
+      "to": 4911,
+      "src": "assets/daily/ajolote/meme-05-cierre.mp4",
+      "top": 650,
+      "loopFrames": 72,
+      "height": 675
+    }
+  ],
+  "poses": [
+    {
+      "pose": "ajolote-branquias",
+      "from": 0,
+      "to": 1600,
+      "x": 20,
+      "y": 1220,
+      "scale": 1.0,
+      "hx": 20,
+      "hy": 540,
+      "hscale": 1.0
+    },
+    {
+      "pose": "ajolote-buceo",
+      "from": 1600,
+      "to": 2800,
+      "x": 140,
+      "y": 1130,
+      "scale": 0.85,
+      "hx": 100,
+      "hy": 490,
+      "hscale": 0.85
+    },
+    {
+      "pose": "ajolote-cientifico",
+      "from": 2800,
+      "to": 4000,
+      "x": 260,
+      "y": 1290,
+      "scale": 0.9,
+      "hx": 200,
+      "hy": 580,
+      "hscale": 0.9
+    },
+    {
+      "pose": "ajolote-trajinera",
+      "from": 4000,
+      "to": 4942,
+      "x": 100,
+      "y": 1200,
+      "scale": 1.05,
+      "hx": 70,
+      "hy": 520,
+      "hscale": 1.05
+    }
+  ]
+}
